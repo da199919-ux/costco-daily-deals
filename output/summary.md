@@ -1,9 +1,9 @@
-# Costco 每日優惠摘要（2026-12-05）
+# Costco 每日優惠摘要（2026-12-06）
 
-更新時間：2026-12-05 18:57（台灣時間）
-共整理出 **432** 項官方線上優惠。
-本次共讀取 **441** 個官方商品頁面。
-庫存狀態：有貨 **314** 項、缺貨 **99** 項、待確認 **19** 項。
+更新時間：2026-12-06 03:27（台灣時間）
+共整理出 **485** 項官方線上優惠。
+本次共讀取 **497** 個官方商品頁面。
+庫存狀態：有貨 **362** 項、缺貨 **103** 項、待確認 **20** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -11,13 +11,13 @@
 
 | 分類 | 商品數量 |
 |---|---:|
-| 家具家居 | 113 |
-| 服飾配件 | 80 |
-| 其他 | 77 |
-| 家電 3C | 55 |
+| 家具家居 | 114 |
+| 其他 | 95 |
+| 服飾配件 | 86 |
+| 家電 3C | 60 |
 | 日用品／母嬰／玩具 | 49 |
-| 保健美容 | 39 |
-| 食品飲料 | 19 |
+| 保健美容 | 47 |
+| 食品飲料 | 34 |
 
 ## 我的追蹤商品
 
@@ -36,7 +36,6 @@
 - [Tommy Hilfiger 男長褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Tommy-Hilfiger-Mens-Pants/p/2010529)（$839；庫存：缺貨）
 - [Puma 男踝襪 6入](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Quarter-Socks-6-Pack/p/158505)（$299；庫存：缺貨）
 - [Don Home 萊賽爾素色雙人床包枕套三件組 152公分 X 190公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-300-Thread-Count-Lyocell-3-Piece-Set-152-cm-X-190-cm/p/136135)（$935；庫存：缺貨）
-- [F-SEASONS 60吋極致撥水全碳纖直傘](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Accessories/F-SEASONS-60-inch-Automatic-Umbrella/p/155784-B)（$789；庫存：缺貨）
 - [4.5吋聖誕絨毛裝飾 6入組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/45-inch-Plush-Ornaments-6-Pack/p/1851470)（$399；庫存：缺貨）
 - [Don Home 萊賽爾素色單人床包枕套三件組 107公分 X 190公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-300-Thread-Count-Lyocell-3-Piece-Set-107-cm-X-190-cm/p/136134)（$855；庫存：缺貨）
 - [Calvin Klein Jeans 男修身直筒牛仔褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Calvin-Klein-Jeans-Mens-Slim-Straight-Jeans/p/2010498)（$919；庫存：缺貨）
@@ -75,7 +74,6 @@
 - [32 Degrees 兒童羽絨背心](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/32-Degrees-Kids-Down-Vest/p/159699)（$599；庫存：缺貨）
 - [RVCA 男磨毛長袖上衣](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/RVCA-Mens-Sueded-Jersey-Long-Sleeve-Tee/p/159503)（$399；庫存：缺貨）
 - [Tailor Vintage 男巴恩風夾克](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tailor-Vintage-Mens-Barn-Jacket/p/2010506)（$899；庫存：缺貨）
-- [聖誕抗碎裝飾球 80件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Christmas-Shatterproof-Ornaments-80-Piece-Set/p/1929725)（$959；庫存：缺貨）
 - [HOUSUXI 舒希 三麗鷗 兒童開學餐具 4件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/HOUSUXI-Sanrio-Kids-Back-to-School-Utensil-4-Piece-Set/p/163464)（$599；庫存：缺貨）
 - [Eminent Harper 28吋 行李箱](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Luggage/Eminent-Harper-28-inch-Luggage/p/152510-B)（$3,899；庫存：缺貨）
 - [科克蘭 男燈芯絨長褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Kirkland-Signature-Mens-Corduroy-Pant/p/7771441)（$479；庫存：缺貨）
@@ -108,6 +106,9 @@
 - [LED 卡通水晶球裝飾](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Holiday-Snow-Globe/p/1929686)（$1,679；庫存：缺貨）
 - [LS2 FF-816 全罩式單鏡安全帽 消光灰 M-3XL](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/LS2-FF-816-Single-Visor-Full-Face-Helmet-Matte-Gray-M-3XL/p/163145)（$2,079；庫存：缺貨）
 - [LS2 FF-816 全罩式單鏡安全帽 亮黑 M-3XL](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/LS2-FF-816-Single-Visor-Full-Face-Helmet-Black-M-3XL/p/163147)（$2,079；庫存：缺貨）
+- [Ergoking 網布人體工學椅 171 S Plus系列](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324)（$6,899；庫存：缺貨）
+- [IRIS OHYAMA 超靜音小型碎紙機 P6HCS](https://www.costco.com.tw/Digital-Mobile/Office-Equipment-Accessories/Paper-Shredders-Office-Equipment/IRIS-OHYAMA-Ultra-Quiet-Personal-Shredder-P6HCS/p/135871)（$1,909；庫存：缺貨）
+- [Casual Living 雙人舒適毯 233公分 X 233公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Casual-Living-Velvet-Blanket-233-cm-X-233-cm/p/153200)（$569；庫存：缺貨）
 - [Looploop MFi 認證磁吸式 Lightning 充電傳輸線 USB A + USB C 2入組](https://www.costco.com.tw/Digital-Mobile/Mobile-Tablets/Mobile-Tablets-Accessories/Looploop-MFi-Magnetic-Lightning-Cable-Combo-USB-A-USB-C-2-Pack/p/146915)（$579；庫存：缺貨）
 - [Reebok 男慢跑鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Reebok-Mens-Running-Shoes/p/2037432)（$1,089；庫存：缺貨）
 - [Adidas 女連帽長袖上衣](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Adidas-Ladies-Hooded-Sweatshirt/p/2007627)（$679；庫存：缺貨）
@@ -126,43 +127,31 @@
 - [Vornado 渦流空氣循環扇 STRATA 8 OMNI-TW](https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Vornado-Compact-Tower-Fan-STRATA-8-OMNI-TW/p/157119)（$1,969；庫存：缺貨）
 - [Nautica 女長袖睡衣套組](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Nautica-Ladies-Long-Sleeve-Pajamas-Set/p/1956764)（$995；庫存：缺貨）
 - [Tommy Hilfiger 女短版仿羊毛外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Cropped-Faux-Wool-Jacket/p/2010451)（$2,039；庫存：缺貨）
+- [PIAA 車用遮陽傘 尺寸 M/L](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/PIAA-Umbrella-Sunshade-Size-ML/p/158979)（$395；庫存：缺貨）
+- [Lucky Brand 女睡衣 3件組](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Lucky-Brand-Ladies-Sleepwear-3-Piece-Set/p/1961564)（$629；庫存：缺貨）
+- [Tommy Hilfiger 女內褲 5入組 L](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Tommy-Hilfiger-Ladies-Bikini-Underwear-5-Pack-Set-L/p/1941421)（$639；庫存：缺貨）
 
 ## 今日變化
 
-- 新增優惠：**8** 項
-- 本次未收錄：**56** 項（不代表優惠已結束）
-- 價格變動：**3** 項
+- 新增優惠：**71** 項
+- 本次未收錄：**18** 項（不代表優惠已結束）
+- 價格變動：**5** 項
 
 ### 價格變動
 
-- **漲價**：[AG 男牛仔褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/AG-Mens-Modern-Jeans/p/1846554) $500 → $2,999
-- **漲價**：[Callaway 男長袖Polo衫](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Callaway-Mens-Long-Sleeve-Polo-Shirt/p/1846572) $500 → $999
-- **漲價**：[GAP 女休閒綁帶長褲](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/GAP-Ladies-Pull-On-Pant/p/2003724) $500 → $599
+- **降價**：[AG 男牛仔褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/AG-Mens-Modern-Jeans/p/1846554) $2,999 → $500
+- **漲價**：[Banana Republic 男五口袋長褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Banana-Republic-Mens-5-Pocket-Pants/p/2013907) $500 → $649
+- **降價**：[Callaway 男長袖Polo衫](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Callaway-Mens-Long-Sleeve-Polo-Shirt/p/1846572) $999 → $500
+- **降價**：[GAP 女休閒綁帶長褲](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/GAP-Ladies-Pull-On-Pant/p/2003724) $599 → $500
+- **漲價**：[MAMMUT 女連帽健行外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/MAMMUT-Ladies-Hooded-Hiking-Jacket/p/1846437) $500 → $6,199
 
 ### 今日新增
 
-- [Ariel 4D 超強極淨洗衣膠囊 70顆 X 2袋入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Laundry-Care/Ariel-4D-Antibacterial-Anti-Mite-Laundry-Capsules-70-Count-X-2-Pack/p/337700)（$845；庫存：有貨）
-- [倍淨 平板型貓抓板 XL 3入](https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Toys-Accessories/PurreLand-Flat-Cat-Scratcher-XL-3-Count/p/164978)（$239；庫存：有貨）
-- [Tempo 純水濕巾迷你裝小彩箱 8張 X 20包 X 6箱](https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Tempo-Pure-Water-Wipes-Mini-Pack-8-Sheet-X-20-Pack-X-6-Box/p/161385)（$799；庫存：有貨）
-- [聖誕抗碎裝飾球 80件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Christmas-Shatterproof-Ornaments-80-Piece-Set/p/1929725)（$959；庫存：缺貨）
-- [198公分 / 6.5呎 LED 聖誕樹](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/198-cm-65-ft-Pre-Lit-LED-Tree/p/1785079)（$7,439；庫存：有貨）
-- [Simon Li 全牛皮雙人沙發](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Simon-Li-Leather-Sofa/p/1752659)（$19,999；庫存：有貨）
-- [Nautica 女長袖睡衣套組](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Nautica-Ladies-Long-Sleeve-Pajamas-Set/p/1956764)（$995；庫存：缺貨）
-- [Tommy Hilfiger 女短版仿羊毛外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Cropped-Faux-Wool-Jacket/p/2010451)（$2,039；庫存：缺貨）
-
-### 本次未收錄（不代表優惠已結束）
-
-- [Nature Made 萊萃美 魚油軟膠囊 200粒](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Nature-Made-Super-Strength-Fish-Oil-200-Softgel/p/379207)（$1,009；庫存：有貨）
-- [久世福 極品珍味五色小魚乾 300公克](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kuze-Fuku-Dried-Fish-Snack-Mix-300-g/p/131670)（$285；庫存：有貨）
-- [Ito-En 伊藤園 Oi Ocha 綠茶 900毫升 X 12入](https://www.costco.com.tw/Food-Dining/Drinks/Tea/Ito-En-Oi-Ocha-Green-Tea-900-ml-X-12-Count/p/209252)（$389；庫存：有貨）
-- [Tartuferia 黑松露菌菇醬 500公克](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Tartuferia-Black-Truffle-Pate-500-g/p/125936)（$429；庫存：有貨）
-- [奔放 無穀天然狗糧 鮭魚 & 甘薯配方 1.36公斤](https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Dry-Wet-Food/Triumph-Free-Spirit-Grain-Free-Deboned-Salmon-Sweet-Potato-Recipe-Dog-Food-136-kg/p/456011)（$239；庫存：有貨）
 - [Binggrae 香草牛奶 保久調味乳 200毫升 X 24入](https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Vanilla-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298726)（$539；庫存：有貨）
+- [星巴克 閑庭美式咖啡膠囊 72顆 適用NESCAFE Dolce Gusto機器](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Veranda-Blend-Capsule-Pack-72-Count-NESCAFE-Dolce-Gusto-Compatible/p/145810)（$1,219；庫存：有貨）
 - [易可多 洗碗機專用環保清潔劑 1公升 X 2入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Dish-Detergents/Ecodoo-Dishwasher-Gel-1-L-X-2-Pack/p/1137339)（$839；庫存：有貨）
-- [Caliphil 雙層紗雙人床包兩用被四件組 152公分 X 190公分 汪汪樂園](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Caliphil-Double-Cotton-Gauze-4-Piece-Set-Queen-Size-152-cm-X-190-cm-Puppy/p/159659)（$2,159；庫存：有貨）
-- [Caliphil 美國棉雙人特大薄被套 242公分 X 212公分 凱絲琳](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Caliphil-Duvet-Cover-242-cm-X-212-cm-Green/p/159408)（$1,399；庫存：有貨）
-- [24K黃金手鍊 雙層喜平 325厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Bracelets/24K-Gold-Bracelet-325-li/p/155526)（$52,979；庫存：有貨）
-- [24K黃金活口手鐲 510厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Bracelets/24K-Gold-Bracelet-510-li/p/142061)（$90,639；庫存：有貨）
+- [Banana Republic 男美麗諾羊毛長袖上衣](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Mens-Merino-Wool-Sweater/p/1803900)（$785；庫存：狀態未知）
+- [Tunap 978 汽油引擎燃燒室清潔劑 200毫升 X 2入](https://www.costco.com.tw/Automotive/p/134297)（$1,299；庫存：有貨）
 - [KASACA 比賽級鋁合金匹克球網架](https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Team-Sports/KASACA-Aluminum-Pickleball-Net/p/161131)（$9,599；庫存：有貨）
 - [AZZARO 偏光太陽眼鏡 AZ 32065 C03 金](https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/AZZARO-Polarized-Sunglasses-AZ-32065-C03-Gold/p/260602)（$2,399；庫存：有貨）
 - [AZZARO 偏光太陽眼鏡 AZ 33075 C02 金](https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/AZZARO-Polarized-Sunglasses-AZ-33075-C02-Gold/p/260597)（$2,399；庫存：有貨）
@@ -181,10 +170,10 @@
 - [Mirador 111DA 8.8呎 X 8.2呎 戶外遮陽亭 深灰色](https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-88-ft-X-82-ft-Grill-Pergola-XL-Dark-Gray/p/1807224)（$47,999；庫存：有貨）
 - [Mirador 111DA 10呎 X 20呎 戶外遮陽亭 白色](https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-10-ft-X-20-ft-Louvered-Pergola-White/p/1690280)（$87,999；庫存：有貨）
 - [24K黃金結婚套組幸福約定 2500厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Wedding-Set/24K-Gold-Wedding-2500-li/p/146073)（$489,999；庫存：有貨）
-- [24K黃金套鍊 囍報 681厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Necklace-681-li/p/135920)（$107,559；庫存：有貨）
 - [西雅圖 極品嚴焙大濾掛咖啡 12公克 X 50入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Barista-Premium-Roast-Drip-Coffee-12-g-X-50-Count/p/101940)（$629；庫存：有貨）
 - [萬歲牌 總匯點心包 42公克 X 20包](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Viva-Dry-Roasted-Trail-Mix-42-g-X-20-Count/p/229227)（$469；庫存：有貨）
 - [西雅圖 雙焙濃拿鐵三合一 21公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Barista-Premium-Double-Rich-Latte-3-in-1-21-g-X-80-Pack/p/146964)（$475；庫存：有貨）
+- [親愛的白咖啡 二合一 30公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574)（$539；庫存：有貨）
 - [北海 鱈魚香絲 600公克](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/North-Sea-Fish-Snacks-600-g/p/78623)（$259；庫存：有貨）
 - [大成 冷凍醇粹雞精 100毫升 X 30入](https://www.costco.com.tw/Health-Beauty/Elderly-Care/Supplements/Dachan-Frozen-Pure-Chicken-Essence-100-ml-X-30-Count/p/127511)（$2,349；庫存：有貨）
 - [五月花 妙用綿柔抽取衛生紙 輕巧包 130抽 X 108入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Mayflower-Multi-Function-Mini-Interfold-Tissue-Paper-130-Sheet-X-108-Count/p/187901)（$899；庫存：有貨）
@@ -206,7 +195,49 @@
 - [飛利浦 按摩錘(臂式筋膜槍) PPM7331](https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Massage-Relaxation-Accessories/Philips-Massage-Hammer-Arm-Type-Fascia-Gun-PPM7331/p/162024)（$1,939；庫存：有貨）
 - [OLAY 緊緻空氣感面霜 48公克 X 2入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/OLAY-Regenerist-Whip-Hydrating-Moisturizer-48-g-X-2-Pack/p/135548)（$1,209；庫存：有貨）
 - [MY MOTTO 提拉米蘇風味威化餅 30公克 X 20包](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/MY-MOTTO-Tiramisu-Flavor-30-g-X-20-Pack/p/163941)（$269；庫存：有貨）
-- [TCL 75吋 A400M 高階QD-Mini LED量子智能連網液晶顯示器 不含視訊盒 75A400M](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-Premium-QD-Mini-LED-Smart-Monitor-without-Tuner-Box-75A400M/p/161725)（$31,999；庫存：有貨）
-- [Calvin Klein 女內褲三入組 L](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Calvin-Klein-Ladies-Hipster-3-Count-Set-L/p/778303)（$619；庫存：缺貨）
+- [鍾根堂 六年根紅蔘液 70毫升 X 30包](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Chong-Kun-Dang-6-Years-Old-Korean-Red-Ginseng-Extract-Gold-70-ml-X-30-Pack/p/926599)（$579；庫存：有貨）
+- [Ergoking 網布人體工學椅 171 S Plus系列](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324)（$6,899；庫存：缺貨）
+- [春水良品 椒麻豆乳鍋鍋底 1200公克 X 2包](https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Chun-Shui-Selection-Soy-Milk-Hot-Pot-Base-with-Spicy-Sesame-Sauce-1200-g-X-2-Pack/p/157719)（$315；庫存：有貨）
+- [IRIS OHYAMA 超靜音小型碎紙機 P6HCS](https://www.costco.com.tw/Digital-Mobile/Office-Equipment-Accessories/Paper-Shredders-Office-Equipment/IRIS-OHYAMA-Ultra-Quiet-Personal-Shredder-P6HCS/p/135871)（$1,909；庫存：缺貨）
+- [Tefal 法國特福 Ultimate系列 不沾炒鍋 32公分含玻璃上蓋](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ultimate-Intense-Wok-32-cm-with-Glass-Lid/p/145327)（$1,869；庫存：有貨）
+- [3M 極淨便捷替換濾心兩入組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/3M-Filtrete-Filter-2PCS/p/96381)（$2,569；庫存：有貨）
+- [Simon Li 牛皮電動旋轉可搖式躺椅](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Simon-Li-Leather-Power-Swivel-Glider-Recliner/p/1862172)（$10,999；庫存：有貨）
+- [Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Mio-Mivue-906W-4K-Dash-Camera-Wi-Fi-GPS-with-32GB-Micro-SD-Card/p/162751)（$2,959；庫存：有貨）
+- [Hotel Grand 雙面兩用舒眠枕 50公分 X 71公分 2入](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Hotel-Grand-Alternative-Cooling-Pillow-50-cm-X-71-cm-2-Pack/p/1580004)（$649；庫存：有貨）
+- [羅技 MK470 無線鍵盤滑鼠組 珍珠白](https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/Logitech-MK470-Slim-Wireless-Keyboard-and-Mouse-Combo-Pearl-White/p/159714)（$979；庫存：有貨）
+- [BOSCH 45公分 獨立式洗碗機 SPS2IKW00X](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-45-cm-Freestanding-Dishwasher-SPS2IKW00X/p/131781)（$20,769；庫存：有貨）
+- [伊萊克斯 12公斤/9公斤 極淨呵護系列 UltimateCare 700 洗脫烘衣機 EWW1243R7WC](https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411)（$25,599；庫存：有貨）
+- [Casual Living 雙人舒適毯 233公分 X 233公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Casual-Living-Velvet-Blanket-233-cm-X-233-cm/p/153200)（$569；庫存：缺貨）
+- [BOSCH 10公斤 去漬抗敏滾筒洗衣機 WGA15200TC + BOSCH 9公斤 Heat Pump 速效乾衣機 WQB245B0TC](https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/BOSCH-10-kg-Front-Load-Washer-WGA15200TC-BOSCH-9-kg-Heat-Pump-Dryer-WQB245B0TC/p/153286)（$65,499；庫存：有貨）
+- [PIAA 車用遮陽傘 尺寸 M/L](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/PIAA-Umbrella-Sunshade-Size-ML/p/158979)（$395；庫存：缺貨）
+- [Lucky Brand 女睡衣 3件組](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Lucky-Brand-Ladies-Sleepwear-3-Piece-Set/p/1961564)（$629；庫存：缺貨）
+- [Tommy Hilfiger 女內褲 5入組 L](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Tommy-Hilfiger-Ladies-Bikini-Underwear-5-Pack-Set-L/p/1941421)（$639；庫存：缺貨）
+- [順天本草 芙蓉生化飲 100毫升 X 24入](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Siwu-Shenghua-Essence-with-Mulberry-100-ml-X-24-Count/p/152053)（$935；庫存：有貨）
+- [日本製圓形小餐盤 8件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Japanese-Small-Plates-8-Piece-Set/p/173256)（$759；庫存：有貨）
+- [Volvic 天然礦泉水 750毫升 X 12瓶](https://www.costco.com.tw/Food-Dining/Drinks/Water-Sparkling-Water/Volvic-Mineral-Water-750-ml-X-12-Count/p/125524)（$439；庫存：有貨）
+- [0.24克拉 14K白K金 圓形鑽石耳環 VS2/I](https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Earrings/024-ctw-14kt-White-Gold-Round-Diamond-Earrings-VS2I/p/2092134)（$32,999；庫存：有貨）
+- [Mr. Brownie 巧克力布朗尼 40入](https://www.costco.com.tw/Food-Dining/Snacks/Snack-Cakes/Mr-Brownie-Chocolate-Brownie-40-Count/p/153753)（$429；庫存：有貨）
+- [Hario V60 手沖咖啡套組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Hario-V60-Coffee-Server-Set/p/164533)（$1,659；庫存：有貨）
+
+### 本次未收錄（不代表優惠已結束）
+
+- [森永in果凍 (維他命) 百香果口味 180公克 X 18入](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Morinaga-in-Jelly-Vitamin-Passion-Fruit-Flavor-180-g-X-18-CountIN-Jelly-Vitamin-Passion-Fruit-Flavor-180-g-X-18-Count/p/207056)（$429；庫存：有貨）
+- [匠拌麵 鵝油金蒜拌麵 111公克 X 10包](https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Kung-Fu-Noodles-Premium-Goose-Oil-with-Crispy-Garlic-Flakes-111-g-X-10-Pack/p/236652)（$349；庫存：有貨）
+- [Astonish 英國潔 抑菌除污浴廁清潔劑 750毫升 X 3入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Astonish-Bathroom-Cleaner-Fresh-Breeze-750-ml-X-3-Count/p/130434)（$439；庫存：有貨）
+- [Youtheory 薑黃萃取加胡椒鹼綜合膠囊 180粒](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Youtheory-Turmeric-Extra-Strength-180-Capsules/p/126942)（$1,619；庫存：有貨）
+- [Cat Chow 貓乾糧燒烤嫩雞海陸拼盤 6.8公斤](https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Dry-Wet-Food/Cat-Chow-Dry-Cat-Food-Chicken-and-Tuna-Flavour-68-kg/p/340354)（$614；庫存：有貨）
+- [Tempo 純水濕巾迷你裝小彩箱 8張 X 20包 X 6箱](https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Tempo-Pure-Water-Wipes-Mini-Pack-8-Sheet-X-20-Pack-X-6-Box/p/161385)（$799；庫存：有貨）
+- [F-SEASONS 60吋極致撥水全碳纖直傘](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Accessories/F-SEASONS-60-inch-Automatic-Umbrella/p/155784-B)（$789；庫存：缺貨）
+- [Tunap 978 汽油引擎燃燒室清潔劑 200毫升 X 2入](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Car-Oils-Fluids/Tunap-978-Combustion-Chamber-Cleaner-200-ml-X-2-Pack/p/134297)（$1,299；庫存：有貨）
+- [IRIS 4.0 塵蟎機 IC-FAC3](https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/IRIS-40-Dust-Mite-Machine-IC-FAC3/p/156485)（$2,119；庫存：有貨）
+- [聖誕抗碎裝飾球 80件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Christmas-Shatterproof-Ornaments-80-Piece-Set/p/1929725)（$959；庫存：缺貨）
+- [198公分 / 6.5呎 LED 聖誕樹](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/198-cm-65-ft-Pre-Lit-LED-Tree/p/1785079)（$7,439；庫存：有貨）
+- [CASA 單人天然乳膠Q彈床墊 91公分 X 190公分 X 7.5公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Mattress-Toppers/CASA-Natural-Latex-Mattress-Topper-91-cm-X-190-cm-X-75-cm/p/127337)（$3,509；庫存：有貨）
+- [Carrera 1:50 迷你卡丁遙控車 瑪利歐 / 6歲以上](https://www.costco.com.tw/Household-Baby-Toys/Toys/Outdoor-Play/Carrera-150-Mario-Kart-Mini-RC-Mario-Ages-6-and-up/p/162558)（$615；庫存：有貨）
+- [4.5呎 奇幻造型樹](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/45-ft-Whimsical-Tree/p/1929667)（$1,439；庫存：有貨）
+- [Carrera Mario Kart 1:32 卡丁遙控車 瑪利歐 / 6歲以上](https://www.costco.com.tw/Household-Baby-Toys/Toys/Outdoor-Play/Carrera-Mario-Kart-132-Race-Kart-Remote-Control-Mario-Ages-6-and-Up/p/155081)（$949；庫存：有貨）
+- [Simon Li 全牛皮雙人沙發](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Simon-Li-Leather-Sofa/p/1752659)（$19,999；庫存：有貨）
+- [Caliphil 美國棉雙人特大薄被套 242公分 X 212公分 芳蘭](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Caliphil-Duvet-Cover-242-cm-X-212-cm-Orchid/p/159410)（$1,399；庫存：有貨）
+- [Caliphil 美國棉單人床包被套三件組 107公分 X 190公分 凱絲琳](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Caliphil-Duvet-3-Piece-Set-107-cm-X-190-cm-Green/p/159387)（$1,439；庫存：有貨）
 
 完整清單請查看專案中的 `output/latest.md`。
