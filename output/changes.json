@@ -1,98 +1,22 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 21:30",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 08:53",
   "has_previous": true,
-  "added": [
+  "added": [],
+  "removed": [],
+  "price_changes": [
     {
-      "name": "淡水珍珠項鍊 14K黃K金 7公釐-7.5公釐",
-      "price": "$16,399",
+      "name": "Hamlet 聖誕造型含餡巧克力禮盒 390公克",
+      "price": "$297",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/ha7/436453827313694.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "IRIS OHYAMA WOOZOO球型空氣循環扇 PCF-SC15T-CT",
-      "price": "$1,269",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-OHYAMA-WOOZOO-Circulator-Fan-PCF-SC15T-CT/p/2354207",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/h9d/329850798506014.jpg",
-      "category": "家電 3C"
+      "old_price": "$377",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Hamlet-Christmas-Figurines-Box-390-g/p/419054",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb0/hc0/509161256419358.jpg",
+      "category": "食品飲料"
     }
-  ],
-  "removed": [
-    {
-      "name": "三層置物推車",
-      "price": "$2,097",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/3-Tier-Hudson-Bar-Cart/p/172241",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h35/432046584889374.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "Jezebel 女無袖連身洋裝",
-      "price": "$197",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Dress/p/1982075",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5e/hbf/422091092099102.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Bayside Furnishings 可升降吧檯椅",
-      "price": "$2,997",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Dining-Sets/Bayside-Furnishings-Gas-Lift-Barstool/p/1862009",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h73/401756136734750.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "IRIS OHYAMA WOOZOO球型空氣循環扇 PCF-SC15T-CT",
-      "price": "$1,269",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-Woozoo-Circulator-Fan-PCF-SC15T-CT/p/2354207",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/h9d/329850798506014.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "Allertect 涼感抱枕 20公分 X 100公分",
-      "price": "$859",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Allertect/Allertect-Ice-Body-Pillow-20-cm-X-100-cm/p/642617",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he9/h71/467794401132574.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "聲寶 16吋 機械式立扇 SK-GF16X",
-      "price": "$1,359",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/SAMPO-16-inch-Mechanical-Fan-SK-GF16X/p/158738",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h97/h2d/454769487413278.jpg",
-      "category": "家電 3C"
-    }
-  ],
-  "price_changes": []
+  ]
 }
