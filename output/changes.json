@@ -1,149 +1,206 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10 12:22",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 03:57",
   "has_previous": true,
   "added": [
     {
-      "name": "137公分 / 4.5呎 LED 盆裝聖誕樹",
-      "price": "$2,989",
-      "original_price": "$3,919",
-      "discount_amount": "$930",
-      "promotion": "商品已折價$930 含運",
+      "name": "Webber Naturals 維生素 D 咀嚼錠 240錠",
+      "price": "$357",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/137-cm-45-ft-Pre-Lit-LED-Potted-Tree/p/1785046",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h63/hb8/384281325371422.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "10吋 金屬雪人擺飾",
-      "price": "$429",
-      "original_price": "$629",
-      "discount_amount": "$200",
-      "promotion": "商品已折價$200 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/10-inch-Metal-Snowman/p/1851686",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h78/h83/491324530458654.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "香蕉船 兒童防曬乳液 SPF 50+ PA++++ 90毫升 X 3入",
-      "price": "$479",
-      "original_price": "$599",
-      "discount_amount": "$120",
-      "promotion": "商品已折價$120 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h53/h16/349175387750430.jpg",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h0d/h44/365330136334366.jpg",
       "category": "保健美容"
     },
     {
-      "name": "聖誕節擺飾 4件組",
-      "price": "$719",
-      "original_price": "$1,069",
-      "discount_amount": "$350",
-      "promotion": "商品已折價$350 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4f/h71/502597124030494.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
-      "price": "$575",
-      "original_price": "$975",
-      "discount_amount": "$400",
-      "promotion": "商品已折價$400 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/he1/501515007852574.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "LED 璀璨耶誕擺飾 2件組",
-      "price": "$699",
-      "original_price": "$929",
-      "discount_amount": "$230",
-      "promotion": "商品已折價$230 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h16/501515001102366.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "DJI Osmo 360 套裝組 雙電池+自拍棒+收納包",
-      "price": "$12,119",
-      "original_price": "$14,119",
-      "discount_amount": "$2,000",
-      "promotion": "商品已折價$2,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/DJI-Osmo-360-Bundle-Battery-X-2-Selfie-Stick-X-1-Bag-X-1/p/159985",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1a/h3a/466558749507614.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
-      "price": "$469",
-      "original_price": "$1,069",
-      "discount_amount": "$600",
-      "promotion": "商品已折價$600 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h2f/492247863885854.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "科克蘭 雙面包裝紙 多種款式選擇",
-      "price": "$465",
-      "original_price": "$599",
-      "discount_amount": "$134",
-      "promotion": "商品已折價$134 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/hec/524872811773982.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "科克蘭 耶穌誕生組 14件組",
-      "price": "$2,997",
+      "name": "奇美 冷凍港點三重奏 960公克",
+      "price": "$347",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Nativity-Set-14-Piece-Set/p/1851698",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3a/h61/492247826825246.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "雪色森林小鎮",
-      "price": "$2,997",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Snowy-Woodland-Village/p/1851480",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h22/hf7/492247824891934.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "科克蘭 核桃 1.36公斤",
-      "price": "$415",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Shelled-Walnuts-136-kg/p/999987",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hdd/117962439327774.jpg",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chi-Mei-Frozen-Dim-Sum-Set-960g/p/246436",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha4/h2a/399197037658142.jpg",
       "category": "食品飲料"
     },
     {
-      "name": "科克蘭 核桃 1.36公斤 X 10袋",
-      "price": "$3,999",
+      "name": "Nautica 男長袖上衣",
+      "price": "$849",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Kirkland-Signature-Walnuts-Halves-136-kg-X-10-Pack/p/299987",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc8/h60/168536168988702.jpg",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Nautica-Mens-Long-Sleeve-Fleece-Sweatshirt/p/136164",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h6d/413421122715678.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Oh!Sunny 兒童防曬外套",
+      "price": "$467",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/OhSunny-Kids-Sun-Protection-Jacket/p/160709",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/hcf/471216400007198.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Havaianas 男夾腳拖鞋",
+      "price": "$497",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Havaianas-Mens-Flip-Flop/p/1763737",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/h9b/503356545826846.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Merrell Moab 3 女登山運動鞋",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Merrell-Moab-3-Ladies-Hiking-Shoe/p/1763686",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hee/h40/502597111971870.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
+      "price": "$307",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Adidas 女戶外涼鞋",
+      "price": "$497",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Adidas-Ladies-Outdoor-Sandals/p/154891",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h6e/h85/466558441881630.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Jezebel 女連身洋裝",
+      "price": "$447",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Midi-Dress/p/1912121",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h35/451293688692766.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "金博家 粉紅鹽檸檬飲 500毫升 X 12入",
+      "price": "$197",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Jinbo-Pink-Salt-Lemonade-500-ml-X-12-Count/p/142480",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfa/h32/188147690536990.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Banana Republic 女長袖襯衫",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Banana-Republic-Ladies-Long-Sleeve-Shirt/p/1974301",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd6/he7/453636849991710.jpg",
+      "category": "服飾配件"
+    }
+  ],
+  "removed": [
+    {
+      "name": "黑橋牌 黑胡椒豬肉條 450公克",
+      "price": "$419",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Black-Bridge-Thick-Pork-Jerky-Black-Pepper-450-g/p/156857",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hb3/400499444875294.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Banana Republic Luxe Touch 男短袖Polo衫",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Luxe-Touch-Mens-Short-Sleeve-Polo-Shirt/p/1588968",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hff/h83/471216340926494.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "United Colors of Benetton 男短袖Polo衫",
+      "price": "$497",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/United-Colors-of-Benetton-Mens-Short-Sleeve-Polo-Shirt/p/152245",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/h8e/472952133517342.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "United Colors of Benetton 男卡其長褲",
+      "price": "$647",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/United-Colors-of-Benetton-Mens-Chino-Pant/p/152215",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h9f/472591330508830.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Golden Island 韓式燒烤風味豬肉乾 410公克",
+      "price": "$297",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Golden-Island-Korean-BBQ-Pork-Jerky-410-g/p/916186",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7d/hb1/449275618000926.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "A&R 草莓凍乾黑巧克力球 250 公克",
+      "price": "$207",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/AR-Freeze-Dried-Strawberries-Coated-in-Dark-Chocolate-250-g/p/4744884",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/hc1/473820343271454.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "淡水珍珠項鍊 14K黃K金 7公釐-7.5公釐",
+      "price": "$16,399",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/ha7/436453827313694.jpg",
       "category": "其他"
     },
     {
@@ -158,54 +215,32 @@
       "category": "保健美容"
     }
   ],
-  "removed": [
-    {
-      "name": "香蕉船 兒童防曬乳液 SPF 50+ PA++++ 90毫升 X 3入",
-      "price": "$479",
-      "original_price": "$599",
-      "discount_amount": "$120",
-      "promotion": "商品已折價$120 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/403688",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h53/h16/349175387750430.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "DJI Osmo 360 套裝組 雙電池+自拍棒+收納包",
-      "price": "$12,119",
-      "original_price": "$14,119",
-      "discount_amount": "$2,000",
-      "promotion": "商品已折價$2,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/p/159985",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1a/h3a/466558749507614.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "TCL 98吋 C7L 頂級 SQD-Mini LED 量子智能連網液晶顯示器 不含視訊盒 98C7L",
-      "price": "$100,799",
-      "original_price": "$125,999",
-      "discount_amount": "$25,200",
-      "promotion": "商品已折價$25,200 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161709",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h48/hfd/490097890000926.jpg",
-      "category": "其他"
-    }
-  ],
   "price_changes": [
     {
-      "name": "李錦記 勁麻青花椒油 300毫升",
-      "price": "$197",
+      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
+      "price": "$439",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "old_price": "$259",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Lee-Kum-Kee-Tingly-Green-Peppercorn-Oil-300-ml/p/165320",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h7d/416282391347230.jpg",
+      "old_price": "$359",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
       "category": "食品飲料"
+    },
+    {
+      "name": "Hopeon 旅行壓縮收納袋 3入",
+      "price": "$849",
+      "original_price": "$1,049",
+      "discount_amount": "$200",
+      "promotion": "商品已折價$200 含運",
+      "stock_status": "缺貨",
+      "old_price": "$799",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/Hopeon-Travel-Compression-Pouch-3-Pack/p/693316",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
+      "category": "家具家居"
     }
   ]
 }
