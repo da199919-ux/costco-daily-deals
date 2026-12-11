@@ -1,30 +1,65 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11 03:57",
+  "generated_at": "2026-12-11 18:27",
   "has_previous": true,
   "added": [
     {
-      "name": "Webber Naturals 維生素 D 咀嚼錠 240錠",
-      "price": "$357",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
+      "name": "歌舞伎揚 綜合米菓 22公克 X 30入",
+      "price": "$389",
+      "original_price": "$485",
+      "discount_amount": "$96",
+      "promotion": "商品已折價$96 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0d/h44/365330136334366.jpg",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kabukiage-Mix-Rice-Crackers-22-g-X-30-Pack/p/117499",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/ha2/256217478922270.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Webber Naturals 綜合消化酵素咀嚼片 270片",
+      "price": "$314",
+      "original_price": "$389",
+      "discount_amount": "$75",
+      "promotion": "商品已折價 $75 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Webber-Naturals-Smooth-Digest-Chewable-Papaya-Enzyme-270-Tablet/p/112987",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/hd4/272954706001950.jpg",
       "category": "保健美容"
     },
     {
-      "name": "奇美 冷凍港點三重奏 960公克",
-      "price": "$347",
+      "name": "力度伸 三重配方口嚼錠 180錠 (90錠 X 2入)",
+      "price": "$599",
+      "original_price": "$749",
+      "discount_amount": "$150",
+      "promotion": "商品已折價 $150 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Kids-Health/Redoxon-Triple-Action-Chewable-180-Tablet-90-Tablet-X-2-bottle/p/146099",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/hd5/262500207132702.jpg",
+      "category": "保健美容"
+    },
+    {
+      "name": "Organika 山桑子萃取膠囊 120粒",
+      "price": "$697",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chi-Mei-Frozen-Dim-Sum-Set-960g/p/246436",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha4/h2a/399197037658142.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Organika-Bilberry-Myrtille-Extract-60-mg-120-Capsule/p/147174",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/h69/469716642463774.jpg",
+      "category": "保健美容"
     },
+    {
+      "name": "Karakida 日本信州蕎麥麵 200公克 X 5入",
+      "price": "$329",
+      "original_price": "$349",
+      "discount_amount": "$20",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Karakida-Soba-Noodles-200-g-X-5-Pack/p/551230",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he3/h06/139437317292062.jpg",
+      "category": "食品飲料"
+    }
+  ],
+  "removed": [
     {
       "name": "Nautica 男長袖上衣",
       "price": "$849",
@@ -37,80 +72,14 @@
       "category": "服飾配件"
     },
     {
-      "name": "Oh!Sunny 兒童防曬外套",
-      "price": "$467",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
+      "name": "沛綠雅 生薑萊姆風味氣泡水 330毫升 X 24入",
+      "price": "$859",
+      "original_price": "$1,059",
+      "discount_amount": "$200",
+      "promotion": "商品已折價$200 含運",
       "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/OhSunny-Kids-Sun-Protection-Jacket/p/160709",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/hcf/471216400007198.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Havaianas 男夾腳拖鞋",
-      "price": "$497",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Havaianas-Mens-Flip-Flop/p/1763737",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/h9b/503356545826846.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Merrell Moab 3 女登山運動鞋",
-      "price": "$500",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "狀態未知",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Merrell-Moab-3-Ladies-Hiking-Shoe/p/1763686",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hee/h40/502597111971870.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
-      "price": "$307",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Adidas 女戶外涼鞋",
-      "price": "$497",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Adidas-Ladies-Outdoor-Sandals/p/154891",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6e/h85/466558441881630.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Jezebel 女連身洋裝",
-      "price": "$447",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Midi-Dress/p/1912121",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h35/451293688692766.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "金博家 粉紅鹽檸檬飲 500毫升 X 12入",
-      "price": "$197",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Jinbo-Pink-Salt-Lemonade-500-ml-X-12-Count/p/142480",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfa/h32/188147690536990.jpg",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Maison-Perrier-Lime-Ginger-Sparkling-Water-330-ml-X-24-Count/p/1404546",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/h2a/509161085894686.jpg",
       "category": "食品飲料"
     },
     {
@@ -125,122 +94,5 @@
       "category": "服飾配件"
     }
   ],
-  "removed": [
-    {
-      "name": "黑橋牌 黑胡椒豬肉條 450公克",
-      "price": "$419",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Black-Bridge-Thick-Pork-Jerky-Black-Pepper-450-g/p/156857",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hb3/400499444875294.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Banana Republic Luxe Touch 男短袖Polo衫",
-      "price": "$500",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "狀態未知",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Luxe-Touch-Mens-Short-Sleeve-Polo-Shirt/p/1588968",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hff/h83/471216340926494.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "United Colors of Benetton 男短袖Polo衫",
-      "price": "$497",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/United-Colors-of-Benetton-Mens-Short-Sleeve-Polo-Shirt/p/152245",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/h8e/472952133517342.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "United Colors of Benetton 男卡其長褲",
-      "price": "$647",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/United-Colors-of-Benetton-Mens-Chino-Pant/p/152215",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h9f/472591330508830.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Golden Island 韓式燒烤風味豬肉乾 410公克",
-      "price": "$297",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Golden-Island-Korean-BBQ-Pork-Jerky-410-g/p/916186",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7d/hb1/449275618000926.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "A&R 草莓凍乾黑巧克力球 250 公克",
-      "price": "$207",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/AR-Freeze-Dried-Strawberries-Coated-in-Dark-Chocolate-250-g/p/4744884",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/hc1/473820343271454.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "淡水珍珠項鍊 14K黃K金 7公釐-7.5公釐",
-      "price": "$16,399",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Jewelry-Gold/Pearl/Pearl-Necklaces/Freshwater-Pearl-Pendant-14K-Yellow-Gold-7-mm-75-mm/p/2032777",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/ha7/436453827313694.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "米森 無加糖分離大豆蛋白飲 可可 1250公克",
-      "price": "$1,379",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Plant-Based-Protein/Vilson-Soy-Protein-lsolate-No-Extra-Sugar-Added-Cocoa-1250-g/p/159497",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfc/hde/451293325492254.jpg",
-      "category": "保健美容"
-    }
-  ],
-  "price_changes": [
-    {
-      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
-      "price": "$439",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "old_price": "$359",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Hopeon 旅行壓縮收納袋 3入",
-      "price": "$849",
-      "original_price": "$1,049",
-      "discount_amount": "$200",
-      "promotion": "商品已折價$200 含運",
-      "stock_status": "缺貨",
-      "old_price": "$799",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/Hopeon-Travel-Compression-Pouch-3-Pack/p/693316",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
-      "category": "家具家居"
-    }
-  ]
+  "price_changes": []
 }
