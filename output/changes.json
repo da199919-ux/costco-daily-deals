@@ -1,8 +1,76 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 12:23",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 03:56",
   "has_previous": true,
   "added": [
+    {
+      "name": "飛利浦 手沖美式咖啡機 HD7781",
+      "price": "$3,239",
+      "original_price": "$4,099",
+      "discount_amount": "$860",
+      "promotion": "商品已折價 $860 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-American-Coffee-Machine-HD7781/p/162416",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "原萃 冷萃四季春茶 450毫升 X 24入",
+      "price": "$489",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Real-Leaf-Four-Season-Spring-Cold-Brew-Tea-450-ml-X-24-Count/p/160960",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "洽富 台灣冷凍氣冷雞半雞切塊 600公克 X 8入",
+      "price": "$1,069",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Charming-Food-Taiwan-Frozen-Air-Chilled-Chopped-Chicken-Half-600g-X-8-Count/p/141709",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h76/h37/173234191761438.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "科克蘭 核桃 1.36公斤",
+      "price": "$415",
+      "original_price": "$529",
+      "discount_amount": "$114",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/999987",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hdd/117962439327774.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
+      "price": "$307",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Richelieu 車庫收納掛勾 15件組",
+      "price": "$447",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Tools-Storage/Richelieu-Garage-Organization-System-15-Piece-Set/p/1912979",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb7/he6/437687451713566.jpg",
+      "category": "家具家居"
+    }
+  ],
+  "removed": [
     {
       "name": "飛利浦 手沖美式咖啡機 HD7781",
       "price": "$3,239",
@@ -13,28 +81,6 @@
       "url": "https://www.costco.com.tw/p/162416",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
       "category": "其他"
-    },
-    {
-      "name": "Buffalo 男內褲 5入組",
-      "price": "$649",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Buffalo-Mens-Boxer-Briefs-5-Pack/p/160716",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/h20/503697350361118.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "中衛 醫療口罩 200入",
-      "price": "$529",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Home-Health-Care/First-Aid-Supplies/CSD-Medical-Mask-200-Piece/p/133133",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/he8/80975828615198.webp",
-      "category": "保健美容"
     },
     {
       "name": "原萃 冷萃四季春茶 450毫升 X 24入",
@@ -48,94 +94,6 @@
       "category": "食品飲料"
     },
     {
-      "name": "Ocean Spray 100% 蔓越莓綜合果汁 250毫升 X 18入",
-      "price": "$399",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Ocean-Spray/Ocean-Spray-100-Cranberry-Juice-250-ml-X-18-Pack/p/126581",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h63/h76/30056564883486.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "麥提莎 麥芽脆心牛奶巧克力分享包 528公克",
-      "price": "$499",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h39/h48/263832345378846.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "科克蘭 鹽烤夏威夷果仁 680公克",
-      "price": "$629",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Dry-Roasted-Macadamia-680-g/p/126979",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/h4a/69176989515806.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Tresanti 電動升降桌",
-      "price": "$5,999",
-      "original_price": "$7,399",
-      "discount_amount": "$1,400",
-      "promotion": "商品已折價$1,400 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Tresanti-Adjustable-Desk/p/1646074",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/h55/329177256460318.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "湖池屋 酸叭姆久平切洋芋片 清爽梅子口味 550 公克",
-      "price": "$229",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Koikeya-Suppa-Mucho-Potato-Chips-Ume-Plum-Flavor-550-g/p/1111713",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/h30/415897099272222.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "威德 雙茶花速崩錠 210錠",
-      "price": "$929",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Camellia-210-Tablets/p/993600",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4f/h30/15595251892254.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "艾瑪絲 頭皮養護三步驟組",
-      "price": "$1,199",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/AROMASE-3-Piece-Scalp-Treatment-Set/p/159776",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h3a/455933380460574.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "利口樂瑞士草本喉糖 原味 330公克 X 2入",
-      "price": "$609",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Ricola-Swiss-Herb-Candy-Original-330-g-X-2-Pack/p/142478",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h0d/187494378176542.jpg",
-      "category": "保健美容"
-    },
-    {
       "name": "洽富 台灣冷凍氣冷雞半雞切塊 600公克 X 8入",
       "price": "$1,069",
       "original_price": "",
@@ -147,37 +105,15 @@
       "category": "食品飲料"
     },
     {
-      "name": "Sony PlayStation 5 DualSense 無線控制器 珍珠白 + 充電座",
-      "price": "$3,329",
-      "original_price": "",
-      "discount_amount": "",
+      "name": "科克蘭 核桃 1.36公斤",
+      "price": "$415",
+      "original_price": "$529",
+      "discount_amount": "$114",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Video-Games-Consoles/Sony-PlayStation-5-DualSense-Wireless-Controller-Pearl-White-Charging-Station/p/161796",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h11/h18/486580137721886.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "老協珍 冷凍芋泥鴨球 440公克",
-      "price": "$579",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Taro-Duck-Meatballs-440-g/p/156743",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he8/hf8/400800568082462.jpg",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Shelled-Walnuts-136-kg/p/999987",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hdd/117962439327774.jpg",
       "category": "食品飲料"
-    },
-    {
-      "name": "岩谷 3.5kW 雙重防風卡式爐 CB-KZ-3 含外盒",
-      "price": "$1,999",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Camp-Kitchen-Cooking-Gear/Iwatani-35kW-Cassette-Gas-Stove-CB-KZ-3-with-Case/p/140066",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h33/h29/149676462080030.jpg",
-      "category": "其他"
     },
     {
       "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
@@ -213,386 +149,5 @@
       "category": "其他"
     }
   ],
-  "removed": [
-    {
-      "name": "飛利浦 手沖美式咖啡機 HD7781",
-      "price": "$3,239",
-      "original_price": "$4,099",
-      "discount_amount": "$860",
-      "promotion": "商品已折價 $860 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-American-Coffee-Machine-HD7781/p/162416",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "大成 冷凍香酥原味炸雞柳 1.7公斤",
-      "price": "$439",
-      "original_price": "$559",
-      "discount_amount": "$120",
-      "promotion": "商品已折價$120 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Dachan-Frozen-Original-Fried-Chicken-Breast-Strips-17-kg/p/153647",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h73/h61/368495304835102.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Evian 天然礦泉水 1500毫升 X 12入",
-      "price": "$574",
-      "original_price": "$719",
-      "discount_amount": "$145",
-      "promotion": "商品已折價$145 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Water-Sparkling-Water/Evian-Natural-Mineral-Water-1500-ml-X-12-Count/p/217407",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h72/h15/81353860284446.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "傳六 什錦豆 365公克 X 8入",
-      "price": "$1,389",
-      "original_price": "$1,649",
-      "discount_amount": "$260",
-      "promotion": "商品已折價 $260 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Grains-Nuts-Snacks/Denroku-Japanese-Mix-Salty-Snacks-365-g-X-8-Count/p/174561",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h6a/168536155160606.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "亞細亞田園 冷凍智利綜合莓果 1.5公斤 X 6包",
-      "price": "$1,885",
-      "original_price": "$2,359",
-      "discount_amount": "$474",
-      "promotion": "商品已折價 $474 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Asia-Farm/Asia-Farm-Frozen-Mixed-Berries-15-kg-X-6-Pack/p/1866580",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h34/h00/382254199439390.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "米森 好菌搖搖私密蔓越莓茶 4公克 X 21包",
-      "price": "$399",
-      "original_price": "$499",
-      "discount_amount": "$100",
-      "promotion": "商品已折價 $100 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Vilson-Cranberry-Tea-4-g-X-21-Pack/p/150739",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h84/308063181930526.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "威德 馬卡精力飲 30毫升 X 24包",
-      "price": "$719",
-      "original_price": "$899",
-      "discount_amount": "$180",
-      "promotion": "商品已折價 $180 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Maca-Power-Drink-30-ml-X-24-Pack/p/218676",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc2/h64/153754041548830.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "Cat's Best 凱優黑標凝結木屑砂 強效除臭 2.5公斤 X 4入",
-      "price": "$709",
-      "original_price": "$879",
-      "discount_amount": "$170",
-      "promotion": "商品已折價$170 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/c/Cats-Best-Sensitive-Clumping-Cat-Litter-25-kg-X-4-Count/p/130494",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h00/h89/67579112652830.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "名廚美饌 膠原蛋白薏仁露 30公克 X 30入",
-      "price": "$379",
-      "original_price": "$479",
-      "discount_amount": "$100",
-      "promotion": "商品已折價 $100 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/PGi-Cuisine-De-Chef-Barley-with-Collagen-Drink-30-g-X-30-Count/p/37693",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h10/hf6/15916546752542.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Sunbeam 夏繽電熱披肩",
-      "price": "$1,099",
-      "original_price": "$1,399",
-      "discount_amount": "$300",
-      "promotion": "商品已折價 $300 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Home-Health-Care/Supports-Braces-Pain-Relief/Sunbeam-Heating-Wrap-Neck-and-Shoulder/p/117898",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/hfa/10330775552030.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "Binggrae 香草牛奶 保久調味乳 200毫升 X 24入",
-      "price": "$539",
-      "original_price": "$679",
-      "discount_amount": "$140",
-      "promotion": "商品已折價 $140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Binggrae-Vanilla-Flavored-Milk-Drink-200-ml-X-24-Pack/p/298726",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf2/he4/448868562534430.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "格力高 杏仁果效果 無糖杏仁果飲 200毫升 X 12入",
-      "price": "$315",
-      "original_price": "$399",
-      "discount_amount": "$84",
-      "promotion": "商品已折價$84 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Glico-Almond-Koka-Unsweetened-200-ml-X-12-Count/p/235621",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h9c/488032647249950.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "高樂氏 寵物尿液去漬噴霧 709毫升 X 3入",
-      "price": "$299",
-      "original_price": "$379",
-      "discount_amount": "$80",
-      "promotion": "商品已折價 $80 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Clorox-Pet-Urine-Remover-709-ml-X-3-Count/p/161792",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hed/hd0/485751156015134.jpg",
-      "category": "日用品／母嬰／玩具"
-    },
-    {
-      "name": "La Belle 全方位好眠蝶型記憶枕 61公分 X 38公分 X 12公分",
-      "price": "$999",
-      "original_price": "$1,259",
-      "discount_amount": "$260",
-      "promotion": "商品已折價$260 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/La-Belle-Butterfly-Memory-Foam-Pillow-61-cm-X-38-cm-X-12-cm/p/163509",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h37/h2b/522083841245214.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "Super X 頂級分離乳清蛋白飲 Plus 奶茶風味 450毫升 X 24入",
-      "price": "$1,759",
-      "original_price": "$2,199",
-      "discount_amount": "$440",
-      "promotion": "商品已折價 $440 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Ready-to-Drink-Protein/Super-X-Whey-Protein-Shake-Plus-Milk-Tea-Flavor-450-ml-X-24-Count/p/135520",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdc/h84/103208426635294.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "橘子工坊 多功能小蘇打粉 4公斤",
-      "price": "$239",
-      "original_price": "$299",
-      "discount_amount": "$60",
-      "promotion": "商品已折價 $60 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Orange-House-100-Baking-Soda-4-kg/p/134566",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h02/hfa/277253354618910.jpg",
-      "category": "日用品／母嬰／玩具"
-    },
-    {
-      "name": "風倍清 織物除菌消臭噴霧 高效除臭 370毫升 + 補充包 320毫升 X 4入",
-      "price": "$411",
-      "original_price": "$525",
-      "discount_amount": "$114",
-      "promotion": "商品已折價 $114 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Pest-Control-Air-Care/Febreze-Fabric-Refresher-Gold-370-ml-Refill-320-ml-X-4-Count/p/215928",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h51/hbc/505969141383198.jpg",
-      "category": "日用品／母嬰／玩具"
-    },
-    {
-      "name": "Reynolds 雷諾茲 保鮮膜 30公分 X 300公尺",
-      "price": "$329",
-      "original_price": "$399",
-      "discount_amount": "$70",
-      "promotion": "商品已折價$70 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/Reynolds-Plastic-Food-Wrap-30-cm-X-300-m/p/68080",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/he0/34958971404318.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "味滋康 果香柚子醋醬汁 1公升",
-      "price": "$289",
-      "original_price": "$359",
-      "discount_amount": "$70",
-      "promotion": "商品已折價$70 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Mizkan-Yuzu-Ponzu-Citrus-Seasoned-Soy-Sauce-1-L/p/132570",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h8e/h16/132368160358430.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "盛香珍 Energy Time 機能凍飲 電解質 Plus 180公克 X 18入",
-      "price": "$379",
-      "original_price": "$479",
-      "discount_amount": "$100",
-      "promotion": "商品已折價$100 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Sports-Energy/Sheng-Xiang-Zhen-Energy-Time-Electrolytes-Plus-180-g-X-18-Pack/p/160495",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5b/hff/467458813263902.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "Frey 綜合瑞士巧克力球 旋轉木馬款音樂鐵盒 380公克",
-      "price": "$429",
-      "original_price": "$529",
-      "discount_amount": "$100",
-      "promotion": "商品已折價 $100 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Frey-Assorted-Chocolate-Carousel-Music-Tin-380-g/p/772027",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha4/h69/504583154696222.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "洽富 冷凍二節翅 500公克 X 8入",
-      "price": "$659",
-      "original_price": "$749",
-      "discount_amount": "$90",
-      "promotion": "商品已折價$90 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Charming-Food-Air-Chilled-Chicken-Wings-500-g-X-8-Count/p/158983",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h45/h26/420739690364958.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "百仕可 PF+ 運動營養 胺基酸能量膠 甜橙香檸風味 45公克 X 10入",
-      "price": "$419",
-      "original_price": "$529",
-      "discount_amount": "$110",
-      "promotion": "商品已折價$110 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Sports-Energy/BOSCOGEN-PF-Sport-Nutrition-Energy-Gel-Orange-Flavor-45-g-X-10-Pack/p/161530",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hec/h5b/487711061606430.jpg",
-      "category": "保健美容"
-    },
-    {
-      "name": "La Belle 雙人加大300織純棉刺繡被套床包 4件組 180公分 X 186公分",
-      "price": "$2,399",
-      "original_price": "$2,999",
-      "discount_amount": "$600",
-      "promotion": "商品已折價 $600 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-186-cm/p/126402-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h08/h42/26784563757086.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "La Belle 雙人特大 300織純棉刺繡被套床包 4件組 180公分 X 210公分",
-      "price": "$2,769",
-      "original_price": "$3,469",
-      "discount_amount": "$700",
-      "promotion": "商品已折價 $700 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-180-cm-X-210-cm/p/128127-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h56/hf6/33958146015262.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "La Belle 雙人300織純棉刺繡被套床包 4件組 150公分 X 186公分",
-      "price": "$2,299",
-      "original_price": "$2,889",
-      "discount_amount": "$590",
-      "promotion": "商品已折價 $590 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-150-cm-X-186-cm/p/126399-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h06/h58/26784562053150.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "La Belle 雙人 300織純棉刺繡被套床包 4件組 150公分 X 186公分",
-      "price": "$2,299",
-      "original_price": "$2,889",
-      "discount_amount": "$590",
-      "promotion": "商品已折價 $590 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-150-cm-X-186-cm/p/128121-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h07/hfb/33958139887646.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "La Belle 雙人加大 300織純棉刺繡被套床包 4件組 180公分 X 186公分",
-      "price": "$2,399",
-      "original_price": "$2,999",
-      "discount_amount": "$600",
-      "promotion": "商品已折價 $600 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidery-4-Piece-Duvet-Set-180-cm-X-186-cm/p/128124-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h05/hfd/33958142935070.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "五木 擔仔麵 144公克 X 6入",
-      "price": "$289",
-      "original_price": "$359",
-      "discount_amount": "$70",
-      "promotion": "商品已折價$70 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Wu-Mu-Danzai-Noodles-144-g-X-6-Pack/p/131467",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1e/hb0/325606189072414.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "La Belle 雙人特大300織純棉刺繡被套床包 4件組 180公分 X 210公分",
-      "price": "$2,769",
-      "original_price": "$3,469",
-      "discount_amount": "$700",
-      "promotion": "商品已折價 $700 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-210-cm/p/126405-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7c/h94/26784564576286.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "Richelieu 車庫收納掛勾 15件組",
-      "price": "$447",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Tools-Storage/Richelieu-Garage-Organization-System-15-Piece-Set/p/1912979",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb7/he6/437687451713566.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
-      "price": "$307",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
-      "category": "食品飲料"
-    }
-  ],
-  "price_changes": [
-    {
-      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
-      "price": "$359",
-      "original_price": "$439",
-      "discount_amount": "$80",
-      "promotion": "商品已折價$80 含運",
-      "stock_status": "有貨",
-      "old_price": "$439",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Sports Research Omega-3 濃縮魚油 1250mg 150粒",
-      "price": "$1,629",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "old_price": "$1,599",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Sports-Research-Omega-3-Fish-Oil-Triple-Strength-1250mg-150-Softgel/p/240666",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf2/h84/275802915995678.jpg",
-      "category": "保健美容"
-    }
-  ]
+  "price_changes": []
 }
