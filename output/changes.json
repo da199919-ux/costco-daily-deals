@@ -1,109 +1,8 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13 03:56",
+  "generated_at": "2026-12-13 16:47",
   "has_previous": true,
   "added": [
-    {
-      "name": "飛利浦 手沖美式咖啡機 HD7781",
-      "price": "$3,239",
-      "original_price": "$4,099",
-      "discount_amount": "$860",
-      "promotion": "商品已折價 $860 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-American-Coffee-Machine-HD7781/p/162416",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "原萃 冷萃四季春茶 450毫升 X 24入",
-      "price": "$489",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Real-Leaf-Four-Season-Spring-Cold-Brew-Tea-450-ml-X-24-Count/p/160960",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "洽富 台灣冷凍氣冷雞半雞切塊 600公克 X 8入",
-      "price": "$1,069",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Charming-Food-Taiwan-Frozen-Air-Chilled-Chopped-Chicken-Half-600g-X-8-Count/p/141709",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h76/h37/173234191761438.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "科克蘭 核桃 1.36公斤",
-      "price": "$415",
-      "original_price": "$529",
-      "discount_amount": "$114",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/999987",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hdd/117962439327774.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
-      "price": "$307",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Great-Day-Mung-Bean-Smoothie-with-Oats-300-g-X-6-Pack/p/161308",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Richelieu 車庫收納掛勾 15件組",
-      "price": "$447",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Tools-Storage/Richelieu-Garage-Organization-System-15-Piece-Set/p/1912979",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb7/he6/437687451713566.jpg",
-      "category": "家具家居"
-    }
-  ],
-  "removed": [
-    {
-      "name": "飛利浦 手沖美式咖啡機 HD7781",
-      "price": "$3,239",
-      "original_price": "$4,099",
-      "discount_amount": "$860",
-      "promotion": "商品已折價 $860 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/162416",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "原萃 冷萃四季春茶 450毫升 X 24入",
-      "price": "$489",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/p/160960",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "洽富 台灣冷凍氣冷雞半雞切塊 600公克 X 8入",
-      "price": "$1,069",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/p/141709",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h76/h37/173234191761438.jpg",
-      "category": "食品飲料"
-    },
     {
       "name": "科克蘭 核桃 1.36公斤",
       "price": "$415",
@@ -116,37 +15,50 @@
       "category": "食品飲料"
     },
     {
-      "name": "得意的一天 綠豆沙燕麥牛奶露 300公克 X 6包",
-      "price": "$307",
+      "name": "TCL 85吋 RM9L 頂級 RGB-Mini LED 量子智能連網液晶顯示器 不含視訊盒 85RM9L",
+      "price": "$24,989",
+      "original_price": "$30,989",
+      "discount_amount": "$6,000",
+      "promotion": "商品已折價 $6,000；2026/07/20-08/02期間購買指定家具，買1件享85折，買2件享8折優惠。",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-85-inch-RM9L-Premium-RGB-Mini-LED-Smart-Monitor-without-Tuner-Box-85RM9L/p/161716",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h77/438072177688606.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "岩谷 3.5kW 雙重防風卡式爐 CB-KZ-3 含外盒",
+      "price": "$1,999",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/161308",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h03/h5b/473820075393054.jpg",
+      "url": "https://www.costco.com.tw/p/140066",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h33/h29/149676462080030.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
+    {
+      "name": "科克蘭 核桃 1.36公斤",
+      "price": "$415",
+      "original_price": "$529",
+      "discount_amount": "$114",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/999987",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hdd/117962439327774.jpg",
       "category": "食品飲料"
     },
     {
-      "name": "Richelieu 車庫收納掛勾 15件組",
-      "price": "$447",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
+      "name": "TCL 55吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 55C6K",
+      "price": "$24,989",
+      "original_price": "$30,989",
+      "discount_amount": "$6,000",
+      "promotion": "商品已折價 $6,000；2026/07/20-08/02期間購買指定家具，買1件享85折，買2件享8折優惠。",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/1912979",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb7/he6/437687451713566.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Ocean Spray 100% 蔓越莓綜合果汁 250毫升 X 18入",
-      "price": "$399",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/126581",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h63/h76/30056564883486.jpg",
-      "category": "其他"
+      "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/50-59-TVs/TCL-55-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-55C6K/p/153539",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h77/438072177688606.jpg",
+      "category": "家電 3C"
     }
   ],
   "price_changes": []
