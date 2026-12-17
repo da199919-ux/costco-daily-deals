@@ -1,6 +1,6 @@
 # Costco 每日優惠摘要（2026-12-17）
 
-更新時間：2026-12-17 02:10（台灣時間）
+更新時間：2026-12-17 08:24（台灣時間）
 共整理出 **318** 項官方線上優惠。
 本次共讀取 **333** 個官方商品頁面。
 庫存狀態：有貨 **220** 項、缺貨 **92** 項、待確認 **6** 項。
@@ -14,8 +14,8 @@
 | 食品飲料 | 71 |
 | 家具家居 | 70 |
 | 服飾配件 | 53 |
-| 家電 3C | 43 |
-| 其他 | 40 |
+| 家電 3C | 42 |
+| 其他 | 41 |
 | 保健美容 | 30 |
 | 日用品／母嬰／玩具 | 11 |
 
@@ -122,21 +122,20 @@
 
 ## 今日變化
 
-- 新增優惠：**0** 項
-- 本次未收錄：**0** 項（不代表優惠已結束）
-- 價格變動：**2** 項
+- 新增優惠：**1** 項
+- 本次未收錄：**1** 項（不代表優惠已結束）
+- 價格變動：**0** 項
 
 ### 價格變動
 
-- **漲價**：[New Choice 摩卡咖啡脆捲 1公斤](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643) $235 → $289
-- **降價**：[宏裕行 冷凍花枝蝦卷 1公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Hong-Yu-Frozen-Cuttlefish-and-Shrimp-Roll-1-kg/p/132083) $669 → $599
+- 今天沒有偵測到價格變動。
 
 ### 今日新增
 
-- 今天沒有新增優惠。
+- [正負零 23公升 除濕機 XQJ-DC020](https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/160787)（$11,599；庫存：有貨）
 
 ### 本次未收錄（不代表優惠已結束）
 
-- 本次沒有商品離開抓取清單。
+- [正負零 23公升 除濕機 XQJ-DC020](https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787)（$11,599；庫存：有貨）
 
 完整清單請查看專案中的 `output/latest.md`。

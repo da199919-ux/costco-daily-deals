@@ -1,35 +1,32 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17 02:10",
+  "generated_at": "2026-12-17 08:24",
   "has_previous": true,
-  "added": [],
-  "removed": [],
-  "price_changes": [
+  "added": [
     {
-      "name": "New Choice 摩卡咖啡脆捲 1公斤",
-      "price": "$289",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$235",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h03/79975394115614.webp",
-      "category": "食品飲料"
-    },
-    {
-      "name": "宏裕行 冷凍花枝蝦卷 1公斤",
-      "price": "$599",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "指定夏日涼感商品：買2件享8.5折，買3件享8折（結帳時依活動條件計算）",
+      "name": "正負零 23公升 除濕機 XQJ-DC020",
+      "price": "$11,599",
+      "original_price": "$14,599",
+      "discount_amount": "$3,000",
+      "promotion": "商品已折價 $3,000 含運",
       "stock_status": "有貨",
-      "old_price": "$669",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Hong-Yu-Frozen-Cuttlefish-and-Shrimp-Roll-1-kg/p/132083",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbe/h7c/64294386565150.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/160787",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h45/523569713315870.jpg",
+      "category": "其他"
     }
-  ]
+  ],
+  "removed": [
+    {
+      "name": "正負零 23公升 除濕機 XQJ-DC020",
+      "price": "$11,599",
+      "original_price": "$14,599",
+      "discount_amount": "$3,000",
+      "promotion": "商品已折價 $3,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/0-23-L-Air-Purifying-Dehumidifier-XQJ-DC020/p/160787",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h45/523569713315870.jpg",
+      "category": "家電 3C"
+    }
+  ],
+  "price_changes": []
 }
