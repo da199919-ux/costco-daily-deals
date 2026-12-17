@@ -1,29 +1,108 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17 14:17",
+  "generated_at": "2026-12-17 21:32",
   "has_previous": true,
   "added": [
     {
-      "name": "Super Mario 倒數日曆抽抽樂 / 3歲以上",
-      "price": "$745",
-      "original_price": "$1,045",
-      "discount_amount": "$300",
-      "promotion": "商品已折價$300 含運",
+      "name": "Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡",
+      "price": "$2,959",
+      "original_price": "$3,699",
+      "discount_amount": "$740",
+      "promotion": "商品已折價 $740 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Super-Mario-Advent-Calendar-Ages-3-and-Up/p/163967",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/hd1/536636056436766.jpg",
-      "category": "日用品／母嬰／玩具"
+      "url": "https://www.costco.com.tw/Automotive/p/162751",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h64/522083799400478.jpg",
+      "category": "其他"
     },
     {
-      "name": "歐司朗 LED 護眼檯燈",
-      "price": "$2,599",
-      "original_price": "$3,199",
-      "discount_amount": "$600",
-      "promotion": "商品已折價$600 含運",
+      "name": "正負零 23公升 除濕機 XQJ-DC020",
+      "price": "$11,599",
+      "original_price": "$14,599",
+      "discount_amount": "$3,000",
+      "promotion": "商品已折價 $3,000 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Lighting-Light-Bulbs/OSRAM-DRESDEN-LED-Table-Lamp-Graphite-Black/p/152339",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h85/h9f/401755727888414.jpg",
-      "category": "家具家居"
+      "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/160787",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h45/523569713315870.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Organika 山桑子萃取膠囊 120粒",
+      "price": "$697",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/147174",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/h69/469716642463774.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "東芝 Regza 55型 QLED144Hz 全陣列背光智慧顯示器 55Z670NT",
+      "price": "$18,999",
+      "original_price": "$20,299",
+      "discount_amount": "$1,300",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/156638",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h76/438072227233822.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Gallery Wigmore 布面雙人沙發",
+      "price": "$13,999",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "2026/07/20-08/02期間購買指定家具，買1件享85折，買2件享8折優惠。",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/157495",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/hbe/434798770847774.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Insta360 GO Ultra 運動攝影機套裝組",
+      "price": "$11,669",
+      "original_price": "$12,699",
+      "discount_amount": "$1,030",
+      "promotion": "商品已折價$1,030 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Digital-Mobile/Cameras/p/155144",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfe/hed/467458634678302.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 布丁狗 X 大耳狗 一起做烘焙",
+      "price": "$1,289",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Bedding/p/649366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd5/h6e/466199236476958.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 吉伊卡哇 星夜款",
+      "price": "$1,289",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Bedding/p/449366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/hbc/471216562765854.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
+    {
+      "name": "Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡",
+      "price": "$2,959",
+      "original_price": "$3,699",
+      "discount_amount": "$740",
+      "promotion": "商品已折價 $740 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Mio-Mivue-906W-4K-Dash-Camera-Wi-Fi-GPS-with-32GB-Micro-SD-Card/p/162751",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h64/522083799400478.jpg",
+      "category": "其他"
     },
     {
       "name": "正負零 23公升 除濕機 XQJ-DC020",
@@ -37,171 +116,59 @@
       "category": "家電 3C"
     },
     {
-      "name": "Yardistry 7.6呎 X 7.6呎 戶外遮陽亭",
-      "price": "$47,999",
-      "original_price": "$59,999",
-      "discount_amount": "$12,000",
-      "promotion": "商品已折價$12,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Yardistry-76-ft-X-76-ft-Cantina-Gazebo/p/1807228",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he1/hda/489126584811550.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 8.8呎 X 8.2呎 戶外遮陽亭 深灰色",
-      "price": "$47,999",
-      "original_price": "$59,999",
-      "discount_amount": "$12,000",
-      "promotion": "商品已折價$12,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-88-ft-X-82-ft-Grill-Pergola-XL-Dark-Gray/p/1807224",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/hfb/472952461099038.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 10呎 X 10呎 戶外遮陽亭 白色",
-      "price": "$49,559",
-      "original_price": "$61,999",
-      "discount_amount": "$12,440",
-      "promotion": "商品已折價$12,440 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-10-ft-X-10-ft-Louvered-Pergola-White/p/2127695",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hce/h1f/472952506056734.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Yardistry 12呎 X 14呎 戶外遮陽亭",
-      "price": "$71,999",
-      "original_price": "$89,999",
-      "discount_amount": "$18,000",
-      "promotion": "商品已折價$18,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Yardistry-12-ft-X-14-ft-Contemporary-Gazebo/p/2127608",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h85/h9d/489126753140766.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 10呎 X 10呎 戶外遮陽亭 深灰色",
-      "price": "$47,999",
-      "original_price": "$59,999",
-      "discount_amount": "$12,000",
-      "promotion": "商品已折價$12,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-10-ft-X-10-ft-Louvered-Pergola-Dark-Gray/p/2127216",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he7/h54/472952501731358.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 10呎 X 20呎 戶外遮陽亭 深灰色",
-      "price": "$87,999",
-      "original_price": "$109,999",
-      "discount_amount": "$22,000",
-      "promotion": "商品已折價$22,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-10-ft-X-20-ft-Louvered-Pergola-Dark-Gray/p/2127011",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/h71/472952498913310.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 8.8呎 X 14.4呎 戶外遮陽亭 白色",
-      "price": "$59,999",
-      "original_price": "$74,999",
-      "discount_amount": "$15,000",
-      "promotion": "商品已折價$15,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-88-ft-X-144-ft-Louvered-Pergola-White/p/1807326",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2a/ha0/472952469684254.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 8.8呎 X 14.4呎 戶外遮陽亭 深灰色",
-      "price": "$59,999",
-      "original_price": "$74,999",
-      "discount_amount": "$15,000",
-      "promotion": "商品已折價$15,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-88-ft-X-144-ft-Louvered-Pergola-Dark-Gray/p/1807225",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7d/h51/472952464900126.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Mirador 111DA 10呎 X 20呎 戶外遮陽亭 白色",
-      "price": "$87,999",
-      "original_price": "$109,999",
-      "discount_amount": "$22,000",
-      "promotion": "商品已折價$22,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Mirador-111DA-10-ft-X-20-ft-Louvered-Pergola-White/p/1690280",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h44/h55/472952456380446.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "鬼金棒 辣麻味噌拉麵 138公克 X 10入",
-      "price": "$497",
+      "name": "Organika 山桑子萃取膠囊 120粒",
+      "price": "$697",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/KIKANBO-Spicy-Miso-Ramen-138-g-X-10-Pack/p/158083",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h22/hb5/415043989471262.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Organika-Bilberry-Myrtille-Extract-60-mg-120-Capsule/p/147174",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/h69/469716642463774.jpg",
+      "category": "保健美容"
     },
     {
-      "name": "老協珍 X 晶華軒 冷凍石斑西施泡飯 1520公克",
-      "price": "$2,999",
-      "original_price": "",
-      "discount_amount": "",
+      "name": "東芝 Regza 55型 QLED144Hz 全陣列背光智慧顯示器 55Z670NT",
+      "price": "$18,999",
+      "original_price": "$20,299",
+      "discount_amount": "$1,300",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/New-Year-Dishes/Lao-Xie-Zhen-X-Silks-House-Frozen-Grouper-Crispy-Rice-Soup-1520-g/p/164023",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h1f/508719815917598.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/50-59-TVs/Toshiba-Regza-55-inch-Full-Array-QLED-144Hz-Smart-Monitor-55Z670NT/p/156638",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h76/438072227233822.jpg",
+      "category": "家電 3C"
     },
     {
-      "name": "DPS Insight 電競椅 黑金",
-      "price": "$3,849",
-      "original_price": "$4,799",
-      "discount_amount": "$950",
-      "promotion": "商品已折價$950 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/True-Innovations-Insight-Gaming-Chair-Black-Gold/p/1782904",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hef/h56/384789213642782.jpg",
+      "name": "Gallery Wigmore 布面雙人沙發",
+      "price": "$13,999",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "2026/07/20-08/02期間購買指定家具，買1件享85折，買2件享8折優惠。",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gallery-Wigmore-Fabric-Two-Seater-Sofa/p/157495",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/hbe/434798770847774.jpg",
       "category": "家具家居"
     },
     {
-      "name": "Sidiz 人體工學網布辦公椅 灰",
-      "price": "$3,489",
-      "original_price": "$4,389",
-      "discount_amount": "$900",
-      "promotion": "商品已折價$900 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Sidiz-Daily-Office-Chair-Gray/p/158418",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he2/h1f/471660196593694.jpg",
-      "category": "家具家居"
-    }
-  ],
-  "removed": [
-    {
-      "name": "正負零 23公升 除濕機 XQJ-DC020",
-      "price": "$11,599",
-      "original_price": "$14,599",
-      "discount_amount": "$3,000",
-      "promotion": "商品已折價 $3,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/p/160787",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h45/523569713315870.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "New Choice 摩卡咖啡脆捲 1公斤",
-      "price": "$289",
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 布丁狗 X 大耳狗 一起做烘焙",
+      "price": "$1,289",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/New-Choice-Crispiroll-Mocha-Flavor-1-kg/p/67643",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h03/79975394115614.webp",
-      "category": "食品飲料"
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Pompompurin-X-Cinnamoroll/p/649366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd5/h6e/466199236476958.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 吉伊卡哇 星夜款",
+      "price": "$1,289",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Chiikawa/p/449366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/hbc/471216562765854.jpg",
+      "category": "家具家居"
     }
   ],
   "price_changes": []
