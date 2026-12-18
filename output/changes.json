@@ -1,43 +1,8 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 00:26",
+  "generated_at": "2026-12-19 04:43",
   "has_previous": true,
   "added": [
-    {
-      "name": "北海 鱈魚香絲 600公克",
-      "price": "$259",
-      "original_price": "$319",
-      "discount_amount": "$60",
-      "promotion": "商品已折價$60 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/North-Sea-Fish-Snacks-600-g/p/78623",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h0e/509996218056734.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "親愛的白咖啡 二合一 30公克 X 80入",
-      "price": "$539",
-      "original_price": "$679",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "24K黃金項鍊 古法琺瑯 267厘",
-      "price": "$49,799",
-      "original_price": "$66,299",
-      "discount_amount": "$16,500",
-      "promotion": "商品已折價$16,500 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-267-li/p/159052",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7f/h15/436453405327390.jpg",
-      "category": "其他"
-    }
-  ],
-  "removed": [
     {
       "name": "親愛的白咖啡 二合一 30公克 X 80入",
       "price": "$539",
@@ -50,123 +15,18 @@
       "category": "食品飲料"
     }
   ],
-  "price_changes": [
+  "removed": [
     {
-      "name": "137公分 / 4.5呎 LED 盆裝聖誕樹",
-      "price": "$2,519",
-      "original_price": "$3,919",
-      "discount_amount": "$1,400",
-      "promotion": "商品已折價$1,400 含運",
-      "stock_status": "缺貨",
-      "old_price": "$2,554",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/137-cm-45-ft-Pre-Lit-LED-Potted-Tree/p/1785046",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h63/hb8/384281325371422.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
-      "price": "$439",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "old_price": "$359",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Intex 單人充氣沙發",
-      "price": "$247",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$347",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/Intex-Inflatable-Empire-Chair/p/142531",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/hac/209599768559646.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
-      "price": "$375",
-      "original_price": "$975",
-      "discount_amount": "$600",
-      "promotion": "商品已折價$600 含運；商品已折價$567 含運",
-      "stock_status": "缺貨",
-      "old_price": "$408",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/he1/501515007852574.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "Water Buddies 20吋 浮板",
-      "price": "$359",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$247",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Water-Sports/Water-Buddies-20-inch-Floating-Disc/p/678571",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/hdc/329850820296734.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "科克蘭 女連帽外套",
-      "price": "$147",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$247",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Kirkland-Signature-Ladies-Hoodie-Jacket/p/7771776",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h0b/379898465910814.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "科克蘭 雙面包裝紙 多種款式選擇",
-      "price": "$419",
-      "original_price": "$599",
-      "discount_amount": "$180",
-      "promotion": "商品已折價$180 含運；商品已折價$179 含運",
-      "stock_status": "缺貨",
-      "old_price": "$420",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/hec/524872811773982.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "聖誕玩偶音樂裝飾 2件組 / 3歲以上",
-      "price": "$319",
-      "original_price": "$1,069",
-      "discount_amount": "$750",
-      "promotion": "商品已折價$750 含運；商品已折價$735 含運",
-      "stock_status": "有貨",
-      "old_price": "$334",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h2f/492247863885854.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "聖誕節擺飾 4件組",
+      "name": "親愛的白咖啡 二合一 30公克 X 80入",
       "price": "$539",
-      "original_price": "$1,069",
-      "discount_amount": "$530",
-      "promotion": "商品已折價$530 含運；商品已折價$525 含運",
-      "stock_status": "缺貨",
-      "old_price": "$544",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4f/h71/502597124030494.jpg",
-      "category": "家具家居"
+      "original_price": "$679",
+      "discount_amount": "$140",
+      "promotion": "商品已折價$140 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
+      "category": "食品飲料"
     }
-  ]
+  ],
+  "price_changes": []
 }
