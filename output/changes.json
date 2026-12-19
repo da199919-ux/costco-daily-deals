@@ -1,32 +1,8 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 08:45",
+  "generated_at": "2026-12-19 14:33",
   "has_previous": true,
   "added": [
-    {
-      "name": "親愛的白咖啡 二合一 30公克 X 80入",
-      "price": "$539",
-      "original_price": "$679",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Kewpie 焙煎胡麻醬１公升",
-      "price": "$166",
-      "original_price": "$225",
-      "discount_amount": "$59",
-      "promotion": "商品已折價 $59 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
-      "category": "食品飲料"
-    }
-  ],
-  "removed": [
     {
       "name": "親愛的白咖啡 二合一 30公克 X 80入",
       "price": "$539",
@@ -46,6 +22,41 @@
       "promotion": "商品已折價 $59 含運",
       "stock_status": "有貨",
       "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Tefal 法國特福 Revive系列 陶瓷不沾深煎鍋24公分 含玻璃上蓋",
+      "price": "$1,599",
+      "original_price": "$1,999",
+      "discount_amount": "$400",
+      "promotion": "商品已折價$400 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/155017",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/hbc/381454916190238.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
+    {
+      "name": "親愛的白咖啡 二合一 30公克 X 80入",
+      "price": "$539",
+      "original_price": "$679",
+      "discount_amount": "$140",
+      "promotion": "商品已折價$140 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Kewpie 焙煎胡麻醬１公升",
+      "price": "$166",
+      "original_price": "$225",
+      "discount_amount": "$59",
+      "promotion": "商品已折價 $59 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "category": "食品飲料"
     }
