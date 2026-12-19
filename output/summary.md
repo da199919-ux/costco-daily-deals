@@ -1,9 +1,9 @@
 # Costco 每日優惠摘要（2026-12-19）
 
-更新時間：2026-12-19 14:33（台灣時間）
-共整理出 **347** 項官方線上優惠。
-本次共讀取 **363** 個官方商品頁面。
-庫存狀態：有貨 **250** 項、缺貨 **91** 項、待確認 **6** 項。
+更新時間：2026-12-19 21:27（台灣時間）
+共整理出 **346** 項官方線上優惠。
+本次共讀取 **362** 個官方商品頁面。
+庫存狀態：有貨 **241** 項、缺貨 **99** 項、待確認 **6** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -16,7 +16,7 @@
 | 其他 | 55 |
 | 服飾配件 | 50 |
 | 家電 3C | 43 |
-| 保健美容 | 31 |
+| 保健美容 | 30 |
 | 日用品／母嬰／玩具 | 12 |
 
 ## 我的追蹤商品
@@ -27,8 +27,7 @@
 
 ## 缺貨商品
 
-- [BRITA Cube Cool 瞬熱智能溫控冰溫熱 UVC 滅菌開飲機(共6芯 )BRITA Cube Cool-BE](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/BRITA-Cube-Cool-Water-Dispenser-Inc6-MAXTRA-PRO-Filters-BRITA-Cube-Cool-BE/p/162794)（$8,799；庫存：缺貨）
-- [北海 鱈魚香絲 600公克](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/North-Sea-Fish-Snacks-600-g/p/78623)（$259；庫存：缺貨）
+- [親愛的白咖啡 二合一 30公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574)（$539；庫存：缺貨）
 - [IRIS OHYAMA 超靜音小型碎紙機 P6HCS](https://www.costco.com.tw/Digital-Mobile/Office-Equipment-Accessories/Paper-Shredders-Office-Equipment/IRIS-OHYAMA-Ultra-Quiet-Personal-Shredder-P6HCS/p/135871)（$1,909；庫存：缺貨）
 - [Casual Living 雙人舒適毯 233公分 X 233公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Casual-Living-Velvet-Blanket-233-cm-X-233-cm/p/153200)（$569；庫存：缺貨）
 - [Hopeon 旅行壓縮收納袋 3入](https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/Hopeon-Travel-Compression-Pouch-3-Pack/p/693316)（$849；庫存：缺貨）
@@ -88,13 +87,21 @@
 - [Jezebel 女連身洋裝](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Midi-Dress/p/1912121)（$447；庫存：缺貨）
 - [Water Buddies 20吋 浮板](https://www.costco.com.tw/Sports-Lifestyle/Sports-Fitness/Water-Sports/Water-Buddies-20-inch-Floating-Disc/p/678571)（$359；庫存：缺貨）
 - [三麗鷗 18吋 睡眠絨毛玩偶 多種款式選擇 / 6歲以上](https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Sanrio-18-inch-Sleeping-Plush-Various-Styles-Available-Ages-6-and-Up/p/147521)（$687；庫存：缺貨）
+- [汪喵星球 寵物骰子牛凍乾零食 348公克](https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Treats-Health/DogCatStar-Beef-Freeze-Dried-Treats-for-Dogs-and-Cats-348-g/p/151524)（$969；庫存：缺貨）
 - [羅技 MK470 無線鍵盤滑鼠組 珍珠白](https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Keyboards-Mice-Computer-Accessories/Logitech-MK470-Slim-Wireless-Keyboard-and-Mouse-Combo-Pearl-White/p/159714)（$979；庫存：缺貨）
+- [歌舞伎揚 綜合米菓 22公克 X 30入](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kabukiage-Mix-Rice-Crackers-22-g-X-30-Pack/p/117499)（$389；庫存：缺貨）
 - [科克蘭 鹽烤夏威夷果仁 680公克](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Kirkland-Signature-Dry-Roasted-Macadamia-680-g/p/126979)（$569；庫存：缺貨）
+- [Schiff MegaRed 精萃磷蝦油Omega-3軟膠囊(食品) 80粒](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Schiff-MegaRed-Krill-Oil-Omega-3-High-Concentrate-80-Softgel/p/132361)（$1,059；庫存：缺貨）
+- [ETUDE 裸瓷光濾鏡氣墊粉餅組](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/ETUDE-Filter-Cushion-Set/p/160499)（$855；庫存：缺貨）
 - [岩谷 3.5kW 雙重防風卡式爐 CB-KZ-3 含外盒](https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Camp-Kitchen-Cooking-Gear/Iwatani-35kW-Cassette-Gas-Stove-CB-KZ-3-with-Case/p/140066)（$1,599；庫存：缺貨）
 - [Recolte 溫控電熱水杯 330毫升 REK-1](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Recolte-Hot-Water-Cup-330-ml-REK-1/p/160453)（$1,279；庫存：缺貨）
+- [Insta360 GO Ultra 運動攝影機套裝組](https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/Insta360-GO-Ultra-Action-Camera-Set/p/155144)（$11,669；庫存：缺貨）
 - [味好美 經典煙燻BBQ醬 1.3公斤](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/McCormick-Smokehouse-Sauce-13-kg/p/162576)（$259；庫存：缺貨）
 - [137公分 / 4.5呎 LED 盆裝聖誕樹](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/137-cm-45-ft-Pre-Lit-LED-Potted-Tree/p/1785046)（$2,519；庫存：缺貨）
+- [Yardistry 7.6呎 X 7.6呎 戶外遮陽亭](https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Yardistry-76-ft-X-76-ft-Cantina-Gazebo/p/1807228)（$47,999；庫存：缺貨）
 - [24K黃金項鍊 極光福祿 200厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159054)（$35,399；庫存：缺貨）
+- [久世福 減鹽醬油 1800毫升](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kuze-Fuku-Less-Sodium-Soy-Sauce-1800-ml/p/138424)（$167；庫存：缺貨）
+- [空運日本島根縣柿餅 1.2公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219)（$1,749；庫存：缺貨）
 - [Intex 單人充氣沙發](https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/Intex-Inflatable-Empire-Chair/p/142531)（$247；庫存：缺貨）
 - [CAT 泡芙兩用側背包](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/CAT-Puffy-Sling-Bag-with-Mini-Pouch-Bag/p/160502)（$747；庫存：缺貨）
 - [科克蘭 耶穌誕生組 14件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Nativity-Set-14-Piece-Set/p/1851698)（$2,997；庫存：缺貨）
@@ -102,10 +109,11 @@
 - [百奇 夏季雙享組 雙層抹茶+草莓粒粒 6盒入](https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Pocky-Seasonal-Limited-Edition-Matcha-Strawberry-6-Pack-Set/p/437561)（$327；庫存：缺貨）
 - [Hamlet 聖誕造型含餡巧克力禮盒 390公克](https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Hamlet-Christmas-Figurines-Box-390-g/p/419054)（$247；庫存：缺貨）
 - [Via Emilia 冷凍起司蘑菇千層麵 300公克 X 4入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Via-Emilia-Frozen-Three-Cheese-Mushroom-Lasagna-300-g-X-4-Count/p/2452474)（$397；庫存：缺貨）
+- [Harbour 戶外休閒沙發四件組](https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Harbour-Deep-Seating-4-Piece-Set/p/1768196)（$39,997；庫存：缺貨）
+- [Bentley Designs Vega 餐桌椅五件組](https://www.costco.com.tw/Furniture-Kitchen/Furniture/Dining-Sets/Bentley-Designs-Vega-Dining-Set-5-Piece-Set/p/159440)（$24,997；庫存：缺貨）
 - [Glacier 男平織束口長褲](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Glacier-Mens-Woven-Jogger/p/158209)（$397；庫存：缺貨）
 - [千成堂 綠色酥脆開心果 208公克](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Sennarido-Green-Snack-Pistachio-208-g/p/150241)（$247；庫存：缺貨）
 - [Magic Waffles 冷凍比利時巧克力鬆餅 80公克 X 16入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Desserts-Ice-Cream/Magic-Waffles-Frozen-Belgian-Chocolate-Filled-Waffles-80G-X-16-Count/p/130843)（$297；庫存：缺貨）
-- [Cavendish Farms 冷凍馬鈴薯條 4公斤](https://www.costco.com.tw/Business-Delivery/Food-Beverages-Pet-Supplies/Frozen-Food/Cavendish-Farms-Frozen-Fries-French-Fries-4-kg/p/25258)（$659；庫存：缺貨）
 - [ThermoFlask 不鏽鋼保冷保溫瓶 1.2公升 X 2件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/ThermoFlask-Stainless-Steel-Water-Bottle-12-L-X-2-Piece-Set/p/158977)（$759；庫存：缺貨）
 - [樂扣樂扣 Tritan 大容量彈蓋提帶冷水壺 2.2公升](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/LocknLock-Tritan-Large-Capacity-Water-Bottle-22-L/p/159317)（$649；庫存：缺貨）
 - [樂扣樂扣 Tritan 彈蓋提帶冷水壺 650毫升 + 1000毫升](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/LocknLock-Tritan-Water-Bottle-650-ml-1000-ml/p/155277)（$849；庫存：缺貨）
@@ -121,7 +129,7 @@
 
 ## 今日變化
 
-- 新增優惠：**3** 項
+- 新增優惠：**1** 項
 - 本次未收錄：**2** 項（不代表優惠已結束）
 - 價格變動：**0** 項
 
@@ -131,13 +139,11 @@
 
 ### 今日新增
 
-- [親愛的白咖啡 二合一 30公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574)（$539；庫存：有貨）
-- [Kewpie 焙煎胡麻醬１公升](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022)（$166；庫存：有貨）
-- [Tefal 法國特福 Revive系列 陶瓷不沾深煎鍋24公分 含玻璃上蓋](https://www.costco.com.tw/p/155017)（$1,599；庫存：有貨）
+- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/p/158354)（$427；庫存：有貨）
 
 ### 本次未收錄（不代表優惠已結束）
 
-- [親愛的白咖啡 二合一 30公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/p/179574)（$539；庫存：有貨）
-- [Kewpie 焙煎胡麻醬１公升](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022)（$166；庫存：有貨）
+- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354)（$427；庫存：有貨）
+- [Tefal 法國特福 Revive系列 陶瓷不沾深煎鍋24公分 含玻璃上蓋](https://www.costco.com.tw/p/155017)（$1,599；庫存：有貨）
 
 完整清單請查看專案中的 `output/latest.md`。

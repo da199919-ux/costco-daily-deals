@@ -1,29 +1,31 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 14:33",
+  "generated_at": "2026-12-19 21:27",
   "has_previous": true,
   "added": [
     {
-      "name": "親愛的白咖啡 二合一 30公克 X 80入",
-      "price": "$539",
-      "original_price": "$679",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
+      "name": "Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組",
+      "price": "$427",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
-      "category": "食品飲料"
-    },
+      "url": "https://www.costco.com.tw/p/158354",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h95/454769478565918.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
     {
-      "name": "Kewpie 焙煎胡麻醬１公升",
-      "price": "$166",
-      "original_price": "$225",
-      "discount_amount": "$59",
-      "promotion": "商品已折價 $59 含運",
+      "name": "Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組",
+      "price": "$427",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h95/454769478565918.jpg",
+      "category": "保健美容"
     },
     {
       "name": "Tefal 法國特福 Revive系列 陶瓷不沾深煎鍋24公分 含玻璃上蓋",
@@ -35,30 +37,6 @@
       "url": "https://www.costco.com.tw/p/155017",
       "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/hbc/381454916190238.jpg",
       "category": "其他"
-    }
-  ],
-  "removed": [
-    {
-      "name": "親愛的白咖啡 二合一 30公克 X 80入",
-      "price": "$539",
-      "original_price": "$679",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Kewpie 焙煎胡麻醬１公升",
-      "price": "$166",
-      "original_price": "$225",
-      "discount_amount": "$59",
-      "promotion": "商品已折價 $59 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
-      "category": "食品飲料"
     }
   ],
   "price_changes": []
