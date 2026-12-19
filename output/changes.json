@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19 04:43",
+  "generated_at": "2026-12-19 08:45",
   "has_previous": true,
   "added": [
     {
@@ -10,8 +10,19 @@
       "discount_amount": "$140",
       "promotion": "商品已折價$140 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
       "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Kewpie 焙煎胡麻醬１公升",
+      "price": "$166",
+      "original_price": "$225",
+      "discount_amount": "$59",
+      "promotion": "商品已折價 $59 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/p/2536022",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "category": "食品飲料"
     }
   ],
@@ -23,8 +34,19 @@
       "discount_amount": "$140",
       "promotion": "商品已折價$140 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/p/179574",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574",
       "image": "https://www.costco.com.tw/medias/sys_master/images/had/hae/167692463570974.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Kewpie 焙煎胡麻醬１公升",
+      "price": "$166",
+      "original_price": "$225",
+      "discount_amount": "$59",
+      "promotion": "商品已折價 $59 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "category": "食品飲料"
     }
   ],
