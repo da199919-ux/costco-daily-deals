@@ -1,9 +1,9 @@
-# Costco 每日優惠摘要（2026-12-19）
+# Costco 每日優惠摘要（2026-12-20）
 
-更新時間：2026-12-19 21:27（台灣時間）
+更新時間：2026-12-20 02:39（台灣時間）
 共整理出 **346** 項官方線上優惠。
 本次共讀取 **362** 個官方商品頁面。
-庫存狀態：有貨 **241** 項、缺貨 **99** 項、待確認 **6** 項。
+庫存狀態：有貨 **240** 項、缺貨 **100** 項、待確認 **6** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -13,10 +13,10 @@
 |---|---:|
 | 家具家居 | 81 |
 | 食品飲料 | 75 |
-| 其他 | 55 |
+| 其他 | 54 |
 | 服飾配件 | 50 |
 | 家電 3C | 43 |
-| 保健美容 | 30 |
+| 保健美容 | 31 |
 | 日用品／母嬰／玩具 | 12 |
 
 ## 我的追蹤商品
@@ -27,7 +27,7 @@
 
 ## 缺貨商品
 
-- [親愛的白咖啡 二合一 30公克 X 80入](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Darling-2-In-1-White-Coffee-30-g-X-80-Count/p/179574)（$539；庫存：缺貨）
+- [BRITA Cube Cool 瞬熱智能溫控冰溫熱 UVC 滅菌開飲機(共6芯 )BRITA Cube Cool-BE](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/BRITA-Cube-Cool-Water-Dispenser-Inc6-MAXTRA-PRO-Filters-BRITA-Cube-Cool-BE/p/162794)（$8,799；庫存：缺貨）
 - [IRIS OHYAMA 超靜音小型碎紙機 P6HCS](https://www.costco.com.tw/Digital-Mobile/Office-Equipment-Accessories/Paper-Shredders-Office-Equipment/IRIS-OHYAMA-Ultra-Quiet-Personal-Shredder-P6HCS/p/135871)（$1,909；庫存：缺貨）
 - [Casual Living 雙人舒適毯 233公分 X 233公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Casual-Living-Velvet-Blanket-233-cm-X-233-cm/p/153200)（$569；庫存：缺貨）
 - [Hopeon 旅行壓縮收納袋 3入](https://www.costco.com.tw/Furniture-Kitchen/Storage-Organization/Storage-Containers-Hooks/Hopeon-Travel-Compression-Pouch-3-Pack/p/693316)（$849；庫存：缺貨）
@@ -75,7 +75,7 @@
 - [Oh!Sunny 兒童防曬外套](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/OhSunny-Kids-Sun-Protection-Jacket/p/160709)（$467；庫存：缺貨）
 - [Nepa 女休閒短褲](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Nepa-Ladies-Casual-Shorts/p/1956391)（$447；庫存：缺貨）
 - [Puma 女運動內衣 X 2件組 S](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Puma-Ladies-Sport-Bra-X-2-Pack-S/p/2588670)（$447；庫存：缺貨）
-- [Nautica 女短版短袖上衣](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Short-Cut-Short-Sleeve-Tee/p/155245)（$397；庫存：缺貨）
+- [Nautica 女短版短袖上衣](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Short-Cut-Short-Sleeve-Tee/p/155245)（$247；庫存：缺貨）
 - [Skechers 女 Swift Fit 休閒鞋 US 7](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-7/p/7482108)（$1,037；庫存：缺貨）
 - [LILI 女童紗裙3件組](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/LILI-Girls-Gaufrette-3-Piece-Tutu-Set/p/247719)（$549；庫存：缺貨）
 - [台灣Logo全開拉鍊式夾克外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Unisex-Clothing/Taiwan-Logo-Full-Zip-Jacket/p/160176)（$897；庫存：缺貨）
@@ -101,6 +101,7 @@
 - [Yardistry 7.6呎 X 7.6呎 戶外遮陽亭](https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Yardistry-76-ft-X-76-ft-Cantina-Gazebo/p/1807228)（$47,999；庫存：缺貨）
 - [24K黃金項鍊 極光福祿 200厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159054)（$35,399；庫存：缺貨）
 - [久世福 減鹽醬油 1800毫升](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kuze-Fuku-Less-Sodium-Soy-Sauce-1800-ml/p/138424)（$167；庫存：缺貨）
+- [灣仔碼頭 冷凍干貝豬肉水餃 450公克 X 3包](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Wanchai-Ferry-Frozen-Scallop-Pork-Water-Dumpling-450-g-X-3-Pack/p/162403)（$497；庫存：缺貨）
 - [空運日本島根縣柿餅 1.2公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219)（$1,749；庫存：缺貨）
 - [Intex 單人充氣沙發](https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/Intex-Inflatable-Empire-Chair/p/142531)（$247；庫存：缺貨）
 - [CAT 泡芙兩用側背包](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/CAT-Puffy-Sling-Bag-with-Mini-Pouch-Bag/p/160502)（$747；庫存：缺貨）
@@ -130,20 +131,20 @@
 ## 今日變化
 
 - 新增優惠：**1** 項
-- 本次未收錄：**2** 項（不代表優惠已結束）
-- 價格變動：**0** 項
+- 本次未收錄：**1** 項（不代表優惠已結束）
+- 價格變動：**2** 項
 
 ### 價格變動
 
-- 今天沒有偵測到價格變動。
+- **降價**：[Nautica 女短版短袖上衣](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Short-Cut-Short-Sleeve-Tee/p/155245) $397 → $247
+- **降價**：[星巴克 太妃核果風味拿鐵 + 焦糖瑪奇朵咖啡膠囊 48顆 適用NESCAFE Dolce Gusto機器](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Latte-Caramel-Macchiato-Capsule-Pack-48-Count-NESCAFE-Dolce-Gusto-Compatible/p/136549) $819 → $799
 
 ### 今日新增
 
-- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/p/158354)（$427；庫存：有貨）
+- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354)（$427；庫存：有貨）
 
 ### 本次未收錄（不代表優惠已結束）
 
-- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354)（$427；庫存：有貨）
-- [Tefal 法國特福 Revive系列 陶瓷不沾深煎鍋24公分 含玻璃上蓋](https://www.costco.com.tw/p/155017)（$1,599；庫存：有貨）
+- [Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組](https://www.costco.com.tw/p/158354)（$427；庫存：有貨）
 
 完整清單請查看專案中的 `output/latest.md`。
