@@ -1,8 +1,22 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 09:13",
+  "generated_at": "2026-12-20 14:41",
   "has_previous": true,
   "added": [],
   "removed": [],
-  "price_changes": []
+  "price_changes": [
+    {
+      "name": "Banana Republic 男美麗諾羊毛長袖上衣",
+      "price": "$825",
+      "original_price": "$1,035",
+      "discount_amount": "$210",
+      "promotion": "商品已折價$210 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$1,085",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Mens-Merino-Wool-Sweater/p/1803900",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/hee/523569905664030.jpg",
+      "category": "服飾配件"
+    }
+  ]
 }
