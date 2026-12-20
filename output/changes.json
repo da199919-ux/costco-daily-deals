@@ -1,59 +1,8 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20 02:39",
+  "generated_at": "2026-12-20 09:13",
   "has_previous": true,
-  "added": [
-    {
-      "name": "Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組",
-      "price": "$427",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Biore-Cooling-Body-Mist-120-ml-X-3-Pack-Set/p/158354",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h95/454769478565918.jpg",
-      "category": "保健美容"
-    }
-  ],
-  "removed": [
-    {
-      "name": "Biore 瞬感急凍噴霧 潔淨皂香 120毫升 X 3入組",
-      "price": "$427",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/158354",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h95/454769478565918.jpg",
-      "category": "其他"
-    }
-  ],
-  "price_changes": [
-    {
-      "name": "Nautica 女短版短袖上衣",
-      "price": "$247",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$397",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Nautica-Ladies-Short-Cut-Short-Sleeve-Tee/p/155245",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb6/hb9/454001500749854.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "星巴克 太妃核果風味拿鐵 + 焦糖瑪奇朵咖啡膠囊 48顆 適用NESCAFE Dolce Gusto機器",
-      "price": "$799",
-      "original_price": "$999",
-      "discount_amount": "$200",
-      "promotion": "商品已折價$200 含運",
-      "stock_status": "有貨",
-      "old_price": "$819",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Latte-Caramel-Macchiato-Capsule-Pack-48-Count-NESCAFE-Dolce-Gusto-Compatible/p/136549",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2d/hae/506937885851678.jpg",
-      "category": "食品飲料"
-    }
-  ]
+  "added": [],
+  "removed": [],
+  "price_changes": []
 }
