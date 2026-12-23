@@ -1,42 +1,29 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 10:39",
+  "generated_at": "2026-12-23 18:32",
   "has_previous": true,
   "added": [
     {
-      "name": "Magnum 藍山調合咖啡豆 907公克",
-      "price": "$599",
-      "original_price": "$739",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hb0/135957904916510.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "科克蘭 有機特級初榨橄欖油 2公升",
-      "price": "$629",
+      "name": "科克蘭 中性款毛絨拖鞋",
+      "price": "$747",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kirkland-Signature-Organic-Extra-Virgin-Olive-Oil-2-L/p/692731",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/hb2/489268633174046.jpg",
-      "category": "食品飲料"
-    }
-  ],
-  "removed": [
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Kirkland-Signature-Unisex-Shearling-Slipper/p/7771737",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h44/509161263759390.jpg",
+      "category": "服飾配件"
+    },
     {
-      "name": "科克蘭 冷凍帶尾特大養殖生蝦仁 2磅 / 908公克 , 每磅31-40隻",
-      "price": "$529",
+      "name": "艾瑪絲 頭皮養護三步驟組",
+      "price": "$1,199",
       "original_price": "",
       "discount_amount": "",
       "promotion": "",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Kirkland-Signature-Frozen-Raw-Tail-On-Shrimp-2-LBs-908-g-31-40-Count-LB/p/7777000",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h40/ha0/136797163585566.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/AROMASE-3-Piece-Scalp-Treatment-Set/p/159776",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h3a/455933380460574.jpg",
+      "category": "保健美容"
     },
     {
       "name": "紅龍 冷凍紅燒牛肉麵 820公克 X 4入",
@@ -50,26 +37,15 @@
       "category": "食品飲料"
     },
     {
-      "name": "KOVEA 背包客鍋具組 VKK-ES01",
-      "price": "$999",
+      "name": "五月花 妙用綿柔抽取衛生紙 輕巧包 130抽 X 108入",
+      "price": "$1,129",
       "original_price": "",
       "discount_amount": "",
       "promotion": "",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Camp-Kitchen-Cooking-Gear/KOVEA-Escape-Cookware-Set-VKK-ES01/p/140828",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/h30/189642936057886.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Tefal 法國特福 Ultimate系列 不沾炒鍋 32公分含玻璃上蓋",
-      "price": "$2,369",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Tefal-Ultimate-Intense-Wok-32-cm-with-Glass-Lid/p/145327",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h83/h57/311829931229214.jpg",
-      "category": "家具家居"
+      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Mayflower-Multi-Function-Mini-Interfold-Tissue-Paper-130-Sheet-X-108-Count/p/187901",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hdc/65294096039966.jpg",
+      "category": "日用品／母嬰／玩具"
     },
     {
       "name": "科克蘭 冷凍養殖帶尾超大生蝦仁 2磅 / 908公克 , 每磅21-25隻",
@@ -165,7 +141,7 @@
       "original_price": "$779",
       "discount_amount": "$120",
       "promotion": "商品已折價 $120；指定夏日涼感商品：買2件享8.5折，買3件享8折（結帳時依活動條件計算）",
-      "stock_status": "缺貨",
+      "stock_status": "有貨",
       "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chimei-Frozen-Steamed-Pork-Bun-120-g-X-16-Count/p/171168",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h38/hd9/137293230243870.jpg",
       "category": "食品飲料"
@@ -358,17 +334,6 @@
       "category": "家具家居"
     },
     {
-      "name": "艾美特 DC 遙控大廈扇 FT89R",
-      "price": "$2,999",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h07/hdc/361109992177694.jpg",
-      "category": "家電 3C"
-    },
-    {
       "name": "IRIS OHYAMA WOOZOO球型空氣循環扇 PCF-SC15T-CT",
       "price": "$1,269",
       "original_price": "",
@@ -378,17 +343,6 @@
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-OHYAMA-WOOZOO-Circulator-Fan-PCF-SC15T-CT/p/2354207",
       "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/h9d/329850798506014.jpg",
       "category": "家電 3C"
-    },
-    {
-      "name": "Don Home 涼感素色雙人床包枕套 3件組 152公分 X 190公分 藍灰",
-      "price": "$999",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-Cooling-Touch-Sheet-3-Piece-Set-Queen-Size-152-cm-X-190-cm-Blue/p/158967",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6f/h9b/450418107580446.jpg",
-      "category": "家具家居"
     },
     {
       "name": "幻知曲 涼感舒眠枕 66公分 X 38公分 X 11公分",
@@ -402,37 +356,26 @@
       "category": "家具家居"
     },
     {
-      "name": "Lustroware 冷水壺 2.2公升 X 2件組",
-      "price": "$649",
+      "name": "艾美特 14吋DC 直流遙控立扇 FS35150R",
+      "price": "$2,099",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Lustroware-Pitcher-22-L-X-2-Piece-Set/p/149213",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfa/hcb/311441770086430.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "樂司科 赤色風暴渦輪風扇 #X12900TW",
-      "price": "$3,399",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Lasko-X-Blower-Multi-Position-Utility-Blower-Fan-X12900TW/p/137007",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h0b/115073010171934.jpg",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h27/hee/333377589444638.jpg",
       "category": "家電 3C"
     },
     {
-      "name": "Hario 日本製冷萃茶壺 1.2公升",
-      "price": "$669",
+      "name": "艾美特 DC直流無扇葉塔扇 BF01R",
+      "price": "$4,999",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Hario-Tritan-Cold-Brew-Tea-Pitcher-12-L/p/158984",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/h4c/433626099417118.jpg",
-      "category": "家具家居"
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Inverter-Bladeless-Tower-Fan-BF01R/p/136601",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h49/he3/100759962026014.jpg",
+      "category": "家電 3C"
     },
     {
       "name": "艾美特 12吋DC電扇 FS30253R",
@@ -446,14 +389,91 @@
       "category": "家電 3C"
     },
     {
-      "name": "艾美特 14吋DC 直流遙控立扇 FS35150R",
-      "price": "$2,099",
+      "name": "Lustroware 冷水壺 2.2公升 X 2件組",
+      "price": "$649",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-14-inch-DC-Inverter-Stand-Fan-FS35150R/p/149335",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h27/hee/333377589444638.jpg",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Lustroware-Pitcher-22-L-X-2-Piece-Set/p/149213",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfa/hcb/311441770086430.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "Hario 日本製冷萃茶壺 1.2公升",
+      "price": "$669",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Hario-Tritan-Cold-Brew-Tea-Pitcher-12-L/p/158984",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/h4c/433626099417118.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "Don Home 涼感素色雙人床包枕套 3件組 152公分 X 190公分 藍灰",
+      "price": "$999",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-Cooling-Touch-Sheet-3-Piece-Set-Queen-Size-152-cm-X-190-cm-Blue/p/158967",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h6f/h9b/450418107580446.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "Don Home 涼感素色雙人床包枕套 3件組 152公分 X 190公分 錫黃",
+      "price": "$999",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-Cooling-Touch-Sheet-3-Piece-Set-Queen-Size-152-cm-X-190-cm-Khaki/p/158966",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/hcf/450418104008734.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "艾美特 DC 遙控大廈扇 FT89R",
+      "price": "$2,999",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Remote-Control-Tower-Fan-FT89R/p/150625",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h07/hdc/361109992177694.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "IRIS OHYAMA 桌上迷你型空氣循環扇 TAF-MKM10N",
+      "price": "$589",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-OHYAMA-Tabletop-Mini-Circulator-Fan-TAF-MKM10N/p/145560",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h11/h96/238306256551966.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "正負零 3D DC直流循環風扇 XQS-G630",
+      "price": "$4,599",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/0-3D-DC-Inverter-Air-Circulator-XQS-G630/p/138455",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h06/h12/132201976528926.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "樂司科 赤色風暴渦輪風扇 #X12900TW",
+      "price": "$3,399",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Lasko-X-Blower-Multi-Position-Utility-Blower-Fan-X12900TW/p/137007",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h0b/115073010171934.jpg",
       "category": "家電 3C"
     },
     {
@@ -468,14 +488,58 @@
       "category": "家具家居"
     },
     {
-      "name": "Don Home 涼感素色雙人床包枕套 3件組 152公分 X 190公分 錫黃",
-      "price": "$999",
+      "name": "艾美特 12吋USB充電式摺疊電扇 UD3052R",
+      "price": "$2,549",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-Cooling-Touch-Sheet-3-Piece-Set-Queen-Size-152-cm-X-190-cm-Khaki/p/158966",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/hcf/450418104008734.jpg",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-USB-Rechargeable-Foldable-Stand-Fan-UD3052R/p/143497",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hc2/hc7/223144341307422.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "艾美特 16吋DC直流立扇 FS40125R",
+      "price": "$3,359",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-16-inch-DC-Inverter-Stand-Fan-FS40125R/p/126487",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h05/h35/27585205338142.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 史努比 星際領航員",
+      "price": "$1,289",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Snoopy/p/749366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he5/hc8/466199242965022.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "HOUSUXI 舒希 迪士尼 不鏽鋼保冷保溫瓶 1.2公升 X 2件組",
+      "price": "$1,229",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/HOUSUXI-Disney-Stainless-Steel-Water-Bottle-12-L-X-2-Piece-Set/p/160483",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/hac/450045415981086.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "Don Home 300織萊賽爾雙人兩用被套六件組 152公分 X 190公分 四季",
+      "price": "$2,599",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-300-Thread-Count-Lyocell-Quilted-Duvet-6-Piece-Set-152-cm-X-190-cm-Four-seasons/p/159768",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/ha8/455116805701662.jpg",
       "category": "家具家居"
     },
     {
@@ -501,72 +565,6 @@
       "category": "家具家居"
     },
     {
-      "name": "IRIS OHYAMA 桌上迷你型空氣循環扇 TAF-MKM10N",
-      "price": "$589",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/IRIS-OHYAMA-Tabletop-Mini-Circulator-Fan-TAF-MKM10N/p/145560",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h11/h96/238306256551966.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "艾美特 12吋USB充電式摺疊電扇 UD3052R",
-      "price": "$2,549",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-USB-Rechargeable-Foldable-Stand-Fan-UD3052R/p/143497",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc2/hc7/223144341307422.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "正負零 3D DC直流循環風扇 XQS-G630",
-      "price": "$4,599",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/0-3D-DC-Inverter-Air-Circulator-XQS-G630/p/138455",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h06/h12/132201976528926.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "艾美特 16吋DC直流立扇 FS40125R",
-      "price": "$3,359",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-16-inch-DC-Inverter-Stand-Fan-FS40125R/p/126487",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h05/h35/27585205338142.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "Don Home 300織萊賽爾雙人兩用被套六件組 152公分 X 190公分 四季",
-      "price": "$2,599",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Don-Home-300-Thread-Count-Lyocell-Quilted-Duvet-6-Piece-Set-152-cm-X-190-cm-Four-seasons/p/159768",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/ha8/455116805701662.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "Siroca DC 直流大風量循環塔扇 SF-T1710",
-      "price": "$2,999",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Siroca-DC-Inverter-Tower-Fan-SF-T1710/p/157020",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h54/hcf/402145258111006.jpg",
-      "category": "家電 3C"
-    },
-    {
       "name": "艾美特 9吋DC直流循環扇 FB2393DR",
       "price": "$3,799",
       "original_price": "",
@@ -575,6 +573,17 @@
       "stock_status": "有貨",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-9-inch-DC-Inverter-Circulator-FB2393DR/p/149328",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h90/h0d/333377583120414.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "東元 快速自動製冰塊機",
+      "price": "$2,899",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/TECO-Ice-Makers/p/146687",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/hca/255087840395294.jpg",
       "category": "家電 3C"
     },
     {
@@ -589,25 +598,25 @@
       "category": "家具家居"
     },
     {
-      "name": "艾美特 DC直流無扇葉塔扇 BF01R",
-      "price": "$4,999",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-DC-Inverter-Bladeless-Tower-Fan-BF01R/p/136601",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h49/he3/100759962026014.jpg",
-      "category": "家電 3C"
-    },
-    {
-      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 史努比 星際領航員",
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 布丁狗 X 大耳狗 一起做烘焙",
       "price": "$1,289",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Snoopy/p/749366",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he5/hc8/466199242965022.jpg",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Pompompurin-X-Cinnamoroll/p/649366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd5/h6e/466199236476958.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 吉伊卡哇 星夜款",
+      "price": "$1,289",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Chiikawa/p/449366",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/hbc/471216562765854.jpg",
       "category": "家具家居"
     },
     {
@@ -644,25 +653,25 @@
       "category": "家具家居"
     },
     {
-      "name": "艾美特 12吋 AC桌扇 FD30247",
-      "price": "$1,229",
+      "name": "艾美特 USB 桌/夾式充電風扇 2入組 UD703S",
+      "price": "$1,129",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-12-inch-AC-Table-Fan-FD30247/p/149658",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/h44/333377658519582.jpg",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-USB-Desk-Handheld-Fan-2-Pack-Set-UD703S/p/157028",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/hf0/417417232580638.jpg",
       "category": "家電 3C"
     },
     {
-      "name": "東元 快速自動製冰塊機",
-      "price": "$2,899",
+      "name": "Siroca DC 直流大風量循環塔扇 SF-T1710",
+      "price": "$2,999",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/TECO-Ice-Makers/p/146687",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/hca/255087840395294.jpg",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Siroca-DC-Inverter-Tower-Fan-SF-T1710/p/157020",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h54/hcf/402145258111006.jpg",
       "category": "家電 3C"
     },
     {
@@ -677,17 +686,6 @@
       "category": "家具家居"
     },
     {
-      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 布丁狗 X 大耳狗 一起做烘焙",
-      "price": "$1,289",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Pompompurin-X-Cinnamoroll/p/649366",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd5/h6e/466199236476958.jpg",
-      "category": "家具家居"
-    },
-    {
       "name": "La Belle 素色涼感被 150公分 X 200公分 杏色",
       "price": "$1,259",
       "original_price": "",
@@ -696,17 +694,6 @@
       "stock_status": "有貨",
       "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/La-Belle-ICE-Cool-Quilt-150-cm-X-200-cm-Beige/p/458611",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h83/hdf/433626153353246.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "經典卡通涼感被附收納袋 150公分 X 180公分 吉伊卡哇 星夜款",
-      "price": "$1,289",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Licensed-Cooling-Quilt-with-Storage-Bag-150-cm-X-180-cm-Chiikawa/p/449366",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd3/hbc/471216562765854.jpg",
       "category": "家具家居"
     },
     {
@@ -762,17 +749,6 @@
       "stock_status": "有貨",
       "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/HOUSUXI-Disney-Silicone-Ice-Cube-Tray-with-Lid-6-Piece-Set/p/160484",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h0c/h6e/448868530978846.jpg",
-      "category": "家具家居"
-    },
-    {
-      "name": "HOUSUXI 舒希 迪士尼 不鏽鋼保冷保溫瓶 1.2公升 X 2件組",
-      "price": "$1,229",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/HOUSUXI-Disney-Stainless-Steel-Water-Bottle-12-L-X-2-Piece-Set/p/160483",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/hac/450045415981086.jpg",
       "category": "家具家居"
     },
     {
@@ -842,17 +818,6 @@
       "category": "家電 3C"
     },
     {
-      "name": "艾美特 USB 桌/夾式充電風扇 2入組 UD703S",
-      "price": "$1,129",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-USB-Desk-Handheld-Fan-2-Pack-Set-UD703S/p/157028",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/hf0/417417232580638.jpg",
-      "category": "家電 3C"
-    },
-    {
       "name": "向物 高速手持風扇 引擎PRO DSHJ-S-2324",
       "price": "$969",
       "original_price": "",
@@ -861,6 +826,17 @@
       "stock_status": "缺貨",
       "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/SOTHING-Handheld-Fan-Engine-Pro-DSHJ-S-2324/p/152999",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h2a/h8e/379074342223902.jpg",
+      "category": "家電 3C"
+    },
+    {
+      "name": "艾美特 12吋 AC桌扇 FD30247",
+      "price": "$1,229",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-12-inch-AC-Table-Fan-FD30247/p/149658",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/h44/333377658519582.jpg",
       "category": "家電 3C"
     },
     {
@@ -941,19 +917,126 @@
       "category": "家電 3C"
     }
   ],
-  "price_changes": [
+  "removed": [
     {
-      "name": "Ocean Pier 冷凍調味龍蝦尾串 270公克",
-      "price": "$827",
+      "name": "千成堂 綠色酥脆開心果 208公克",
+      "price": "$309",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Sennarido-Green-Snack-Pistachio-208-g/p/150241",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3d/ha3/398741200306206.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Intex 單人充氣沙發",
+      "price": "$247",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "缺貨",
-      "old_price": "$659",
-      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/Intex-Inflatable-Empire-Chair/p/142531",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/hac/209599768559646.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "奇美 冷凍港點三重奏 960公克",
+      "price": "$347",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chi-Mei-Frozen-Dim-Sum-Set-960g/p/246436",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha4/h2a/399197037658142.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Tommy Hilfiger 女踝襪 5入組",
+      "price": "$347",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Tommy-Hilfiger-Ladies-Low-Cut-Socks-5-Pack/p/157487",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h90/454769474109470.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Merrell Moab 3 女登山運動鞋",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Merrell-Moab-3-Ladies-Hiking-Shoe/p/1763686",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hee/h40/502597111971870.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Salvatore Ferragamo 女錶 SFYB00421 - 1582713",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Watches/Womens-Watches/Salvatore-Ferragamo-Ladies-Watch-SFYB00421-1582713/p/1582713",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he2/hc7/79975268646942.webp",
+      "category": "服飾配件"
+    }
+  ],
+  "price_changes": [
+    {
+      "name": "LED 旋轉玻璃球聖誕擺飾 2件組",
+      "price": "$285",
+      "original_price": "$975",
+      "discount_amount": "$690",
+      "promotion": "商品已折價 $690 含運",
+      "stock_status": "缺貨",
+      "old_price": "$375",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/he1/501515007852574.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "LED 璀璨耶誕擺飾 2件組",
+      "price": "$279",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h16/501515001102366.jpg",
+      "category": "家具家居"
+    },
+    {
+      "name": "Ocean Pier 冷凍調味龍蝦尾串 270公克",
+      "price": "$659",
+      "original_price": "$779",
+      "discount_amount": "$120",
+      "promotion": "含運；商品已折價 $120；指定夏日涼感商品：買2件享8.5折，買3件享8折（結帳時依活動條件計算）",
+      "stock_status": "缺貨",
+      "old_price": "$827",
+      "direction": "降價",
       "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h8e/h2f/438876396191774.jpg",
       "category": "食品飲料"
+    },
+    {
+      "name": "科克蘭 雙面包裝紙 多種款式選擇",
+      "price": "$179",
+      "original_price": "$599",
+      "discount_amount": "$420",
+      "promotion": "商品已折價 $420 含運",
+      "stock_status": "缺貨",
+      "old_price": "$349",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/hec/524872811773982.jpg",
+      "category": "家具家居"
     }
   ]
 }
