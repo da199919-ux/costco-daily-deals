@@ -1,48 +1,8 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 02:02",
+  "generated_at": "2026-12-24 07:20",
   "has_previous": true,
   "added": [],
   "removed": [],
-  "price_changes": [
-    {
-      "name": "Adidas 兒童休閒鞋",
-      "price": "$247",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$357",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Childrens-Shoes/Adidas-Kids-Court-Shoe/p/1864508",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/h75/454001908776990.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "Adidas 女戶外涼鞋",
-      "price": "$447",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$497",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Adidas-Ladies-Outdoor-Sandals/p/154891",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6e/h85/466558441881630.jpg",
-      "category": "服飾配件"
-    },
-    {
-      "name": "科克蘭 男彈性平口褲 4入",
-      "price": "$397",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$579",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Kirkland-Signature-Mens-Boxer-Brief-4-Pack/p/7700015-B",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h25/11444340588574.jpg",
-      "category": "服飾配件"
-    }
-  ]
+  "price_changes": []
 }
