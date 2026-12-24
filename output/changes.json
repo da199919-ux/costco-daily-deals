@@ -1,8 +1,54 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 11:33",
+  "generated_at": "2026-12-24 19:47",
   "has_previous": true,
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "name": "Ocean Pier 冷凍調味龍蝦尾串 270公克",
+      "price": "$659",
+      "original_price": "$779",
+      "discount_amount": "$120",
+      "promotion": "商品已折價 $120；指定夏日涼感商品：買2件享8.5折，買3件享8折（結帳時依活動條件計算）",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Frozen-Food/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/hd9/137293230243870.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
+    {
+      "name": "灣仔碼頭 冷凍干貝豬肉水餃 450公克 X 3包",
+      "price": "$497",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Wanchai-Ferry-Frozen-Scallop-Pork-Water-Dumpling-450-g-X-3-Pack/p/162403",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hca/he4/484307068059678.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Ocean Pier 冷凍調味龍蝦尾串 270公克",
+      "price": "$659",
+      "original_price": "$779",
+      "discount_amount": "$120",
+      "promotion": "含運；商品已折價 $120；指定夏日涼感商品：買2件享8.5折，買3件享8折（結帳時依活動條件計算）",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h8e/h2f/438876396191774.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "Gallery Chedworth 布面休閒躺椅",
+      "price": "$7,699",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "2026/07/20-08/02期間購買指定家具，買1件享85折，買2件享8折優惠。",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gallery-Chedworth-Fabric-Lounge-Chair/p/157499",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h34/418530695577630.jpg",
+      "category": "家具家居"
+    }
+  ],
   "price_changes": []
 }
