@@ -1,58 +1,22 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 03:03",
+  "generated_at": "2026-12-25 07:41",
   "has_previous": true,
   "added": [],
-  "removed": [
-    {
-      "name": "亞細亞田園 冷凍智利綜合莓果 1.5公斤 X 6包",
-      "price": "$1,885",
-      "original_price": "$2,359",
-      "discount_amount": "$474",
-      "promotion": "商品已折價 $474 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Asia-Farm/Asia-Farm-Frozen-Mixed-Berries-15-kg-X-6-Pack/p/1866580",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h34/h00/382254199439390.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "老協珍 冷凍芋泥鴨球 440公克",
-      "price": "$479",
-      "original_price": "$579",
-      "discount_amount": "$100",
-      "promotion": "商品已折價$100 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Taro-Duck-Meatballs-440-g/p/156743",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he8/hf8/400800568082462.jpg",
-      "category": "食品飲料"
-    }
-  ],
+  "removed": [],
   "price_changes": [
     {
-      "name": "Kewpie 焙煎胡麻醬１公升",
-      "price": "$225",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "old_price": "$166",
+      "name": "Banana Republic 男美麗諾羊毛長袖上衣",
+      "price": "$825",
+      "original_price": "$1,035",
+      "discount_amount": "$210",
+      "promotion": "商品已折價$210 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
       "direction": "漲價",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Kewpie-Roasted-Sesame-Dressing-1-L/p/2536022",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Richelieu 車庫收納掛勾 15件組",
-      "price": "$347",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "old_price": "$447",
-      "direction": "降價",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Hardware-DIY/Tools-Storage/Richelieu-Garage-Organization-System-15-Piece-Set/p/1912979",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb7/he6/437687451713566.jpg",
-      "category": "家具家居"
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Mens-Merino-Wool-Sweater/p/1803900",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/hee/523569905664030.jpg",
+      "category": "服飾配件"
     }
   ]
 }
