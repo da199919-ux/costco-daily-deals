@@ -91,7 +91,7 @@ small{font-size:11px}
 select,button,.search{font-size:13px;padding:0 7px}
 .search{gap:4px}
 .search svg{width:16px}
-#category{width:100px}
+#category{width:128px}
 .changes{gap:5px}
 .changes button{font-size:12px;padding:0 2px;min-height:40px}
 .changes strong{margin-left:4px}
@@ -118,7 +118,7 @@ a.go{display:none}
 @media(max-width:365px){
 .card{grid-template-columns:64px minmax(0,1fr);column-gap:7px;padding:7px}
 .thumb,.thumb img{width:64px;height:64px}
-#category{width:91px}
+#category{width:116px;padding:0 3px;font-size:12px}
 .stats span:last-child{display:none}
 .list-controls{width:100%;justify-content:space-between}
 }
@@ -239,14 +239,20 @@ a.go{display:none}
     function render(){
       const terms=normalize(search.value).trim().split(/\s+/);
       const source=change==="新增"?dailyChanges.added:change==="未收錄"?dailyChanges.removed:change==="價格變動"?dailyChanges.price_changes:deals;
-      const filtered=sortDeals(source.filter(d=>{
+      const candidates=source.filter(d=>{
         if(onlySaved&&!favorites.has(d.url))return false;
-        if(selected==="缺貨"&&stockOf(d)!=="缺貨")return false;
-        if(selected==="Apple 追蹤"&&!isWatched(d))return false;
-        if(!["全部","缺貨","Apple 追蹤"].includes(selected)&&selected!==d.category)return false;
         const text=normalize([d.name,d.category,d.url.split("/").pop()].join(" "));
         return terms.every(t=>text.includes(t))&&matchesPrice(d);
-      }));
+      });
+      const matchesCategory=(d,c)=>c==="全部"||(
+        c==="缺貨"?stockOf(d)==="缺貨":c==="Apple 追蹤"?isWatched(d):d.category===c
+      );
+      for(const option of category.options){
+        const c=option.value;
+        const count=candidates.filter(d=>matchesCategory(d,c)).length;
+        option.text=(c==="全部"?"全部分類":c)+" ("+count+")";
+      }
+      const filtered=sortDeals(candidates.filter(d=>matchesCategory(d,selected)));
       updateSaved();
       changeButtons.forEach(b=>{
         b.classList.toggle("active",change===b.dataset.change);
