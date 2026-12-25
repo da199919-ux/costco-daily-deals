@@ -1,9 +1,9 @@
 # Costco 每日優惠摘要（2026-12-25）
 
-更新時間：2026-12-25 14:44（台灣時間）
+更新時間：2026-12-25 22:58（台灣時間）
 共整理出 **435** 項官方線上優惠。
 本次共讀取 **454** 個官方商品頁面。
-庫存狀態：有貨 **291** 項、缺貨 **129** 項、待確認 **15** 項。
+庫存狀態：有貨 **288** 項、缺貨 **132** 項、待確認 **15** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -38,8 +38,6 @@
 - [La Belle 雙人300織純棉刺繡被套床包4件組 150公分 X 186公分 葉子款](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-150-cm-X-186-cm-Leaves/p/136118)（$2,549；庫存：缺貨）
 - [La Belle 雙人加大300織純棉刺繡被套床包4件組 180公分 X 186公分 葉子款](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-186-cm-Leaves/p/136120)（$2,699；庫存：缺貨）
 - [La Belle 雙人特大300織純棉刺繡被套床包4件組 180公分 X 210公分 葉子款](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/La-Belle-300-Thread-Count-100-Cotton-Embroidered-Duvet-4-Piece-Set-180-cm-X-210-cm-Leaves/p/136129)（$2,999；庫存：缺貨）
-- [LED 旋轉玻璃球聖誕擺飾 2件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683)（$285；庫存：缺貨）
-- [聖誕節擺飾 4件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634)（$369；庫存：缺貨）
 - [Tommy Hilfiger 男輕量軟殼外套](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Lightweight-Softshell-Jacket/p/2007566)（$1,279；庫存：缺貨）
 - [Layer Zero 男保暖發熱衣2件組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Layer-Zero-Mens-Heat-Tee-2-Pack-Set/p/1307818)（$519；庫存：缺貨）
 - [Grandeur 快乾方巾九入組 400GSM 33公分 X 33公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Towels/Grandeur-Quick-Dry-Wash-Towel-9-Piece-400GSM-33-cm-X-33-cm/p/1100481)（$179；庫存：缺貨）
@@ -128,13 +126,18 @@
 - [Pekkle 兒童長袖套組兩件組](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Pekkle-Kids-Long-Sleeve-2-Piece-Set/p/2010509)（$347；庫存：缺貨）
 - [Jezebel 女連身洋裝](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Midi-Dress/p/1912121)（$447；庫存：缺貨）
 - [吉栗源 有機甘栗仁 100 公克 X 10 包](https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Giliyuan-Organic-Chestnut-100-g-X-10-Pack/p/144760)（$289；庫存：缺貨）
+- [TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537)（$19,989；庫存：缺貨）
 - [ALC I11 CarPlay AI 車用多媒體盒](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/ALC-I11-CarPlay-AI-Box/p/163031)（$4,339；庫存：缺貨）
 - [原萃 冷萃四季春茶 450毫升 X 24入](https://www.costco.com.tw/Food-Dining/Drinks/Tea/Real-Leaf-Four-Season-Spring-Cold-Brew-Tea-450-ml-X-24-Count/p/160960)（$394；庫存：缺貨）
+- [星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Pike-Place-House-Blend-Capsule-Pack-60-Count-Nespresso-Compatible/p/140295)（$1,079；庫存：缺貨）
 - [科克蘭 雙面包裝紙 多種款式選擇](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739)（$179；庫存：缺貨）
 - [多力多滋 聖誕大餐派對箱 143公克 X 6包](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Doritos-Christmas-Party-Box-143-g-X-6-Pack/p/251225)（$299；庫存：缺貨）
+- [LED 旋轉玻璃球聖誕擺飾 2件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683)（$285；庫存：缺貨）
+- [聖誕節擺飾 4件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634)（$369；庫存：缺貨）
 - [AGE20's 法式霓幻水光爆水粉餅組](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/AGE20s-Essence-Cover-Pact-Set/p/160500)（$839；庫存：缺貨）
 - [Roka 荷蘭熟成高達綜合起司脆餅&脆棒 600公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139)（$429；庫存：缺貨）
 - [Recolte 溫控電熱水杯 330毫升 REK-1](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Recolte-Hot-Water-Cup-330-ml-REK-1/p/160453)（$1,279；庫存：缺貨）
+- [Winix 變頻除濕機 DXWU179-PYT (DXW17L)](https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Dehumidifiers-Dry-Cabinets/Winix-Dehumidifier-DXWU179-PYT-DXW17L/p/163415)（$11,199；庫存：缺貨）
 - [LED 璀璨耶誕擺飾 2件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592)（$279；庫存：缺貨）
 - [Skechers 女 Swift Fit 休閒鞋 US 7](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-7/p/7482108)（$1,037；庫存：缺貨）
 - [Puma 女慢跑運動鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334)（$797；庫存：缺貨）
