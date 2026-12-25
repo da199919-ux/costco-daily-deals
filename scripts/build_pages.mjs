@@ -99,64 +99,135 @@ const html = `<!doctype html>
   <meta property="og:description" content="搜尋・分類・Apple 追蹤">
   <meta property="og:image" content="./og.png">
   <style>
-    :root{color-scheme:dark;--navy:#07182f;--panel:#0d2748;--panel2:#12345e;--line:#214972;--cyan:#26c6e8;--red:#e31937;--text:#f7fbff;--muted:#a8bdd2}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0,#13355c 0,transparent 32%),var(--navy);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif;min-height:100vh}
-    button,input{font:inherit}.shell{width:min(1120px,100%);margin:auto;padding:28px 20px 64px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--cyan);font-weight:750;letter-spacing:.08em;font-size:.8rem}.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px #e3193722}
-    header{padding:28px 0 22px}h1{font-size:clamp(2.25rem,8vw,5.4rem);line-height:.94;margin:18px 0 16px;letter-spacing:-.055em;max-width:780px}.red{color:var(--red)}.lead{color:var(--muted);font-size:clamp(1rem,2vw,1.22rem);max-width:720px;line-height:1.7}.status-banner{display:flex;align-items:center;gap:10px;margin-top:18px;padding:13px 16px;border:1px solid #f3b33d;background:#6b470c66;color:#ffe2a1;border-radius:14px;font-weight:750}.status-banner[hidden]{display:none}
-    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}.stat{background:#0d2748cc;border:1px solid var(--line);padding:18px;border-radius:18px}.stat strong{display:block;font-size:1.8rem}.stat span{color:var(--muted);font-size:.86rem}
-    .toolbar{position:sticky;top:0;z-index:10;background:#07182fe8;backdrop-filter:blur(16px);padding:12px 0}.search{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:0 16px}.search input{width:100%;height:54px;background:none;border:0;color:var(--text);outline:none;font-size:1rem}.search input::placeholder{color:#7891aa}
-    .changes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.change{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:16px;padding:14px;text-align:left;cursor:pointer}.change strong{display:block;font-size:1.55rem}.change span{color:var(--muted);font-size:.82rem}.change.active{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan)}.chips{display:flex;gap:8px;overflow:auto;padding:12px 0 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:9px 14px;cursor:pointer}.chip.active{background:var(--cyan);border-color:var(--cyan);color:#032238;font-weight:800}
-    .sectionhead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:30px 0 14px}.sectionhead h2{margin:0;font-size:1.35rem}.sectionhead p{margin:0;color:var(--muted);font-size:.88rem}.list-controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap;justify-content:flex-end}.control{display:flex;flex-direction:column;gap:5px;color:var(--muted);font-size:.78rem}.control select,.control input{height:42px;background:var(--panel);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:0 12px}.control select{appearance:none;padding-right:34px;background-image:linear-gradient(45deg,transparent 50%,var(--cyan) 50%),linear-gradient(135deg,var(--cyan) 50%,transparent 50%);background-position:calc(100% - 16px) 17px,calc(100% - 11px) 17px;background-size:5px 5px;background-repeat:no-repeat}.control input{width:140px}.control[hidden]{display:none}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{display:flex;flex-direction:column;min-height:310px;background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:12px 18px 18px;color:var(--text);transition:transform .18s,border-color .18s;overflow:hidden}.card:hover{transform:translateY(-3px);border-color:var(--cyan)}.card.out-of-stock{border-color:#e3193777}.product-link{color:inherit;text-decoration:none}.thumb{aspect-ratio:1/1;width:100%;height:auto;margin:0 0 14px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}.thumb img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center}.placeholder{font-size:1.05rem;font-weight:900;letter-spacing:-.03em;color:var(--red)}.card .top{display:flex;align-items:center;justify-content:space-between;gap:10px}.badge{font-size:.72rem;color:var(--cyan);background:#26c6e817;padding:5px 8px;border-radius:999px}.actions{display:flex;align-items:center;gap:8px}.stock{font-size:.72rem;font-weight:850;padding:5px 8px;border-radius:999px;white-space:nowrap}.stock-in{color:#9bf5bb;background:#168a4528}.stock-out{color:#fff;background:var(--red)}.stock-unknown{color:var(--muted);background:#a8bdd218}.watch{color:#ffca45;font-size:.78rem;font-weight:800}.favorite{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:#07182f99;color:var(--muted);cursor:pointer;font-size:1.2rem;line-height:1}.favorite.saved{color:#ff6680;border-color:#ff6680;background:#e3193720}.card h3{font-size:1rem;line-height:1.5;margin:16px 0;flex:1}.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.price{font-size:1.35rem;font-weight:850;color:#ff7187}.original-price{color:var(--muted);text-decoration:line-through;font-size:.9rem}.discount-rate{color:#fff;background:#e31937;border-radius:999px;padding:3px 8px;font-size:.78rem;font-weight:850;white-space:nowrap}.saving{color:#ffca45;font-size:.78rem;font-weight:800;margin-top:5px}.promotion{color:var(--cyan);font-size:.78rem;margin-top:5px}.promotion a{color:inherit;text-decoration:underline}.unavailable{color:var(--muted);font-size:.78rem;margin-top:5px}.go{color:var(--muted);font-size:.78rem;margin-top:8px}.empty{text-align:center;color:var(--muted);padding:64px 20px;border:1px dashed var(--line);border-radius:20px;grid-column:1/-1}
-    footer{color:var(--muted);font-size:.78rem;line-height:1.7;margin-top:42px;border-top:1px solid var(--line);padding-top:20px}
-    @media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:560px){
-      .shell{padding:14px 16px 40px}
-      header{padding:18px 0 12px}
-      .stats{grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
-      .stat{padding:13px;border-radius:14px}.stat strong{font-size:1.35rem}
-      .toolbar{position:static;padding:8px 0 4px}
-      .search{border-radius:14px;padding:0 13px}.search input{height:48px;font-size:.95rem}
-      .chips{gap:7px;padding:10px 0 4px}.chip{padding:8px 12px;font-size:.9rem}
-      .changes{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:14px 0}
-      .change{padding:10px 8px;border-radius:13px}.change strong{font-size:1.2rem}.change span{font-size:.7rem}
-      .grid{grid-template-columns:1fr;gap:12px}
-      .card{min-height:0;padding:10px 12px 15px;border-radius:17px}
-      .thumb{aspect-ratio:4/3;max-height:270px;margin-bottom:11px;border-radius:12px}
-      .favorite{width:34px;height:34px}
-      .card h3{font-size:.98rem;line-height:1.42;margin:12px 0}
-      .price{font-size:1.22rem}.original-price{font-size:.84rem}
-      .sectionhead{align-items:start;flex-direction:column;gap:10px;margin:22px 0 12px}
-      .list-controls{width:100%;justify-content:flex-start}
-      .control{flex:1}.control select,.control input{width:100%}
-    }
+:root{color-scheme:dark;--bg:#0a111e;--panel:#141f32;--line:#29374d;--muted:#aabbd2;--mint:#63e5c0;--rose:#ff8796}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:#eef4ff;font:15px/1.5 system-ui,"Microsoft JhengHei",sans-serif}
+.shell{width:min(1260px,94%);margin:24px auto}
+button,input,select{color:inherit;font:inherit;border:0;background:none;min-height:42px}
+button,select{cursor:pointer}
+button,select,.search{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 12px}
+button:hover,select:hover,.search:focus-within{border-color:#72adff}
+button.active{background:#24467a;color:#edf6ff;border-color:#548be1}
+:focus-visible{outline:2px solid #77bfff;outline-offset:2px}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+header,.stats,.changes,.toolbar,.search,.sectionhead,.list-controls,.top,.actions,.price-row,.control{display:flex;align-items:center;gap:10px}
+header,.sectionhead,.top{justify-content:space-between}
+header{background:linear-gradient(120deg,#132747,#153865);padding:22px 26px;border-radius:18px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;letter-spacing:.02em}
+h1 b{font-style:italic;color:var(--rose)}
+small{color:#bdd1eb;font-size:13px}
+.stats{gap:26px}
+.stats span{color:#c2d3eb;font-size:14px}
+.stats strong{display:block;font-size:24px;color:white}
+.status-banner{width:100%;color:#ffda91}
+.toolbar{margin:16px 0 10px}
+.search{flex:1;min-width:0}
+.search svg{width:20px;stroke:var(--muted);fill:none;stroke-width:2;flex:none}
+input{width:100%;min-width:0;font-size:16px}
+input::placeholder{color:#91a6c4}
+.search input{outline:0}
+#saved{color:#ffabba}
+.changes button{flex:1;font-size:14px}
+.changes strong{color:#9cc5ff;margin-left:8px}
+.sectionhead{margin:18px 0 12px;flex-wrap:wrap}
+h2{font-size:20px;display:inline;margin-right:10px}
+#result,.control,footer,.unavailable,.promotion{color:var(--muted);font-size:13px}
+.list-controls{flex-wrap:wrap}
+#budget{max-width:110px;background:var(--panel);padding:6px;border-radius:8px}
+#reset{color:#a9ceff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.thumb{background:white;border-radius:10px;height:175px;display:grid;place-items:center;overflow:hidden;color:#435876}
+.thumb img{width:100%;height:175px;object-fit:contain}
+.placeholder{font-size:12px;text-align:center;color:#52647c}
+.thumb:has(.placeholder:not([hidden])){background:#dae3ef}
+.top{font-size:13px;color:var(--muted);margin:8px 0}
+.actions{gap:6px}
+.stock-in{color:var(--mint)}
+.stock-out{color:var(--rose)}
+.watch{color:#ffcc85}
+.favorite{position:absolute;top:20px;right:20px;padding:0;width:42px;height:42px;border-radius:50%;background:#101b30ee;font:24px Arial}
+.saved{color:var(--rose)}
+h3{font-size:16px;line-height:1.45;margin-bottom:8px}
+.price-row{flex-wrap:wrap;gap:4px 7px;margin-top:auto;font-size:13px}
+.price{font-size:23px;color:var(--mint);font-weight:800;letter-spacing:-.02em}
+.original-price{text-decoration:line-through;color:var(--muted)}
+.discount-rate,.saving{padding:2px 6px;border-radius:6px;font-size:13px;font-weight:650;background:#472436;color:#ffabbb}
+.saving{background:#143d3c;color:#86edcc}
+.promotion,.unavailable,.go{margin-top:5px;font-size:13px}
+.promotion a,.go{color:#a7ccff}
+.empty,footer{padding:30px 8px;text-align:center;grid-column:1/-1}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:870px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{gap:14px}.control{font-size:12px}.list-controls{gap:6px}}
+@media(max-width:720px){
+.shell{width:calc(100% - 20px);margin:10px auto}
+header{padding:10px 12px;border-radius:13px;gap:4px}
+h1{font-size:20px}
+small{font-size:11px}
+.stats{gap:10px}
+.stats span{font-size:11px;text-align:center}
+.stats strong{font-size:16px}
+.stats span:nth-child(2){display:none}
+.toolbar{display:grid;grid-template-columns:1fr auto auto;margin:8px 0 6px;gap:5px}
+select,button,.search{font-size:13px;padding:0 7px}
+.search{gap:4px}
+.search svg{width:16px}
+#category{width:100px}
+.changes{gap:5px}
+.changes button{font-size:12px;padding:0 2px;min-height:40px}
+.changes strong{margin-left:4px}
+.sectionhead{margin:5px 0;gap:5px}
+h2{display:none}
+#result{font-size:12px}
+.list-controls{gap:4px}
+.control{font-size:0;gap:0}
+.control select,#reset{font-size:12px;min-height:40px;padding:0 4px}
+.control select{max-width:102px}
+.grid{grid-template-columns:minmax(0,1fr);gap:5px}
+.card{display:grid;grid-template-columns:82px minmax(0,1fr);align-content:center;column-gap:10px;border-radius:12px;padding:9px}
+.card>a:first-child{grid-row:1/7;align-self:center}
+.thumb,.thumb img{height:82px;width:82px}
+.top{margin:0 0 2px;font-size:11px;justify-content:flex-start;gap:7px;padding-right:32px}
+.favorite{top:0;right:0;background:none;border:0}
+h3{font-size:14px;line-height:1.35;margin:0 25px 3px 0}
+.price-row{gap:2px 5px;line-height:1.35;font-size:12px}
+.price{font-size:18px}
+.discount-rate,.saving{font-size:11px;padding:2px 4px}
+.promotion,.unavailable,.go{font-size:11px;margin-top:2px}
+a.go{display:none}
+}
+@media(max-width:365px){
+.card{grid-template-columns:64px minmax(0,1fr);column-gap:7px;padding:7px}
+.thumb,.thumb img{width:64px;height:64px}
+#category{width:91px}
+.stats span:last-child{display:none}
+.list-controls{width:100%;justify-content:space-between}
+}
   </style>
 </head>
 <body>
-  <main class="shell">
-    <header>
-      <div class="eyebrow"><span class="dot"></span>台灣官方線上優惠整理</div>
-      <h1><span class="red">Costco</span><br>每日優惠</h1>
-      <p class="lead">不用翻遍所有頁面。搜尋、分類，再把 Apple、iPhone、MacBook、iPad 與 iPod 優惠放到最前面。</p>
-      <div class="status-banner" id="status-banner" hidden>⚠️ 資料已超過兩天沒有更新，請稍後再查看或檢查 GitHub Actions。</div>
-      <div class="stats">
-        <div class="stat"><strong id="total">${deals.length}</strong><span>優惠商品</span></div>
-        <div class="stat"><strong id="apple">0</strong><span>Apple 追蹤結果</span></div>
-        <div class="stat"><strong id="out-of-stock">0</strong><span>目前缺貨</span></div>
-        <div class="stat"><strong>${updatedTime}</strong><span>最後成功更新（台灣時間）</span></div>
-      </div>
-    </header>
-    <div class="toolbar">
-      <label class="search" aria-label="搜尋優惠"><span>⌕</span><input id="search" type="search" placeholder="搜尋商品，例如 iPad、咖啡、衛生紙…"></label>
-      <div class="chips" id="chips" aria-label="商品分類"></div>
-    </div>
-    <div class="changes" id="changes">
-      <button class="change" data-change="新增"><strong>${changes.added.length}</strong><span>今日新增</span></button>
-      <button class="change" data-change="價格變動"><strong>${changes.price_changes.length}</strong><span>價格變動</span></button>
-      <button class="change" data-change="未收錄"><strong>${changes.removed.length}</strong><span>本次未收錄</span></button>
-    </div>
-    <div class="sectionhead">
-      <div><h2 id="heading">全部優惠</h2><p id="result">正在整理商品…</p></div>
+<main class="shell">
+<header>
+  <div><h1><b>Costco</b> 每日優惠</h1><small>台灣時間 ${updatedTime} 更新</small></div>
+  <div class="stats"><span><strong>${deals.length}</strong>優惠</span><span><strong id="apple"></strong>Apple 追蹤</span><span><strong id="out-of-stock"></strong>缺貨</span></div>
+  <div class="status-banner" id="status-banner" hidden>資料已超過兩天未更新，請至官網確認。</div>
+</header>
+<div class="toolbar">
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" aria-label="搜尋商品、分類或貨號" type="search" placeholder="商品或貨號"></label>
+  <select id="category" aria-label="商品分類"></select>
+  <button id="saved" aria-label="常買清單" aria-pressed="false"></button>
+</div>
+<div class="changes">
+  <button class="change" data-change="新增">今日新增<strong>${changes.added.length}</strong></button>
+  <button class="change" data-change="價格變動">價格變動<strong>${changes.price_changes.length}</strong></button>
+  <button class="change" data-change="未收錄">本次未收錄<strong>${changes.removed.length}</strong></button>
+</div>
+<div class="sectionhead">
+  <div><h2 id="heading">全部優惠</h2><span id="result" role="status"></span></div>
+
       <div class="list-controls">
         <label class="control">價格
           <select id="price-filter">
@@ -173,13 +244,15 @@ const html = `<!doctype html>
         </label>
         <label class="control">排序
           <select id="sort">
-            <option value="relevance">官網相關商品</option>
+            <option value="relevance">預設排序</option>
             <option value="new">今日新增優先</option>
+            <option value="discount">折扣最大優先</option>
             <option value="low">價格由低到高</option>
             <option value="high">價格由高到低</option>
             <option value="name">商品名稱</option>
           </select>
         </label>
+        <button id="reset">重設</button>
       </div>
     </div>
     <section class="grid" id="grid"></section>
@@ -189,9 +262,9 @@ const html = `<!doctype html>
     const deals=${embeddedDeals};
     const dailyChanges=${embeddedChanges};
     const watch=["apple","iphone","macbook","ipad","ipod"];
-    const categories=["全部","缺貨","我的收藏","Apple 追蹤",...new Set(deals.map(d=>d.category))];
+    const categories=["全部","缺貨","Apple 追蹤",...new Set(deals.map(d=>d.category))];
     let selected="全部";
-    const search=document.querySelector("#search"),sort=document.querySelector("#sort"),priceFilter=document.querySelector("#price-filter"),budget=document.querySelector("#budget"),budgetWrap=document.querySelector("#budget-wrap"),grid=document.querySelector("#grid"),chips=document.querySelector("#chips"),result=document.querySelector("#result"),heading=document.querySelector("#heading"),changeButtons=document.querySelectorAll(".change");
+    const search=document.querySelector("#search"),sort=document.querySelector("#sort"),priceFilter=document.querySelector("#price-filter"),budget=document.querySelector("#budget"),budgetWrap=document.querySelector("#budget-wrap"),grid=document.querySelector("#grid"),category=document.querySelector("#category"),savedButton=document.querySelector("#saved"),result=document.querySelector("#result"),heading=document.querySelector("#heading"),changeButtons=document.querySelectorAll(".change");
     const addedUrls=new Set(dailyChanges.added.map(d=>d.url));
     const dataDate=new Date((dailyChanges.date||"${updatedDate}")+"T00:00:00+08:00"),daysOld=Math.floor((Date.now()-dataDate.getTime())/86400000);document.querySelector("#status-banner").hidden=daysOld<=2;
     let favorites;try{favorites=new Set(JSON.parse(localStorage.getItem("costcoFavorites")||"[]"))}catch{favorites=new Set()}
@@ -199,19 +272,77 @@ const html = `<!doctype html>
     const stockOf=d=>d.stockStatus||d.stock_status||"狀態未知";
     document.querySelector("#apple").textContent=deals.filter(isWatched).length;
     document.querySelector("#out-of-stock").textContent=deals.filter(d=>stockOf(d)==="缺貨").length;
-    function renderChips(){chips.innerHTML=categories.map(c=>'<button class="chip '+(c===selected?'active':'')+'" data-category="'+c+'">'+c+'</button>').join("");chips.querySelectorAll("button").forEach(b=>b.onclick=()=>{selected=b.dataset.category;changeButtons.forEach(x=>x.classList.remove("active"));renderChips();render()})}
+
+    let onlySaved=false, change="";
+    for(const c of categories) category.add(new Option(c==="全部"?"全部分類":c,c));
+    category.onchange=()=>{selected=category.value;render()};
+    savedButton.onclick=()=>{onlySaved=!onlySaved;render()};
+    changeButtons.forEach(b=>b.onclick=()=>{
+      change=change===b.dataset.change?"":b.dataset.change;
+      render();
+    });
+    document.querySelector("#reset").onclick=()=>{
+      onlySaved=false; change=""; category.value=selected="全部";
+      sort.value="relevance"; priceFilter.value="all"; budget.value=search.value="";
+      budgetWrap.hidden=true;render();
+    };
+
     function escapeHtml(v){return v.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
     function moneyNumber(value){const match=String(value||"").replaceAll(",","").match(/[0-9]+/);return match?Number(match[0]):NaN}
     function discountRate(original,price,discount){const originalNumber=moneyNumber(original),saleNumber=moneyNumber(price);if(!discount||!Number.isFinite(originalNumber)||!Number.isFinite(saleNumber)||saleNumber<=0||saleNumber>=originalNumber)return "";const rate=Math.round(saleNumber/originalNumber*100)/10;return (Number.isInteger(rate)?String(rate):rate.toFixed(1))+"折"}
-    function renderCard(d){const priceNote=d.old_price?'<div class="go">'+escapeHtml(d.old_price)+' → '+escapeHtml(d.price)+'（'+escapeHtml(d.direction)+'）</div>':'';const original=d.originalPrice||d.original_price||"",discount=d.discountAmount||d.discount_amount||"",promotion=d.promotion||"",stock=stockOf(d),stockClass=stock==="缺貨"?"stock-out":stock==="有貨"?"stock-in":"stock-unknown",rate=discountRate(original,d.price,discount),isFurnitureCampaign=promotion.includes("2026/07/20-08/02期間購買指定家具"),isConditionalCampaign=isFurnitureCampaign||promotion.includes("指定夏日涼感商品"),hasDiscountDetails=Boolean(original||discount||promotion);const promotionHtml=isFurnitureCampaign?'<div class="promotion">2026/07/20-08/02期間<a href="https://www.costco.com.tw/c/Hero_FurnitureSale" target="_blank" rel="noopener">購買指定家具</a>，買1件享85折，買2件享8折優惠。 <a href="https://www.costco.com.tw/voucher2" target="_blank" rel="noopener">&lt;&lt;優惠券注意事項&gt;&gt;</a></div>':(promotion?'<div class="promotion">'+escapeHtml(promotion)+'</div>':'');const saved=favorites.has(d.url);return '<article class="card '+(stock==="缺貨"?'out-of-stock':'')+'"><a class="product-link" href="'+d.url+'" target="_blank" rel="noopener"><div class="thumb">'+(d.image?'<img src="'+escapeHtml(d.image)+'" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>Costco 優惠</span>':'<span class="placeholder">Costco 優惠</span>')+'</div></a><div class="top"><span class="badge">'+escapeHtml(d.category)+'</span><span class="actions"><span class="stock '+stockClass+'">'+escapeHtml(stock)+"</span>"+(isWatched(d)?'<span class="watch">★ 追蹤</span>':'')+'<button class="favorite '+(saved?'saved':'')+'" data-url="'+escapeHtml(d.url)+'" aria-label="'+(saved?'取消收藏':'加入收藏')+'" title="'+(saved?'取消收藏':'加入收藏')+'">'+(saved?'♥':'♡')+'</button></span></div><h3><a class="product-link" href="'+d.url+'" target="_blank" rel="noopener">'+escapeHtml(d.name)+'</a></h3><div class="price-row">'+(original?'<span class="original-price">原價 '+escapeHtml(original)+'</span>':'')+'<span class="price">'+(isConditionalCampaign&&!original?'價格 ':(original?'特價 ':'優惠售價 '))+escapeHtml(d.price)+'</span>'+(rate?'<span class="discount-rate">'+rate+'</span>':'')+'</div>'+(discount?'<div class="saving">省下 '+escapeHtml(discount)+'</div>':'')+promotionHtml+(!hasDiscountDetails?'<div class="unavailable">Costco 未公開原價與折扣金額</div>':'')+priceNote+'<a class="product-link go" href="'+d.url+'" target="_blank" rel="noopener">查看官方商品 →</a></article>'}
+    function renderCard(d){const priceNote=d.old_price?'<div class="go">'+escapeHtml(d.old_price)+' → '+escapeHtml(d.price)+'（'+escapeHtml(d.direction)+'）</div>':'';const original=d.originalPrice||d.original_price||"",discount=d.discountAmount||d.discount_amount||"",promotion=d.promotion||"",stock=stockOf(d),stockClass=stock==="缺貨"?"stock-out":stock==="有貨"?"stock-in":"stock-unknown",rate=discountRate(original,d.price,discount),isFurnitureCampaign=promotion.includes("2026/07/20-08/02期間購買指定家具"),hasDiscountDetails=Boolean(original||discount||promotion);const promotionHtml=isFurnitureCampaign?'<div class="promotion">2026/07/20-08/02期間<a href="https://www.costco.com.tw/c/Hero_FurnitureSale" target="_blank" rel="noopener">購買指定家具</a>，買1件享85折，買2件享8折優惠。 <a href="https://www.costco.com.tw/voucher2" target="_blank" rel="noopener">&lt;&lt;優惠券注意事項&gt;&gt;</a></div>':(promotion?'<div class="promotion">'+escapeHtml(discount && promotion.replaceAll(" ","")==="商品已折價"+discount+"含運"?"含運":promotion)+'</div>':'');const saved=favorites.has(d.url);return '<article class="card '+(stock==="缺貨"?'out-of-stock':'')+'"><a class="product-link" href="'+d.url+'" target="_blank" rel="noopener"><div class="thumb">'+(d.image?'<img src="'+escapeHtml(d.image)+'" alt="'+escapeHtml(d.name)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="placeholder" hidden>暫無圖片</span>':'<span class="placeholder">暫無圖片</span>')+'</div></a><div class="top"><span class="badge">'+escapeHtml(d.category)+'</span><span class="actions"><span class="stock '+stockClass+'">'+escapeHtml(stock)+"</span>"+(isWatched(d)?'<span class="watch">★ 追蹤</span>':'')+'<button class="favorite '+(saved?'saved':'')+'" data-url="'+escapeHtml(d.url)+'" aria-label="'+(saved?'取消收藏':'加入收藏')+'" title="'+(saved?'取消收藏':'加入收藏')+'">'+(saved?'♥':'♡')+'</button></span></div><h3><a class="product-link" href="'+d.url+'" target="_blank" rel="noopener">'+escapeHtml(d.name)+'</a></h3><div class="price-row"><span class="price">'+escapeHtml(d.price)+'</span>'+(original?'<span class="original-price">'+escapeHtml(original)+'</span>':'')+(rate?'<span class="discount-rate">'+rate+'</span>':'')+(discount?'<span class="saving">省 '+escapeHtml(discount)+'</span>':'')+'</div>'+promotionHtml+(!hasDiscountDetails?'<div class="unavailable">Costco 未公開原價與折扣金額</div>':'')+priceNote+'<a class="product-link go" href="'+d.url+'" target="_blank" rel="noopener">查看官方商品 →</a></article>'}
     function priceNumber(d){const price=moneyNumber(d.price);return Number.isFinite(price)?price:Number.MAX_SAFE_INTEGER}
     function matchesPrice(d){const price=priceNumber(d);if(priceFilter.value==="all")return true;if(price===Number.MAX_SAFE_INTEGER)return false;if(priceFilter.value==="under500")return price<=500;if(priceFilter.value==="500to1000")return price>500&&price<=1000;if(priceFilter.value==="1000to3000")return price>1000&&price<=3000;if(priceFilter.value==="over3000")return price>3000;if(priceFilter.value==="custom"){const maximum=Number(budget.value);return !maximum||price<=maximum}return true}
-    function sortDeals(items){const copy=[...items];if(sort.value==="low")return copy.sort((a,b)=>priceNumber(a)-priceNumber(b)||a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="high")return copy.sort((a,b)=>priceNumber(b)-priceNumber(a)||a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="name")return copy.sort((a,b)=>a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="new")return copy.sort((a,b)=>Number(addedUrls.has(b.url))-Number(addedUrls.has(a.url))||a.name.localeCompare(b.name,"zh-Hant"));return copy}
-    function bindFavorites(){grid.querySelectorAll(".favorite").forEach(button=>button.onclick=()=>{const url=button.dataset.url;if(favorites.has(url))favorites.delete(url);else favorites.add(url);localStorage.setItem("costcoFavorites",JSON.stringify([...favorites]));render()})}
-    function render(){const q=search.value.trim().toLowerCase();let source=deals;if(selected==="新增")source=dailyChanges.added;if(selected==="價格變動")source=dailyChanges.price_changes;if(selected==="未收錄")source=dailyChanges.removed;const special=["新增","價格變動","未收錄"].includes(selected);const filtered=sortDeals(source.filter(d=>(special||selected==="全部"||(selected==="缺貨"?stockOf(d)==="缺貨":selected==="我的收藏"?favorites.has(d.url):selected==="Apple 追蹤"?isWatched(d):d.category===selected))&&(!q||d.name.toLowerCase().includes(q))&&matchesPrice(d)));heading.textContent=selected==="未收錄"?"本次未收錄":(special?"今日"+selected:selected);result.textContent=selected==="未收錄"?"本次抓取未收錄 "+filtered.length+" 項；不代表優惠已結束，請以 Costco 官網為準。":'顯示 '+filtered.length+' 項商品';grid.innerHTML=filtered.length?filtered.map(renderCard).join(""):'<div class="empty">'+(selected==="我的收藏"?"尚未收藏商品，請按商品旁的 ♡。":"沒有符合目前條件的商品。")+'</div>';bindFavorites()}
-    changeButtons.forEach(b=>b.onclick=()=>{selected=b.dataset.change;changeButtons.forEach(x=>x.classList.toggle("active",x===b));renderChips();render()});
-    search.addEventListener("input",render);sort.addEventListener("change",render);priceFilter.addEventListener("change",()=>{budgetWrap.hidden=priceFilter.value!=="custom";render()});budget.addEventListener("input",render);renderChips();render();
-    if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js"));
+    function sortDeals(items){const copy=[...items];if(sort.value==="discount"){
+      const rate=d=>parseFloat(discountRate(d.originalPrice||d.original_price,d.price,d.discountAmount||d.discount_amount))||11;
+      return copy.sort((a,b)=>rate(a)-rate(b));
+    }
+    if(sort.value==="low")return copy.sort((a,b)=>priceNumber(a)-priceNumber(b)||a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="high")return copy.sort((a,b)=>priceNumber(b)-priceNumber(a)||a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="name")return copy.sort((a,b)=>a.name.localeCompare(b.name,"zh-Hant"));if(sort.value==="new")return copy.sort((a,b)=>Number(addedUrls.has(b.url))-Number(addedUrls.has(a.url))||a.name.localeCompare(b.name,"zh-Hant"));return copy}
+
+    grid.addEventListener("click",event=>{
+      const button=event.target.closest(".favorite");
+      if(!button)return;
+      const url=button.dataset.url;
+      if(favorites.has(url))favorites.delete(url);else favorites.add(url);
+      try{localStorage.setItem("costcoFavorites",JSON.stringify([...favorites]))}
+      catch{alert("瀏覽器無法儲存收藏，這次變更僅本頁有效。")}
+      if(onlySaved){render();return}
+      const saved=favorites.has(url);
+      button.classList.toggle("saved",saved);
+      button.textContent=saved?"♥":"♡";
+      button.title=saved?"取消收藏":"加入收藏";
+      button.setAttribute("aria-label",button.title);
+      updateSaved();
+    });
+    function updateSaved(){
+      savedButton.textContent="♥ 常買 "+deals.filter(d=>favorites.has(d.url)).length;
+      savedButton.classList.toggle("active",onlySaved);
+      savedButton.setAttribute("aria-pressed",onlySaved);
+    }
+    const normalize=v=>v.normalize("NFKC").toLowerCase().replaceAll(",","");
+    function render(){
+      const terms=normalize(search.value).trim().split(/\\s+/);
+      const source=change==="新增"?dailyChanges.added:change==="未收錄"?dailyChanges.removed:change==="價格變動"?dailyChanges.price_changes:deals;
+      const filtered=sortDeals(source.filter(d=>{
+        if(onlySaved&&!favorites.has(d.url))return false;
+        if(selected==="缺貨"&&stockOf(d)!=="缺貨")return false;
+        if(selected==="Apple 追蹤"&&!isWatched(d))return false;
+        if(!["全部","缺貨","Apple 追蹤"].includes(selected)&&selected!==d.category)return false;
+        const text=normalize([d.name,d.category,d.url.split("/").pop()].join(" "));
+        return terms.every(t=>text.includes(t))&&matchesPrice(d);
+      }));
+      updateSaved();
+      changeButtons.forEach(b=>{
+        b.classList.toggle("active",change===b.dataset.change);
+        b.setAttribute("aria-pressed",change===b.dataset.change);
+      });
+      heading.textContent=onlySaved?"常買清單":change|| (selected==="全部"?"全部優惠":selected);
+      result.textContent=filtered.length+" 項"+(change==="未收錄"?"（未收錄不代表優惠結束，請至官網確認）":"");
+      grid.innerHTML=filtered.length?filtered.map(renderCard).join(""):'<div class="empty">'+
+        (onlySaved&&!favorites.size?"點商品右上角的 ♡ 加入常買清單。":"沒有符合條件的商品，請重設篩選。")+'</div>';
+    }
+    search.addEventListener("input",render);sort.addEventListener("change",render);priceFilter.addEventListener("change",()=>{budgetWrap.hidden=priceFilter.value!=="custom";render()});budget.addEventListener("input",render);render();
+    if(location.protocol!=="file:" && "serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js"));
   </script>
 </body>
 </html>`;
@@ -255,3 +386,4 @@ self.addEventListener("fetch",event=>{if(event.request.method!=="GET"||new URL(e
 `,
 );
 console.log(`Built GitHub Pages with ${deals.length} deals for ${updatedDate}`);
+
