@@ -1,20 +1,113 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 03:33",
+  "generated_at": "2026-12-27 07:51",
   "has_previous": true,
   "added": [],
-  "removed": [
+  "removed": [],
+  "price_changes": [
     {
-      "name": "Magnum 藍山調合咖啡豆 907公克",
-      "price": "$599",
-      "original_price": "$739",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hb0/135957904916510.jpg",
-      "category": "食品飲料"
+      "name": "Elton John 偏光太陽眼鏡 A List 1 CHBLH 透明",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-A-List-1-CHBLH-Clear/p/260569",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4b/h24/509539679797278.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Bling2-1 Black 黑色",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Bling2-1-Black/p/260570",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h57/h6e/509539679666206.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Diva2 ICEGL 透明",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Diva2-ICEGL-Clear/p/260576",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h14/h22/509539692511262.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Hollywood GLSKY 藍色",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Hollywood-GLSKY-Blue/p/260581",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h3b/501515185160222.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Shade3 BURMT 棕色",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Shade3-BURMT-Brown/p/260585",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb1/h1a/523258134233118.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Walk of Fame 3 黑色",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Walk-of-Fame-3-Black/p/260589",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/ha7/502266576306206.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Walk of Fame 4 粉紅",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Walk-of-Fame-4-Pink/p/260590",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf5/h60/502266577616926.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Wizard PSYCH 黑色",
+      "price": "$699",
+      "original_price": "$999",
+      "discount_amount": "$300",
+      "promotion": "商品已折價$300 含運",
+      "stock_status": "狀態未知",
+      "old_price": "$500",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Wizard-PSYCH-Black/p/260591",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/hd9/502266579517470.jpg",
+      "category": "服飾配件"
     }
-  ],
-  "price_changes": []
+  ]
 }
