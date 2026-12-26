@@ -1,6 +1,6 @@
 # Costco 每日優惠摘要（2026-12-26）
 
-更新時間：2026-12-26 04:45（台灣時間）
+更新時間：2026-12-26 09:26（台灣時間）
 共整理出 **422** 項官方線上優惠。
 本次共讀取 **441** 個官方商品頁面。
 庫存狀態：有貨 **279** 項、缺貨 **128** 項、待確認 **15** 項。
@@ -159,17 +159,12 @@
 ## 今日變化
 
 - 新增優惠：**0** 項
-- 本次未收錄：**13** 項（不代表優惠已結束）
-- 價格變動：**6** 項
+- 本次未收錄：**0** 項（不代表優惠已結束）
+- 價格變動：**0** 項
 
 ### 價格變動
 
-- **降價**：[Brush Finch 男短袖Polo衫](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Brush-Finch-Mens-Short-Sleeve-Polo-Shirt/p/8527544) $597 → $497
-- **降價**：[Dinto 水光鏡面唇釉 3.5公克 X 3入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/Dinto-Blur-Glowy-Lip-Tint-35-g-X-3-Pack/p/152867) $797 → $497
-- **降價**：[LILI 女童紗裙3件組](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/LILI-Girls-Gaufrette-3-Piece-Tutu-Set/p/247719) $549 → $397
-- **降價**：[Oh!Sunny 兒童防曬外套](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/OhSunny-Kids-Sun-Protection-Jacket/p/160709) $347 → $197
-- **降價**：[Webber Naturals 維生素 D 咀嚼錠 240錠](https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/Webber-Naturals-Chewable-Vitamin-D-240-Tablet/p/151257) $357 → $297
-- **降價**：[科克蘭 男長袖免燙襯衫](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Kirkland-Signature-Mens-Long-Sleeve-Spread-Collar-Dress-Shirt/p/7771648) $547 → $347
+- 今天沒有偵測到價格變動。
 
 ### 今日新增
 
@@ -177,18 +172,6 @@
 
 ### 本次未收錄（不代表優惠已結束）
 
-- [鮮煮藝 冷凍傳統羊肉爐 1.2公斤 X 2包](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Delicious-Idea-Frozen-Mutton-Hot-Pot-12-kg-X-2-Pack/p/61487)（$649；庫存：有貨）
-- [日本 新潟魚沼越光米 5公斤](https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Japan-Niigata-Uonuma-Koshihikari-Japan-Rice-5-kg/p/580213)（$679；庫存：有貨）
-- [口福不淺 有機雙麻派 25公克 X 20入](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/KF-Goods-Organic-Sesame-Cluster-25-g-X-20-Pack/p/116754)（$339；庫存：有貨）
-- [康寶 金黃玉米濃湯 56.3公克 X 10包](https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918)（$279；庫存：有貨）
-- [康寶 港式酸辣濃湯 46.6公克 X 10包](https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Knorr-Hot-Sour-Soup-466-g-X-10-Pack/p/115917)（$279；庫存：有貨）
-- [聖誕玩偶音樂裝飾 2件組 / 3歲以上](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Animated-Christmas-Plush-2-Piece-Set-Ages-3-and-up/p/693793)（$319；庫存：有貨）
-- [Super Mario 倒數日曆抽抽樂 / 3歲以上](https://www.costco.com.tw/Household-Baby-Toys/Toys/Dolls-Pretend-Play/Super-Mario-Advent-Calendar-Ages-3-and-Up/p/163967)（$745；庫存：有貨）
-- [Insta360 GO Ultra 運動攝影機套裝組](https://www.costco.com.tw/Digital-Mobile/Cameras/Security-Cameras-Drones/Insta360-GO-Ultra-Action-Camera-Set/p/155144)（$11,669；庫存：有貨）
-- [25吋 LED 狗家族擺飾 3件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/25-inch-LED-Dog-Family-3-Piece-Set/p/1929711)（$2,669；庫存：有貨）
-- [科克蘭 雙面包裝紙 多種款式選擇](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739)（$179；庫存：缺貨）
-- [LED 旋轉玻璃球聖誕擺飾 2件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/LED-Rotating-Glass-Ornament-Decor-2-Piece-Set/p/1851683)（$285；庫存：缺貨）
-- [聖誕節擺飾 4件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Licensed-Ornaments-4-Piece-Set/p/1851634)（$369；庫存：缺貨）
-- [LED 璀璨耶誕擺飾 2件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Wooden-Holiday-Icons-with-Light-Up-Festive-Winter-Scenes-2-Piece-Set/p/1851592)（$279；庫存：缺貨）
+- 本次沒有商品離開抓取清單。
 
 完整清單請查看專案中的 `output/latest.md`。
