@@ -1,11 +1,11 @@
-# Costco 台灣每日優惠清單（2026-12-26）
+# Costco 台灣每日優惠清單（2026-12-27）
 
 ## 今日變化
 
-更新時間：2026-12-26 23:03（台灣時間）
-共整理出 **422** 項官方線上優惠。
-本次共讀取 **441** 個官方商品頁面。
-庫存狀態：有貨 **274** 項、缺貨 **133** 項、待確認 **15** 項。
+更新時間：2026-12-27 03:33（台灣時間）
+共整理出 **421** 項官方線上優惠。
+本次共讀取 **440** 個官方商品頁面。
+庫存狀態：有貨 **273** 項、缺貨 **133** 項、待確認 **15** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -13,7 +13,7 @@
 
 | 分類 | 商品數量 |
 |---|---:|
-| 食品飲料 | 92 |
+| 食品飲料 | 91 |
 | 服飾配件 | 88 |
 | 家具家居 | 85 |
 | 其他 | 50 |
@@ -166,7 +166,7 @@
 ## 今日變化
 
 - 新增優惠：**0** 項
-- 本次未收錄：**0** 項（不代表優惠已結束）
+- 本次未收錄：**1** 項（不代表優惠已結束）
 - 價格變動：**0** 項
 
 ### 價格變動
@@ -179,7 +179,7 @@
 
 ### 本次未收錄（不代表優惠已結束）
 
-- 本次沒有商品離開抓取清單。
+- [Magnum 藍山調合咖啡豆 907公克](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577)（$599；庫存：有貨）
 
 ## 全部優惠
 
@@ -237,6 +237,7 @@
 | 家具家居 | [Life Comfort 隨意毯 152公分 X 177公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Life-Comfort-Ultimate-Throw-152-cm-X-177-cm/p/1796171) | $439 | 缺貨 |
 | 日用品／母嬰／玩具 | [橘子工坊 超濃縮天然浴廁清潔劑 480毫升 + 補充包 450毫升 X 4入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Orange-House-Hyper-concentrated-Bathroom-Cleaner-480-ml-Refill-450-ml-X-4-Count/p/213346) | $389 | 有貨 |
 | 保健美容 | [StriVectin 淡紋眼霜 30毫升+7毫升](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/StriVectin-Anti-Wrinkle-Intensive-Eye-Concentrate-For-Wrinkles-Plus-30-ml-7-ml/p/1539240) | $1,369 | 有貨 |
+| 食品飲料 | [卜蜂 冷凍無骨香酥雞 2.4公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506) | $479 | 有貨 |
 | 食品飲料 | [老協珍 冷凍鮮味小卷炊粉 3070公克](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Lao-Xie-Zhen-Frozen-Rice-Noodles-With-Neritic-Squid-3070-g/p/141024) | $599 | 有貨 |
 | 家具家居 | [TETSU 窒化鐵製炒鍋 30公分](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/TETSU-Nitriding-Iron-Wok-30-cm/p/136446) | $1,789 | 有貨 |
 | 其他 | [OutdoorBase 600FP 成人羽絨睡袋](https://www.costco.com.tw/Sports-Lifestyle/Camping-Outdoors/Tents-Camping-Gear/OutdoorBase-600FP-Adult-Down-Sleeping-Bag/p/150267) | $2,439 | 缺貨 |
@@ -272,7 +273,6 @@
 | 家電 3C | [象印 VE真空微電腦熱水瓶 CV-DXF40](https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/Zojirushi-VE-Hybrid-Water-Boiler-and-Warmer-CV-DXF40/p/122574) | $3,819 | 有貨 |
 | 食品飲料 | [樂事 濃香菜風味洋芋片 580公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Lays-Coriander-Flavor-Potato-Chips-580-g/p/337333) | $209 | 有貨 |
 | 日用品／母嬰／玩具 | [好神拖 手壓式洗脫雙效旋轉拖把組 附替換布盤 3入](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/SupaMop-Hand-Press-Spin-Mop-Set-With-3-Refill/p/220232) | $869 | 有貨 |
-| 食品飲料 | [Magnum 藍山調合咖啡豆 907公克](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577) | $599 | 有貨 |
 | 食品飲料 | [麥提莎 麥芽脆心牛奶巧克力分享包 528公克](https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/MALTESERS-Milk-Chocolate-Bag-528-g/p/137722) | $399 | 有貨 |
 | 保健美容 | [LAICA 家用型藍牙智慧八電極體脂計 PS7130L](https://www.costco.com.tw/Health-Beauty/Home-Health-Care/Health-Accessories/LAICA-Home-Use-Bluetooth-Smart-Full-Body-Composition-Analyzer-Scale-PS7130L/p/158985) | $1,599 | 有貨 |
 | 保健美容 | [日本獅王 趣淨抗菌洗手慕斯花香組 500毫升 1入 + 2公升補充瓶 1入](https://www.costco.com.tw/Health-Beauty/Personal-Care/Facial-Cleansers-Hand-Washes/LION-KireiKirei-Medicated-Foaming-Hand-Soap-Set-Floral-500-ml-X-1-Pack-2-L-refill-X-1-Pack/p/151738) | $559 | 有貨 |
@@ -504,7 +504,6 @@
 | 保健美容 | [Vital Proteins 膠原蛋白粉 680公克](https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Vital-Proteins-Collagen-Peptides-Unflavored-680-g/p/1303463) | $929 | 缺貨 |
 | 家電 3C | [TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537) | $19,989 | 缺貨 |
 | 其他 | [ALC I11 CarPlay AI 車用多媒體盒](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/ALC-I11-CarPlay-AI-Box/p/163031) | $4,339 | 缺貨 |
-| 食品飲料 | [卜蜂 冷凍無骨香酥雞 2.4公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CP-Frozen-Boneless-Fried-Chicken-24-kg/p/125506) | $479 | 有貨 |
 | 食品飲料 | [星巴克 咖啡膠囊 季節限定組合 60顆 適用Nespresso膠囊咖啡機](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Toffee-Nut-Pike-Place-House-Blend-Capsule-Pack-60-Count-Nespresso-Compatible/p/140295) | $1,079 | 缺貨 |
 | 保健美容 | [亞培 安素 優能基穀物HMB配方 60.6公克 X 30入](https://www.costco.com.tw/Health-Beauty/Elderly-Care/Nutritional-Drinks/Abbott-Ensure-Powder-Wheat-HMB-606-g-X-30-Pack/p/163420) | $1,399 | 缺貨 |
 | 食品飲料 | [原萃 冷萃四季春茶 450毫升 X 24入](https://www.costco.com.tw/Food-Dining/Drinks/Tea/Real-Leaf-Four-Season-Spring-Cold-Brew-Tea-450-ml-X-24-Count/p/160960) | $394 | 缺貨 |
@@ -535,8 +534,8 @@
 | 食品飲料 | [科克蘭 冷凍阿拉斯加野生紅鮭魚 1.36公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Kirkland-Signature-Frozen-Wild-Alaskan-Sockeye-Salmon-136Kg/p/221177) | $659 | 有貨 |
 | 食品飲料 | [Veggie Maria 冷凍綠蘆筍 1公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Fruits-Vegetables/Veggie-Maria-Frozen-Peru-Green-Asparagus-1-kg/p/122481) | $659 | 有貨 |
 | 食品飲料 | [Galileo 冷凍迷你瑪格麗特披薩 30公克 X 24入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Galileo-Frozen-Mini-Margherita-Pizza-30-g-X-24-Count/p/330303) | $659 | 有貨 |
-| 食品飲料 | [奇美 冷凍老饕鮮肉包 120公克 X 16入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chimei-Frozen-Steamed-Pork-Bun-120-g-X-16-Count/p/171168) | $659 | 有貨 |
-| 其他 | [Ocean Pier 冷凍調味龍蝦尾串 270公克](https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Frozen-Food/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428) | $659 | 狀態未知 |
+| 食品飲料 | [Chimei Frozen Steamed Pork Bun 120 g X 16-Count](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Chimei-Frozen-Steamed-Pork-Bun-120-g-X-16-Count/p/171168) | $659 | 有貨 |
+| 其他 | [Ocean Pier Frozen Seasoned Lobster Tail Skewers 270 g](https://www.costco.com.tw/Warehouse-Only/Food-Beverages/Frozen-Food/Ocean-Pier-Frozen-Seasoned-Lobster-Tail-Skewers-270-g/p/491428) | $659 | 狀態未知 |
 | 食品飲料 | [宏裕行 冷凍墨魚香腸 900公克](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Hong-Yu-Frozen-Cuttlefish-Sausage-900-g/p/172135) | $659 | 有貨 |
 | 食品飲料 | [宏裕行 冷凍綜合花枝漿 180公克 X 6入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Hong-Yu-Frozen-Cuttlefish-Paste-Combo-180-g-X-6-Count/p/131634) | $659 | 有貨 |
 | 食品飲料 | [Bibigo 冷凍蝦煎餃 600公克](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Bibigo-Frozen-Whole-Shrimp-Mandu-600g/p/151411) | $449 | 有貨 |

@@ -1,8 +1,20 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26 23:03",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 03:33",
   "has_previous": true,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "name": "Magnum 藍山調合咖啡豆 907公克",
+      "price": "$599",
+      "original_price": "$739",
+      "discount_amount": "$140",
+      "promotion": "商品已折價$140 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Magnum-Blue-Mountain-Blend-Coffee-907-g/p/468577",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hb0/135957904916510.jpg",
+      "category": "食品飲料"
+    }
+  ],
   "price_changes": []
 }
