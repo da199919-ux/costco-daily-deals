@@ -1,8 +1,76 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 14:06",
+  "generated_at": "2026-12-27 21:44",
   "has_previous": true,
   "added": [
+    {
+      "name": "幫寶適 一級幫 護臀紙尿褲(黏貼型) L號 156片",
+      "price": "$999",
+      "original_price": "$1,349",
+      "discount_amount": "$350",
+      "promotion": "商品已折價 $350 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Household-Baby-Toys/p/246571",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/hfc/466199226384414.jpg",
+      "category": "日用品／母嬰／玩具"
+    },
+    {
+      "name": "VT PDRN 100 精華組 50毫升+30毫升",
+      "price": "$959",
+      "original_price": "$1,199",
+      "discount_amount": "$240",
+      "promotion": "商品已折價$240 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/693235",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/hff/503356625322014.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Totally Bamboo 竹製砧板 / 點心盤 高雄市地圖造型",
+      "price": "$657",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/159886",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/h11/439234020278302.jpg",
+      "category": "其他"
+    }
+  ],
+  "removed": [
+    {
+      "name": "幫寶適 一級幫 護臀紙尿褲(黏貼型) L號 156片",
+      "price": "$999",
+      "original_price": "$1,349",
+      "discount_amount": "$350",
+      "promotion": "商品已折價 $350 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/Pampers-Ichiban-Tape-Size-L-156-Piece/p/246571",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/hfc/466199226384414.jpg",
+      "category": "日用品／母嬰／玩具"
+    },
+    {
+      "name": "VT PDRN 100 精華組 50毫升+30毫升",
+      "price": "$959",
+      "original_price": "$1,199",
+      "discount_amount": "$240",
+      "promotion": "商品已折價$240 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/VT-PDRN-Essence-100-50-ml-30-ml/p/693235",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/hff/503356625322014.jpg",
+      "category": "保健美容"
+    },
+    {
+      "name": "Totally Bamboo 竹製砧板 / 點心盤 高雄市地圖造型",
+      "price": "$657",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Totally-Bamboo-Cutting-Board-Serving-Board-Kaohsiung-City/p/159886",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/h11/439234020278302.jpg",
+      "category": "家具家居"
+    },
     {
       "name": "桂淳 烏龍茶 300公克 X 2包",
       "price": "$524",
@@ -15,19 +83,122 @@
       "category": "食品飲料"
     }
   ],
-  "removed": [],
   "price_changes": [
     {
       "name": "Banana Republic 男美麗諾羊毛長袖上衣",
-      "price": "$825",
-      "original_price": "$1,035",
-      "discount_amount": "$210",
-      "promotion": "商品已折價$210 含運",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
       "stock_status": "狀態未知",
-      "old_price": "$500",
-      "direction": "漲價",
+      "old_price": "$825",
+      "direction": "降價",
       "url": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Mens-Merino-Wool-Sweater/p/1803900",
       "image": "https://www.costco.com.tw/medias/sys_master/images/h36/hee/523569905664030.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 A List 1 CHBLH 透明",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-A-List-1-CHBLH-Clear/p/260569",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4b/h24/509539679797278.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Bling2-1 Black 黑色",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Bling2-1-Black/p/260570",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h57/h6e/509539679666206.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Diva2 ICEGL 透明",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Diva2-ICEGL-Clear/p/260576",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h14/h22/509539692511262.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Hollywood GLSKY 藍色",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Hollywood-GLSKY-Blue/p/260581",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h3b/501515185160222.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Shade3 BURMT 棕色",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Shade3-BURMT-Brown/p/260585",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb1/h1a/523258134233118.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Walk of Fame 3 黑色",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Walk-of-Fame-3-Black/p/260589",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/ha7/502266576306206.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Walk of Fame 4 粉紅",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Walk-of-Fame-4-Pink/p/260590",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf5/h60/502266577616926.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "Elton John 偏光太陽眼鏡 Wizard PSYCH 黑色",
+      "price": "$500",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "",
+      "stock_status": "狀態未知",
+      "old_price": "$699",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Sunglasses/Elton-John-Polarized-Sunglasses-Wizard-PSYCH-Black/p/260591",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h35/hd9/502266579517470.jpg",
       "category": "服飾配件"
     }
   ]
