@@ -1,35 +1,64 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 05:25",
+  "generated_at": "2026-12-30 10:03",
   "has_previous": true,
-  "added": [],
-  "removed": [],
-  "price_changes": [
+  "added": [
     {
-      "name": "Clorox 高樂氏 萬用清潔擦拭濕巾 85張 X 5入",
-      "price": "$719",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "old_price": "$579",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/Clorox-Disinfecting-Wipes-85-Sheet-X-5-Count/p/2189436",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/472952510054430.jpg",
-      "category": "日用品／母嬰／玩具"
+      "name": "24K黃金項鍊 古法馬胖鎖 200厘",
+      "price": "$37,999",
+      "original_price": "$48,999",
+      "discount_amount": "$11,000",
+      "promotion": "商品已折價$11,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159237",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h88/436453409259550.jpg",
+      "category": "其他"
     },
     {
-      "name": "康寶 金黃玉米濃湯 56.3公克 X 10包",
-      "price": "$349",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
+      "name": "24K黃金項鍊 5G龍鱗 320厘",
+      "price": "$56,899",
+      "original_price": "$72,899",
+      "discount_amount": "$16,000",
+      "promotion": "商品已折價$16,000 含運",
       "stock_status": "有貨",
-      "old_price": "$279",
-      "direction": "漲價",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h14/h61/383052826312734.jpg",
-      "category": "食品飲料"
+      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-320-li/p/159228",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb2/h68/434451520258078.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "24K黃金項鍊 平安無事 666厘",
+      "price": "$124,999",
+      "original_price": "$158,999",
+      "discount_amount": "$34,000",
+      "promotion": "商品已折價$34,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-666-li/p/159066",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h12/hb1/436453408866334.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "24K黃金手鐲 CNC時尚 546厘",
+      "price": "$102,099",
+      "original_price": "$121,099",
+      "discount_amount": "$19,000",
+      "promotion": "商品已折價$19,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Bracelets/24K-Gold-Bangle-546-li/p/159049",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4b/h97/436453404278814.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "24K黃金項鍊 精品馬年 240厘",
+      "price": "$45,599",
+      "original_price": "$57,599",
+      "discount_amount": "$12,000",
+      "promotion": "商品已折價$12,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-240-li/p/158932",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h01/hfe/434451520552990.jpg",
+      "category": "其他"
     }
-  ]
+  ],
+  "removed": [],
+  "price_changes": []
 }
