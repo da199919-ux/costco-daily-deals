@@ -1,87 +1,48 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30 17:39",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 01:52",
   "has_previous": true,
-  "added": [
+  "added": [],
+  "removed": [],
+  "price_changes": [
     {
-      "name": "USii優系 高效鎖鮮夾鏈袋組 57入",
+      "name": "VONO 馬鈴薯蛤蜊濃湯 16.9公克 X 32包",
+      "price": "$529",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "old_price": "$429",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/VONO-Potato-Clam-Chowder-Soup-169-g-X-32-Pack/p/157484",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h40/415043976626206.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "天然谷 綜合口味燕麥棒 42公克 X 40條",
       "price": "$339",
-      "original_price": "$369",
-      "discount_amount": "$30",
-      "promotion": "含運",
+      "original_price": "$519",
+      "discount_amount": "$180",
+      "promotion": "商品已折價$180 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/Usii-Produce-Zipper-Bags-57-Count/p/122672",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc8/hb2/379897716867102.jpg",
-      "category": "家具家居"
+      "old_price": "$419",
+      "direction": "降價",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Nature-Valley-Crunchy-Granola-Bar-Variety-Pack-42-g-X-40-Count/p/109665",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/h09/10422890299422.jpg",
+      "category": "食品飲料"
     },
     {
-      "name": "Gallery Wigmore 布面雙人沙發",
-      "price": "$9,997",
+      "name": "香蕉船 兒童防曬乳液 SPF 50+ PA++++ 90毫升 X 3入",
+      "price": "$599",
       "original_price": "",
       "discount_amount": "",
       "promotion": "含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gallery-Wigmore-Fabric-Two-Seater-Sofa/p/157495",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/hbe/434798770847774.jpg",
-      "category": "家具家居"
-    }
-  ],
-  "removed": [
-    {
-      "name": "艾瑪絲 頭皮養護三步驟組",
-      "price": "$1,199",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/AROMASE-3-Piece-Scalp-Treatment-Set/p/159776",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h3a/455933380460574.jpg",
+      "old_price": "$479",
+      "direction": "漲價",
+      "url": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Banana-Boat-Kids-Sensitive-Sunscreen-Lotion-SPF-50-PA-90-ml-X-3-Pack/p/403688",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h53/h16/349175387750430.jpg",
       "category": "保健美容"
-    },
-    {
-      "name": "紅龍 冷凍紅燒牛肉麵 820公克 X 4入",
-      "price": "$729",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Red-Dragon-Frozen-Braised-Beef-Noodle-820-g-X-4-Pack/p/91855",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he6/h7f/30573425491998.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "五月花 妙用綿柔抽取衛生紙 輕巧包 130抽 X 108入",
-      "price": "$1,129",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Mayflower-Multi-Function-Mini-Interfold-Tissue-Paper-130-Sheet-X-108-Count/p/187901",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hdc/65294096039966.jpg",
-      "category": "日用品／母嬰／玩具"
-    },
-    {
-      "name": "康寶 金黃玉米濃湯 56.3公克 X 10包",
-      "price": "$349",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Groceries/Baking-Dried-Goods/Knorr-Corn-Soup-Mix-563-g-X-10-Pack/p/215918",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h14/h61/383052826312734.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "Clorox 高樂氏 萬用清潔擦拭濕巾 85張 X 5入",
-      "price": "$719",
-      "original_price": "",
-      "discount_amount": "",
-      "promotion": "含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Tools/Clorox-Disinfecting-Wipes-85-Sheet-X-5-Count/p/2189436",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/472952510054430.jpg",
-      "category": "日用品／母嬰／玩具"
     }
-  ],
-  "price_changes": []
+  ]
 }
