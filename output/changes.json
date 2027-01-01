@@ -1,8 +1,20 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01 19:32",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 04:10",
   "has_previous": true,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "name": "元進莊 冷凍麻油雞 1.2公斤 X 2入",
+      "price": "$529",
+      "original_price": "$629",
+      "discount_amount": "$100",
+      "promotion": "商品已折價$100 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hac/hbc/520916773666846.jpg",
+      "category": "食品飲料"
+    }
+  ],
   "price_changes": []
 }

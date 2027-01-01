@@ -1,11 +1,11 @@
-# Costco 台灣每日優惠清單（2027-01-01）
+# Costco 台灣每日優惠清單（2027-01-02）
 
 ## 今日變化
 
-更新時間：2027-01-01 19:32（台灣時間）
-共整理出 **413** 項官方線上優惠。
-本次共讀取 **431** 個官方商品頁面。
-庫存狀態：有貨 **257** 項、缺貨 **137** 項、待確認 **19** 項。
+更新時間：2027-01-02 04:10（台灣時間）
+共整理出 **412** 項官方線上優惠。
+本次共讀取 **430** 個官方商品頁面。
+庫存狀態：有貨 **255** 項、缺貨 **138** 項、待確認 **19** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -14,7 +14,7 @@
 | 分類 | 商品數量 |
 |---|---:|
 | 服飾配件 | 98 |
-| 食品飲料 | 89 |
+| 食品飲料 | 88 |
 | 家具家居 | 81 |
 | 其他 | 53 |
 | 家電 3C | 36 |
@@ -59,7 +59,6 @@
 - [Reebok 男慢跑鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Reebok-Mens-Running-Shoes/p/2037432)（$1,089；庫存：缺貨）
 - [32 Degrees 男輕量羽絨外套](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/32-Degrees-Mens-Lightweight-Down-Jacket/p/2010523)（$1,399；庫存：缺貨）
 - [Halston 女保暖褲襪 2入 黑](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Halston-Ladies-Warm-Tights-2-Pack-Black/p/1925490)（$519；庫存：缺貨）
-- [Puma 男機能型保暖底層衣褲套組 2件組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set/p/1930280)（$629；庫存：缺貨）
 - [Essential SPA 浴室浴簾地墊 4件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Rugs-Mats/Essential-SPA-Bathroom-Shower-Curtain-Mat-4-Pack-Set/p/1796218)（$455；庫存：缺貨）
 - [郡是 男V領吸濕發熱抗臭內衣](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Mens-V-Neck-Moisture-Wicking-Anti-Odor-Underwear/p/153823)（$529；庫存：缺貨）
 - [Nakai 男止滑室內保暖襪兩入組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Nakai-Mens-Anti-Slip-Indoor-Fleece-Sock-2-Pack/p/163787)（$559；庫存：缺貨）
@@ -132,8 +131,10 @@
 - [TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537)（$19,989；庫存：缺貨）
 - [星巴克 陽光典藏咖啡豆 1.13公斤](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Blonde-Espresso-Roast-113-kg/p/145382)（$835；庫存：缺貨）
 - [Tescom 大風量負離子吹風機 TD570TW](https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520)（$1,189；庫存：缺貨）
+- [Over & Back 陶瓷餐具 16件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Over-Back-Ceramic-Dinnerware-16-Piece-Set/p/3226803)（$799；庫存：缺貨）
 - [Bondstreet Ultimate 多功能後背包](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/Bondstreet-Ultimate-Backpack/p/1805676)（$1,089；庫存：缺貨）
 - [Winter Tales 冬日童話書餅乾禮盒 696公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Winter-Tales-Cookie-Tin-696-g/p/2053463)（$509；庫存：缺貨）
+- [Puma 男機能型保暖底層衣褲套組 2件組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set/p/1930280)（$629；庫存：缺貨）
 - [Roka 荷蘭熟成高達綜合起司脆餅&脆棒 600公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139)（$429；庫存：缺貨）
 - [Brush Finch 女羽絨外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Brush-Finch-Ladies-Down-Jacket/p/8524663)（$1,639；庫存：缺貨）
 - [24K黃金項鍊 古法馬胖鎖 200厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159237)（$37,999；庫存：缺貨）
@@ -170,7 +171,7 @@
 ## 今日變化
 
 - 新增優惠：**0** 項
-- 本次未收錄：**0** 項（不代表優惠已結束）
+- 本次未收錄：**1** 項（不代表優惠已結束）
 - 價格變動：**0** 項
 
 ### 價格變動
@@ -183,7 +184,7 @@
 
 ### 本次未收錄（不代表優惠已結束）
 
-- 本次沒有商品離開抓取清單。
+- [元進莊 冷凍麻油雞 1.2公斤 X 2入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089)（$529；庫存：有貨）
 
 ## 全部優惠
 
@@ -303,10 +304,8 @@
 | 食品飲料 | [曾拌麵 辣蝦煨麵 121公克 X 8包](https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Tseng-Spicy-Shrimp-Stewed-Noodles-121-g-X-8-Pack/p/148994) | $319 | 有貨 |
 | 食品飲料 | [百奇 巧克力棒 40公克 X 12入](https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Pocky-Chocolate-Biscuit-Sticks-40-g-X-12-Pack/p/103454) | $319 | 有貨 |
 | 其他 | [Yankee Candle 車用香氛吊飾 5入](https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Yankee-Candle-Car-Jar-Air-Freshener-5-Pack/p/1806537) | $325 | 有貨 |
-| 保健美容 | [蘇菲 超熟睡夜用草本衛生棉 35公分 13片 X 16包](https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/Sofy-Erbal-Night-Pad-35-cm-13-Piece-X-16-Pack/p/151137) | $799 | 有貨 |
 | 保健美容 | [舒特膚 活化緊緻潤膚霜 340公克 X 2入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/Cetaphil-Skin-Activator-Hydrating-Firming-Cream-340-g-X-2-Pack/p/160747) | $979 | 有貨 |
 | 保健美容 | [曼秀雷敦 深層保濕潤唇膏 無香料 4.5公克 X 2入+薄荷 4.5公克 X 2入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/Mentholatum-Deep-Moist-Lip-Balm-Pack-Natural-45-g-X-2-Pack-Menthol-45-g-X-2-Pack/p/160739) | $399 | 有貨 |
-| 食品飲料 | [元進莊 冷凍麻油雞 1.2公斤 X 2入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089) | $529 | 有貨 |
 | 其他 | [Schiff MegaRed 濃縮純淨藻油 Omega-3 軟膠囊(食品) 50顆](https://www.costco.com.tw/c/Schiff-MegaRed-Omega-3-Algae-Oil-50-Softgels/p/142926) | $1,059 | 有貨 |
 | 日用品／母嬰／玩具 | [OxiClean 活氧萬用去漬粉 5.26公斤](https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/OxiClean-Max-Efficiency-Versatile-Stain-Remover-526-kg/p/139943) | $559 | 有貨 |
 | 家電 3C | [JBL Live 670NC 耳罩式降噪藍牙耳機](https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Headphones-Audio-Devices/JBL-Live-670NC-Over-ear-Noise-Cancelling-Bluetooth-Headphones/p/153876) | $1,899 | 缺貨 |
@@ -351,7 +350,6 @@
 | 食品飲料 | [冷凍蟹管肉 500公克 X 4入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Frozen-Crab-Meat-500-g-X-4-Count/p/338256) | $2,499 | 有貨 |
 | 家具家居 | [EZ'n PE 保鮮膜 30公分 X 915公尺](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Food-Preservation/EZn-Plastic-Food-Wrap-30-cm-X-915-m/p/638228) | $535 | 有貨 |
 | 家具家居 | [Aynsley 彩繪花紋馬克杯 320毫升 X 4件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Aynsley-Floral-Mugs-320-ml-X-4-Piece-Set/p/8527792) | $499 | 有貨 |
-| 家具家居 | [Over & Back 陶瓷餐具 16件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Over-Back-Ceramic-Dinnerware-16-Piece-Set/p/3226803) | $799 | 有貨 |
 | 家具家居 | [美膳雅 廚房烹飪用具 7件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cooking-Accessories/Cuisinart-Gourmet-Tool-7-Piece-Set/p/2051518) | $655 | 有貨 |
 | 食品飲料 | [味好美 白胡椒粉 510公克](https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/McCormick-White-Pepper-510-g/p/142516) | $319 | 有貨 |
 | 保健美容 | [海倫仙度絲 Head Spa 頭皮頭髮煥活洗護組 洗髮露 435公克 X 1入 + 護髮精華 435公克 X 1入](https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/Head-Shoulders-Anti-Aging-Head-Spa-Set-Shampoo-435-g-X-1-Pack-Treatment-435-g-X-1-Pack/p/252997) | $535 | 有貨 |
@@ -360,7 +358,6 @@
 | 家具家居 | [Quasi 不鏽鋼筷 23.5公分 X 20雙](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Quasi-Stainless-Steel-Chopsticks-235-cm-X-20-Pair/p/124262) | $694 | 有貨 |
 | 服飾配件 | [Halston 女保暖褲襪 2入 黑](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Halston-Ladies-Warm-Tights-2-Pack-Black/p/1925490) | $519 | 缺貨 |
 | 家具家居 | [Hotel Grand 羽毛枕 2入組 45公分 X 66公分 X 5公分](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Hotel-Grand-White-Goose-Feather-and-Down-Pillow-2-Pack-45-cm-X-66-cm-X-5-cm/p/130667) | $855 | 有貨 |
-| 服飾配件 | [Puma 男機能型保暖底層衣褲套組 2件組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set/p/1930280) | $629 | 缺貨 |
 | 家具家居 | [Essential SPA 浴室浴簾地墊 4件組](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Rugs-Mats/Essential-SPA-Bathroom-Shower-Curtain-Mat-4-Pack-Set/p/1796218) | $455 | 缺貨 |
 | 服飾配件 | [郡是 男V領吸濕發熱抗臭內衣](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Mens-V-Neck-Moisture-Wicking-Anti-Odor-Underwear/p/153823) | $529 | 缺貨 |
 | 服飾配件 | [Nakai 男止滑室內保暖襪兩入組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Nakai-Mens-Anti-Slip-Indoor-Fleece-Sock-2-Pack/p/163787) | $559 | 缺貨 |
@@ -418,7 +415,6 @@
 | 保健美容 | [Dr.B 保博適 兒童綜合維他命 微發泡口含錠 60錠 X 2入](https://www.costco.com.tw/Health-Beauty/Supplements/Kids-Health/DrB-Kids-Multivitamin-60-Tablet-X-2-Pack/p/296689) | $397 | 有貨 |
 | 服飾配件 | [Trimfit 兒童襪子 12入](https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Socks-Underwear/Trimfit-Kids-Socks-12-Pack/p/1998237) | $397 | 缺貨 |
 | 服飾配件 | [GAP 男麻棉短袖襯衫](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/GAP-Mens-Short-Sleeve-Linen-Cotton-Shirt/p/1977560) | $500 | 狀態未知 |
-| 保健美容 | [Dinto 水光鏡面唇釉 3.5公克 X 3入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/Dinto-Blur-Glowy-Lip-Tint-35-g-X-3-Pack/p/152867) | $497 | 有貨 |
 | 保健美容 | [Dr.B 保博適 綜合維生素B群 微發泡口含錠 30錠 X 2入](https://www.costco.com.tw/Health-Beauty/Supplements/Multi-Letter-Vitamins/DrB-Vitamin-B-Complex-30-Tablet-X-2-Pack/p/888120) | $397 | 有貨 |
 | 食品飲料 | [鬼金棒 辣麻味噌拉麵 138公克 X 10入](https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/KIKANBO-Spicy-Miso-Ramen-138-g-X-10-Pack/p/158083) | $497 | 有貨 |
 | 食品飲料 | [FIJI 斐濟 天然深層礦泉水 1500毫升 X 12瓶](https://www.costco.com.tw/Food-Dining/Drinks/Water-Sparkling-Water/FIJI-Natural-Artesian-Water-1500-ml-X-12-Count/p/109256) | $1,119 | 有貨 |
@@ -508,14 +504,18 @@
 | 家電 3C | [TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537) | $19,989 | 缺貨 |
 | 食品飲料 | [星巴克 陽光典藏咖啡豆 1.13公斤](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Blonde-Espresso-Roast-113-kg/p/145382) | $835 | 缺貨 |
 | 家電 3C | [Tescom 大風量負離子吹風機 TD570TW](https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520) | $1,189 | 缺貨 |
+| 保健美容 | [蘇菲 超熟睡夜用草本衛生棉 35公分 13片 X 16包](https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/Sofy-Erbal-Night-Pad-35-cm-13-Piece-X-16-Pack/p/151137) | $799 | 有貨 |
+| 家具家居 | [Over & Back 陶瓷餐具 16件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Over-Back-Ceramic-Dinnerware-16-Piece-Set/p/3226803) | $799 | 缺貨 |
 | 服飾配件 | [Bondstreet Ultimate 多功能後背包](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/Bondstreet-Ultimate-Backpack/p/1805676) | $1,089 | 缺貨 |
 | 食品飲料 | [Winter Tales 冬日童話書餅乾禮盒 696公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Winter-Tales-Cookie-Tin-696-g/p/2053463) | $509 | 缺貨 |
+| 服飾配件 | [Puma 男機能型保暖底層衣褲套組 2件組](https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set/p/1930280) | $629 | 缺貨 |
 | 食品飲料 | [Roka 荷蘭熟成高達綜合起司脆餅&脆棒 600公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139) | $429 | 缺貨 |
 | 服飾配件 | [Brush Finch 女羽絨外套](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Brush-Finch-Ladies-Down-Jacket/p/8524663) | $1,639 | 缺貨 |
 | 家具家居 | [Baccarat 招財貓 水晶擺件](https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Baccarat-Cat-Maneki-Neko-Figurine/p/159744) | $500 | 狀態未知 |
 | 其他 | [24K黃金項鍊 古法馬胖鎖 200厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159237) | $37,999 | 缺貨 |
 | 服飾配件 | [Adidas 兒童休閒鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Childrens-Shoes/Adidas-Kids-Court-Shoe/p/1864508) | $247 | 缺貨 |
 | 服飾配件 | [Weatherproof Vintage 女燈芯絨背心](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Weatherproof-Vintage-Womens-Corduroy-Vest/p/159690) | $467 | 缺貨 |
+| 保健美容 | [Dinto 水光鏡面唇釉 3.5公克 X 3入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/Dinto-Blur-Glowy-Lip-Tint-35-g-X-3-Pack/p/152867) | $497 | 有貨 |
 | 服飾配件 | [Skechers 女 Swift Fit 休閒鞋 US 8](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-8/p/7482110) | $1,037 | 缺貨 |
 | 食品飲料 | [空運日本島根縣柿餅 1.2公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219) | $1,749 | 缺貨 |
 | 服飾配件 | [Puma 女慢跑運動鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334) | $797 | 缺貨 |
