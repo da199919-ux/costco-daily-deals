@@ -1,109 +1,8 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 15:57",
+  "generated_at": "2027-01-02 23:35",
   "has_previous": true,
   "added": [
-    {
-      "name": "樂天 優格風味碳酸飲 250毫升 X 30入",
-      "price": "$379",
-      "original_price": "$469",
-      "discount_amount": "$90",
-      "promotion": "商品已折價$90 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/h03/118701813760030.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "0.66克拉 14K白K金 祖母綠切割 鑽石項鍊 VS2/I",
-      "price": "$47,999",
-      "original_price": "$59,999",
-      "discount_amount": "$12,000",
-      "promotion": "商品已折價$12,000 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/p/1659227",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h4e/103208601681950.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Chocovia 胡桃鉗造型綜合巧克力 630公克",
-      "price": "$349",
-      "original_price": "$429",
-      "discount_amount": "$80",
-      "promotion": "商品已折價$80 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2058076",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbb/h5a/502266564706334.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "TCL 75吋 A400 高階 QLED 藝術智能連網液晶顯示器 不含視訊盒 75A400",
-      "price": "$33,789",
-      "original_price": "$34,999",
-      "discount_amount": "$1,210",
-      "promotion": "含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161730",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/h25/501514861510686.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "吉栗源 有機甘栗仁 100 公克 X 10 包",
-      "price": "$289",
-      "original_price": "$359",
-      "discount_amount": "$70",
-      "promotion": "商品已折價$70 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/144760",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hcc/h0d/280207920037918.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K",
-      "price": "$19,989",
-      "original_price": "$24,989",
-      "discount_amount": "$5,000",
-      "promotion": "商品已折價$5,000 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/153537",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h77/438072177688606.jpg",
-      "category": "其他"
-    },
-    {
-      "name": "Roka 荷蘭熟成高達綜合起司脆餅&脆棒 600公克",
-      "price": "$429",
-      "original_price": "$529",
-      "discount_amount": "$100",
-      "promotion": "商品已折價$100 含運",
-      "stock_status": "缺貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2057139",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h10/506938224246814.jpg",
-      "category": "食品飲料"
-    }
-  ],
-  "removed": [
-    {
-      "name": "宏裕行 冷凍花枝蝦卷 1公斤",
-      "price": "$479",
-      "original_price": "$599",
-      "discount_amount": "$120",
-      "promotion": "商品已折價 $120 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/132083",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbe/h7c/64294386565150.jpg",
-      "category": "食品飲料"
-    },
-    {
-      "name": "樂天 優格風味碳酸飲 250毫升 X 30入",
-      "price": "$379",
-      "original_price": "$469",
-      "discount_amount": "$90",
-      "promotion": "商品已折價$90 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/h03/118701813760030.jpg",
-      "category": "食品飲料"
-    },
     {
       "name": "0.66克拉 14K白K金 祖母綠切割 鑽石項鍊 VS2/I",
       "price": "$47,999",
@@ -114,28 +13,6 @@
       "url": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Necklaces/066-ctw-14kt-White-Gold-Emerald-Cut-Diamond-Pendant-VS2I/p/1659227",
       "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h4e/103208601681950.jpg",
       "category": "其他"
-    },
-    {
-      "name": "蘭諾 衣物芳香豆 暖白麝香 1860毫升",
-      "price": "$519",
-      "original_price": "$639",
-      "discount_amount": "$120",
-      "promotion": "商品已折價 $120 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/p/164068",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h85/523569748607006.jpg",
-      "category": "日用品／母嬰／玩具"
-    },
-    {
-      "name": "好奇 純水嬰兒超厚濕巾 85抽 X 12包",
-      "price": "$559",
-      "original_price": "$699",
-      "discount_amount": "$140",
-      "promotion": "商品已折價$140 含運",
-      "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Household-Baby-Toys/p/159611",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h18/h15/471216389259294.jpg",
-      "category": "日用品／母嬰／玩具"
     },
     {
       "name": "Chocovia 胡桃鉗造型綜合巧克力 630公克",
@@ -178,6 +55,85 @@
       "promotion": "商品已折價$100 含運",
       "stock_status": "缺貨",
       "url": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Roka-Gouda-Cheese-Crisps-Sticks-600-g/p/2057139",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h10/506938224246814.jpg",
+      "category": "食品飲料"
+    }
+  ],
+  "removed": [
+    {
+      "name": "0.66克拉 14K白K金 祖母綠切割 鑽石項鍊 VS2/I",
+      "price": "$47,999",
+      "original_price": "$59,999",
+      "discount_amount": "$12,000",
+      "promotion": "商品已折價$12,000 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/p/1659227",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h4e/103208601681950.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Chocovia 胡桃鉗造型綜合巧克力 630公克",
+      "price": "$349",
+      "original_price": "$429",
+      "discount_amount": "$80",
+      "promotion": "商品已折價$80 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2058076",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbb/h5a/502266564706334.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "超人力霸王 兒童短袖上衣",
+      "price": "$147",
+      "original_price": "",
+      "discount_amount": "",
+      "promotion": "含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/Ultraman-Kids-Short-Sleeve-Tee/p/160703",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h34/h05/484306922569758.jpg",
+      "category": "服飾配件"
+    },
+    {
+      "name": "TCL 75吋 A400 高階 QLED 藝術智能連網液晶顯示器 不含視訊盒 75A400",
+      "price": "$33,789",
+      "original_price": "$34,999",
+      "discount_amount": "$1,210",
+      "promotion": "含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161730",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/h25/501514861510686.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "吉栗源 有機甘栗仁 100 公克 X 10 包",
+      "price": "$289",
+      "original_price": "$359",
+      "discount_amount": "$70",
+      "promotion": "商品已折價$70 含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/144760",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hcc/h0d/280207920037918.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K",
+      "price": "$19,989",
+      "original_price": "$24,989",
+      "discount_amount": "$5,000",
+      "promotion": "商品已折價$5,000 含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Televisions-TV-Accessories/p/153537",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h77/438072177688606.jpg",
+      "category": "其他"
+    },
+    {
+      "name": "Roka 荷蘭熟成高達綜合起司脆餅&脆棒 600公克",
+      "price": "$429",
+      "original_price": "$529",
+      "discount_amount": "$100",
+      "promotion": "商品已折價$100 含運",
+      "stock_status": "缺貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Snacks/p/2057139",
       "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/h10/506938224246814.jpg",
       "category": "食品飲料"
     }
