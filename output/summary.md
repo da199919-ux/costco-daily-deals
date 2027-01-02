@@ -1,9 +1,9 @@
 # Costco 每日優惠摘要（2027-01-02）
 
-更新時間：2027-01-02 04:10（台灣時間）
-共整理出 **412** 項官方線上優惠。
-本次共讀取 **430** 個官方商品頁面。
-庫存狀態：有貨 **255** 項、缺貨 **138** 項、待確認 **19** 項。
+更新時間：2027-01-02 09:23（台灣時間）
+共整理出 **415** 項官方線上優惠。
+本次共讀取 **433** 個官方商品頁面。
+庫存狀態：有貨 **256** 項、缺貨 **140** 項、待確認 **19** 項。
 
 > 價格、庫存與實體賣場活動可能隨時變動，購買前請以 Costco 官網或現場為準。
 
@@ -12,12 +12,12 @@
 | 分類 | 商品數量 |
 |---|---:|
 | 服飾配件 | 98 |
-| 食品飲料 | 88 |
+| 食品飲料 | 89 |
 | 家具家居 | 81 |
 | 其他 | 53 |
 | 家電 3C | 36 |
 | 保健美容 | 33 |
-| 日用品／母嬰／玩具 | 23 |
+| 日用品／母嬰／玩具 | 25 |
 
 ## 我的追蹤商品
 
@@ -129,6 +129,7 @@
 - [TCL 65吋 4K Mini LED Google TV 量子智能液晶顯示器 不含視訊盒 65C6K](https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/TCL-65-inch-4K-Mini-LED-Google-TV-Smart-Monitor-without-Tuner-Box-65C6K/p/153537)（$19,989；庫存：缺貨）
 - [星巴克 陽光典藏咖啡豆 1.13公斤](https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Starbucks-Blonde-Espresso-Roast-113-kg/p/145382)（$835；庫存：缺貨）
 - [Tescom 大風量負離子吹風機 TD570TW](https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/Tescom-Negative-Ion-Hair-Dryer-TD570TW/p/152520)（$1,189；庫存：缺貨）
+- [蘇菲 超熟睡夜用草本衛生棉 35公分 13片 X 16包](https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/Sofy-Erbal-Night-Pad-35-cm-13-Piece-X-16-Pack/p/151137)（$799；庫存：缺貨）
 - [Over & Back 陶瓷餐具 16件組](https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Over-Back-Ceramic-Dinnerware-16-Piece-Set/p/3226803)（$799；庫存：缺貨）
 - [Bondstreet Ultimate 多功能後背包](https://www.costco.com.tw/Clothing-Accessories/Luggage-Backpacks/Totes-Backpacks/Bondstreet-Ultimate-Backpack/p/1805676)（$1,089；庫存：缺貨）
 - [Winter Tales 冬日童話書餅乾禮盒 696公克](https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Winter-Tales-Cookie-Tin-696-g/p/2053463)（$509；庫存：缺貨）
@@ -138,6 +139,7 @@
 - [24K黃金項鍊 古法馬胖鎖 200厘](https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/22K-24K-Gold-Necklaces/24K-Gold-Pendant-200-li/p/159237)（$37,999；庫存：缺貨）
 - [Adidas 兒童休閒鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Childrens-Shoes/Adidas-Kids-Court-Shoe/p/1864508)（$247；庫存：缺貨）
 - [Weatherproof Vintage 女燈芯絨背心](https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Weatherproof-Vintage-Womens-Corduroy-Vest/p/159690)（$467；庫存：缺貨）
+- [Dinto 水光鏡面唇釉 3.5公克 X 3入](https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/Dinto-Blur-Glowy-Lip-Tint-35-g-X-3-Pack/p/152867)（$497；庫存：缺貨）
 - [Skechers 女 Swift Fit 休閒鞋 US 8](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Skechers-Ladies-Swift-Fit-Shoes-US-8/p/7482110)（$1,037；庫存：缺貨）
 - [空運日本島根縣柿餅 1.2公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Chilled-Fresh-Food/Air-Freighted-Japanese-Shimane-Dried-Persimmon-12-kg/p/158219)（$1,749；庫存：缺貨）
 - [Puma 女慢跑運動鞋](https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Puma-Ladies-Running-Sneaker/p/1957334)（$797；庫存：缺貨）
@@ -168,7 +170,7 @@
 
 ## 今日變化
 
-- 新增優惠：**0** 項
+- 新增優惠：**4** 項
 - 本次未收錄：**1** 項（不代表優惠已結束）
 - 價格變動：**0** 項
 
@@ -178,10 +180,13 @@
 
 ### 今日新增
 
-- 今天沒有新增優惠。
+- [宏裕行 冷凍花枝蝦卷 1公斤](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/132083)（$479；庫存：有貨）
+- [樂天 優格風味碳酸飲 250毫升 X 30入](https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053)（$379；庫存：有貨）
+- [蘭諾 衣物芳香豆 暖白麝香 1860毫升](https://www.costco.com.tw/Household-Baby-Toys/p/164068)（$519；庫存：有貨）
+- [好奇 純水嬰兒超厚濕巾 85抽 X 12包](https://www.costco.com.tw/Household-Baby-Toys/p/159611)（$559；庫存：有貨）
 
 ### 本次未收錄（不代表優惠已結束）
 
-- [元進莊 冷凍麻油雞 1.2公斤 X 2入](https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089)（$529；庫存：有貨）
+- [樂天 優格風味碳酸飲 250毫升 X 30入](https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053)（$379；庫存：有貨）
 
 完整清單請查看專案中的 `output/latest.md`。

@@ -1,18 +1,63 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02 04:10",
+  "generated_at": "2027-01-02 09:23",
   "has_previous": true,
-  "added": [],
+  "added": [
+    {
+      "name": "宏裕行 冷凍花枝蝦卷 1公斤",
+      "price": "$479",
+      "original_price": "$599",
+      "discount_amount": "$120",
+      "promotion": "商品已折價 $120 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/p/132083",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbe/h7c/64294386565150.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "樂天 優格風味碳酸飲 250毫升 X 30入",
+      "price": "$379",
+      "original_price": "$469",
+      "discount_amount": "$90",
+      "promotion": "商品已折價$90 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/p/133053",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/h03/118701813760030.jpg",
+      "category": "食品飲料"
+    },
+    {
+      "name": "蘭諾 衣物芳香豆 暖白麝香 1860毫升",
+      "price": "$519",
+      "original_price": "$639",
+      "discount_amount": "$120",
+      "promotion": "商品已折價 $120 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Household-Baby-Toys/p/164068",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h85/523569748607006.jpg",
+      "category": "日用品／母嬰／玩具"
+    },
+    {
+      "name": "好奇 純水嬰兒超厚濕巾 85抽 X 12包",
+      "price": "$559",
+      "original_price": "$699",
+      "discount_amount": "$140",
+      "promotion": "商品已折價$140 含運",
+      "stock_status": "有貨",
+      "url": "https://www.costco.com.tw/Household-Baby-Toys/p/159611",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h18/h15/471216389259294.jpg",
+      "category": "日用品／母嬰／玩具"
+    }
+  ],
   "removed": [
     {
-      "name": "元進莊 冷凍麻油雞 1.2公斤 X 2入",
-      "price": "$529",
-      "original_price": "$629",
-      "discount_amount": "$100",
-      "promotion": "商品已折價$100 含運",
+      "name": "樂天 優格風味碳酸飲 250毫升 X 30入",
+      "price": "$379",
+      "original_price": "$469",
+      "discount_amount": "$90",
+      "promotion": "商品已折價$90 含運",
       "stock_status": "有貨",
-      "url": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Yuan-Jin-Chuang-Frozen-Chicken-Soup-with-Sesame-Oil-12-kg-X-2-Count/p/1134089",
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hac/hbc/520916773666846.jpg",
+      "url": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Lotte-Milkis-Soda-Drink-250-ml-X-30-Count/p/133053",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/h03/118701813760030.jpg",
       "category": "食品飲料"
     }
   ],
